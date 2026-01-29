@@ -1,12 +1,5 @@
 # Problems
 
-- [1. University Gastronomic Offer](#1-university-gastronomic-offer)
-- [2. Los Andes Parking App](#2-los-andes-parking-app)
-- [3. Smart Finance and Spending Habit Tracker](#3-smart-finance-and-spending-habit-tracker)
-- [4. Smart Schedule and Friends Planner App](#4-smart-schedule-and-friends-planner-app)
-
----
-
 ## 1. University Gastronomic Offer
 A way to improve the campus food experience and help students quickly find good options based on preferences, time, and location.
 
