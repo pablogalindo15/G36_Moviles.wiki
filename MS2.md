@@ -82,33 +82,24 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### INT-02 (Interviewer: Gabriel Padilla)
-**Problem:** [1 / 2 / 3 / 4]  
-**Interviewee profile:** [fill]  
-**Date and duration:** [fill]  
+**Problem:** 3) Smart Finance and Spending Habit Tracker
+**Interviewee profile:** Medicine Student
+**Date and duration:** Thursday January 29th. Duration: ~3 minutes
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
 #### Questions asked + purpose
-1. **Q:** [fill]  
-   **Purpose:** [fill]
-2. **Q:** [fill]  
-   **Purpose:** [fill]
-3. **Q:** [fill]  
-   **Purpose:** [fill]
-4. **Q:** [fill]  
-   **Purpose:** [fill]
-5. **Q:** [fill]  
-   **Purpose:** [fill]
-6. **Q:** [fill]  
-   **Purpose:** [fill]
-7. **Q:** [fill]  
-   **Purpose:** [fill]
-8. **Q:** [fill]  
-   **Purpose:** [fill]
-9. **Q (optional):** [fill]  
-   **Purpose:** [fill]
-10. **Q (optional):** [fill]  
-    **Purpose:** [fill]
+1. **Q:** Para empezar, ¿puedes describirme cómo manejas tu dinero actualmente? ¿Usas alguna app, un Excel, o simplemente llevas una cuenta mental de lo que vas gastando? 
+   **Purpose:** Establecer el contexto base. Identificar si el usuario es "planeador" o "reactivo" y qué herramientas (si alguna) ya forman parte de su rutina.
+2. **Q:** Recuerda la última vez que revisaste tu saldo bancario y te llevaste una sorpresa (ya sea porque había menos de lo que pensabas o por un cobro que no recordabas). Cuéntame exactamente qué pasó en ese momento. 
+   **Purpose:** Capturar el punto de fricción emocional de la "ceguera financiera". Identificar cuándo y por qué el usuario pierde el rastro de sus gastos.
+3. **Q:** ¿Qué es lo que más te cuesta al intentar ahorrar? ¿Es el hecho de dejar de comprar cosas, o es el esfuerzo que requiere anotar y categorizar cada gasto que haces?
+   **Purpose:** Identificar la barrera principal. ¿El problema es de fuerza de voluntad o es la "carga administrativa" de los métodos actuales de registro?
+4. **Q:** ¿Cómo decides si un gasto no esencial (un café, una suscripción, una salida) 'vale la pena' en el momento? ¿Tienes alguna regla propia o solo revisas si tienes saldo en la cuenta?"
+   **Purpose:** Entender la heurística de decisión. Esto revela si el usuario tiene un marco de presupuesto o si toma decisiones aisladas sin contexto.
+5. **Q:** Cuéntame sobre algún hábito que hayas intentado cambiar para ahorrar (como cocinar más en casa o cancelar suscripciones). ¿Por qué funcionó o por qué falló? ¿Qué te habría ayudado a mantener el hábito?
+   **Purpose:** Cuantificar el costo del fracaso al intentar cambiar hábitos. Ayuda a identificar qué funciones (gamificación, alertas, visualizaciones) son necesarias para el largo plazo.
+
 
 ---
 
