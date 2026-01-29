@@ -224,32 +224,27 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ## 4. Situations (Max 2 points)
 > Requirement: 4 complete situations per interview, using What / How / Why.
-> Optional but recommended: add evidence pointers with timestamps.
 
 ### 4.1 INT-01 Situations
 #### Situation 1 (ID: INT-01-S1)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [e.g., 02:10–03:05]
 
 #### Situation 2 (ID: INT-01-S2)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 3 (ID: INT-01-S3)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 4 (ID: INT-01-S4)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 ---
 
@@ -258,25 +253,21 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 2 (ID: INT-02-S2)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 3 (ID: INT-02-S3)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 4 (ID: INT-02-S4)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 ---
 
@@ -285,25 +276,21 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 2 (ID: INT-03-S2)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 3 (ID: INT-03-S3)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 4 (ID: INT-03-S4)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 ---
 
@@ -312,25 +299,21 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 2 (ID: INT-04-S2)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 3 (ID: INT-04-S3)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 4 (ID: INT-04-S4)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 ---
 
@@ -339,25 +322,21 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 2 (ID: INT-05-S2)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 3 (ID: INT-05-S3)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 #### Situation 4 (ID: INT-05-S4)
 - **What:** [fill]
 - **How:** [fill]
 - **Why:** [fill]
-- **Evidence (timestamp):** [fill]
 
 ---
 
