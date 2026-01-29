@@ -21,7 +21,7 @@
 | INT-02 | Gabriel Padilla | Problem __ | __ | [link] | [link] |
 | INT-03 | Catalina Velez | Problem __ | __ | [link] | [link] |
 | INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
-| INT-05 | Julian | Problem __ | __ | [link] | [link] |
+| INT-05 | Julian Ferreira| University Gastronomic Offer | __ | [link] | [link] |
 
 
 ---
