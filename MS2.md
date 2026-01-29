@@ -23,9 +23,6 @@
 | INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
 | INT-05 | Julian | Problem __ | __ | [link] | [link] |
 
-> Naming convention recommended:
-> - Audio: INT-01_Pablo.m4a, INT-02_Gabriel.m4a, etc.
-> - Transcript: INT-01_Pablo.pdf or .docx or plain text in the wiki
 
 ---
 
@@ -53,34 +50,38 @@ An app to coordinate schedules with friends, find common free time, and plan act
 > For each interview: include questions AND the purpose of each question.
 
 ### INT-01 (Interviewer: Pablo Galindo)
-**Problem:** [1 / 2 / 3 / 4]  
-**Interviewee profile:** [student, staff, commuter, etc.]  
-**Date and duration:** [fill]  
-**Full audio link:** [link]  
-**Transcript link (optional):** [link]  
-**Evidence the interviewer is Pablo:** [explain briefly, e.g., “Pablo introduces himself at 00:00–00:10”]
+**Problem:** 2 (Los Andes Parking App)  
+**Interviewee profile:** Student who comes to campus by car (driver) or frequently uses the Los Andes parking lot  
+**Date and duration:** [YYYY-MM-DD], ~[15–25] minutes  
+**Full audio link:** [PASTE LINK HERE]  
+**Transcript link (optional):** [PASTE LINK HERE]  
 
 #### Questions asked + purpose
-1. **Q:** [fill]  
-   **Purpose:** [fill]
-2. **Q:** [fill]  
-   **Purpose:** [fill]
-3. **Q:** [fill]  
-   **Purpose:** [fill]
-4. **Q:** [fill]  
-   **Purpose:** [fill]
-5. **Q:** [fill]  
-   **Purpose:** [fill]
-6. **Q:** [fill]  
-   **Purpose:** [fill]
-7. **Q:** [fill]  
-   **Purpose:** [fill]
-8. **Q:** [fill]  
-   **Purpose:** [fill]
-9. **Q (optional):** [fill]  
-   **Purpose:** [fill]
-10. **Q (optional):** [fill]  
-    **Purpose:** [fill]
+
+1. **Q:** “To start, can you describe your typical day coming to Los Andes: what time you arrive, how often you come by car, and what usually drives that decision?”  
+   **Purpose:** Establish baseline context and frequency, identify the user type, if it is a regular commuter or occasional driver. Try to identify the constraints (schedule, time, safety).
+
+2. **Q:** “Think about the last time you tried to park at Los Andes. Walk me through exactly what happened from the moment you got close to campus until you parked or gave up.”  
+   **Purpose:** Capture a real journey and parking experience using a concrete recent example, identify steps and friction points.
+
+3. **Q:** “Where do you lose the most time in that process? If you had to pick one moment that is the most stressful, which is it and why?”  
+   **Purpose:** Pinpoint the biggest pain point and emotional peak, prioritize what matters most to the user.
+
+4. **Q:** “How do you currently decide whether the parking lot is worth trying? Do you use any signals like seeing a line, asking friends, WhatsApp groups, past experience, or just guessing?”  
+   **Purpose:** Understand current decision heuristics and workarounds, validate the core uncertainty and information gap.
+
+5. **Q:** “When you arrive and there is a line, what information do you wish you had in that moment? For example: estimated wait time, occupancy, rules, price, or alternative options.”  
+   **Purpose:** Identify the specific information needs that reduce uncertainty and enable better decisions.
+
+6. **Q:** “How does parking uncertainty impact your behavior? For example, do you arrive earlier than you want, skip campus, park outside, risk a fine, or change your plans?”  
+   **Purpose:** Measure real behavioral impact and downstream consequences to show why the problem matters.
+
+7. **Q:** “Tell me about a time you could not park or it took too long. What did you do instead, and what was the cost for you? Time, money, stress, safety, missing a class.”  
+   **Purpose:** Quantify the cost of failure and identify alternatives users choose when the parking lot fails them.
+
+8. **Q (optional):** “How do you feel about a reservation or queue system? Under what conditions would it feel fair to you, and what would make you reject it?”  
+   **Purpose:** Test the reservation concept, identify fairness expectations, abuse risks, and acceptance criteria.
+
 
 ---
 
@@ -90,7 +91,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Date and duration:** [fill]  
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
-**Evidence interviewer is Gabriel:** [fill]
 
 #### Questions asked + purpose
 1. **Q:** [fill]  
@@ -122,7 +122,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Date and duration:** [fill]  
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
-**Evidence interviewer is Catalina:** [fill]
 
 #### Questions asked + purpose
 1. **Q:** [fill]  
@@ -154,7 +153,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Date and duration:** [fill]  
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
-**Evidence interviewer is Mauricio:** [fill]
 
 #### Questions asked + purpose
 1. **Q:** [fill]  
@@ -186,7 +184,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Date and duration:** [fill]  
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
-**Evidence interviewer is Julian:** [fill]
 
 #### Questions asked + purpose
 1. **Q:** [fill]  
