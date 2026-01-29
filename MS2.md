@@ -165,34 +165,35 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### INT-05 (Interviewer: Julian)
-**Problem:** [1 / 2 / 3 / 4]  
-**Interviewee profile:** [fill]  
+### INT-05 (Interviewer: Julian Ferreira)
+**Problem:** University Gastronomic Offer
+**Interviewee profile:** Student who frequently eats on campus or regularly uses the university’s food services  
 **Date and duration:** [fill]  
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
-#### Questions asked + purpose
-1. **Q:** [fill]  
-   **Purpose:** [fill]
-2. **Q:** [fill]  
-   **Purpose:** [fill]
-3. **Q:** [fill]  
-   **Purpose:** [fill]
-4. **Q:** [fill]  
-   **Purpose:** [fill]
-5. **Q:** [fill]  
-   **Purpose:** [fill]
-6. **Q:** [fill]  
-   **Purpose:** [fill]
-7. **Q:** [fill]  
-   **Purpose:** [fill]
-8. **Q:** [fill]  
-   **Purpose:** [fill]
-9. **Q (optional):** [fill]  
-   **Purpose:** [fill]
-10. **Q (optional):** [fill]  
-    **Purpose:** [fill]
+
+ 1. **Q:** “To start, can you describe a typical day when you eat on campus: what time you usually eat, how often you buy food at the university, and what usually influences that decision?”  
+**Purpose:** Establish baseline habits and frequency, identify the user type (regular buyer vs. occasional), and uncover constraints such as schedule, time availability, and budget.
+
+2. **Q:** “Think about the last time you bought food on campus. Walk me through exactly what happened from the moment you felt hungry until you had your food—or decided not to buy anything.”  
+**Purpose:** Capture a real and concrete food-selection journey, identify steps in the process, and surface friction points or delays.
+
+3. **Q:** “Where do you feel you lose the most time or energy in that process? If you had to pick one moment that is the most frustrating or stressful, which is it and why?”  
+**Purpose:** Pinpoint the biggest pain point and emotional peak to prioritize what matters most to users.
+
+4. **Q:** “How do you usually decide where to eat on campus? Do you rely on past experience, recommendations from friends, WhatsApp groups, what you see when you arrive, or just pick whatever is closest?”  
+**Purpose:** Understand current decision heuristics and informal workarounds, and validate the core uncertainty and information gaps.
+
+5. **Q:** “When you are deciding where to eat, what information do you wish you had at that moment? For example: menu details, prices, estimated wait time, crowd level, dietary options, or location.”  
+**Purpose:** Identify the specific information needs that reduce uncertainty and enable faster, better decisions.
+
+6. **Q:** “How does uncertainty around campus food options affect your behavior? For example, do you skip meals, eat something you don’t really want, bring food from home, leave campus, or eat later than planned?”  
+**Purpose:** Measure behavioral impact and downstream consequences to show why the problem matters.
+
+7. **Q:** “Tell me about a time when eating on campus didn’t work out—maybe the line was too long, the food wasn’t available, or it wasn’t worth the price. What did you do instead, and what was the cost for you? Time, money, stress, or missing an activity.”  
+**Purpose:** Quantify the cost of failure and identify alternatives users choose when the campus food system fails.
+
 
 ---
 
