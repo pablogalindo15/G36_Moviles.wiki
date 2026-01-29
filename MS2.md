@@ -8,7 +8,7 @@
 - Gabriel Padilla
 - Catalina Velez
 - Mauricio
-- Julian
+- Julian Ferreira
 
 ### Evidence links folder (single place for everything)
 - Shared folder link (audios, transcripts, images, video): **[PASTE LINK HERE]**
