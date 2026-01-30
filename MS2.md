@@ -129,7 +129,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-03 (Interviewer: Catalina Velez)
 **Problem:** 1. University Gastronomic Offer 
 **Interviewee profile:** Economics student
-**Date and duration:** 1/29/2026
+**Date and duration:** 1/29/2026 - 3 min
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
