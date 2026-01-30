@@ -115,13 +115,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. 
+1. The interviewee already has in place some sort of Finance tracking system in place
 
-2. 
+2. Although he tracks his expenses relatively closely, he lacks of a budgeting tool since he sometimes gets surprised with his own spending
 
-3. 
+3. The Bank movements app could / should be the cornerstone for this project since it already has the information of the transaction so the user wouldn't need to manually add them, creating friction
 
-4.
+4. The interviewee is a student with no significant income nor expenses, therefore it would be interesting and relevant to conduct further interviews with people who already take on more responsibilities financially speaking
 
 
 ---
