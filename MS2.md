@@ -127,7 +127,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### INT-03 (Interviewer: Catalina Velez)
-**Problem:** [1 / 2 / 3 / 4]  
+**Problem:** 1. University Gastronomic Offer 
 **Interviewee profile:** [fill]
 **Date and duration:** [fill]
 **Full audio link:** [link]  
