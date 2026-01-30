@@ -56,7 +56,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Problem:** 2 (Los Andes Parking App)  
 **Interviewee profile:** Student who comes to campus by car (driver) or frequently uses the Los Andes parking lot  
 **Date and duration:** [YYYY-MM-DD], ~[15–25] minutes  
-**Full audio link:** [PASTE LINK HERE]  
+**Full audio link:** https://uniandes-my.sharepoint.com/:u:/r/personal/jm_ferreira_uniandes_edu_co/Documents/Interview%20Audio-Video-Transcripts/[Pablo_Galindo.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/jm_ferreira_uniandes_edu_co/Documents/Interview%20Audio-Video-Transcripts/Pablo_Galindo.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fDoepz)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fDoepz  
 **Transcript link (optional):** [PASTE LINK HERE]  
 
 #### Questions asked + purpose
