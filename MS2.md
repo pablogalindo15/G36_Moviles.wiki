@@ -542,43 +542,11 @@ List your top insights and cite the evidence.
 ## 7. Prototype Blueprint Video (Max 1 point)
 > Requirement: 1 video showing the solution prototype blueprint and a description. Must include evidence every member contributed.
 
-### 7.1 Prototype overview
-- Solution prototyped: [Solution A from section 6.6]
-- Format: [wireframes / storyboard / clickable prototype / blueprint diagram]
-- Prototype link (if interactive): [link]
+- [VIDEO PROTOTIPO](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_ferreira_uniandes_edu_co/IQAYVw0o-qUqQYBZJgudYvxrARCpHBvfXKtK1vu3UvrPrb0?e=VHMuoF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-### 7.2 Blueprint assets (images)
-- Blueprint image 1: ![Blueprint 1](PASTE_IMAGE_LINK_HERE)
-- Blueprint image 2 (optional): ![Blueprint 2](PASTE_IMAGE_LINK_HERE)
 
-### 7.3 Prototype walkthrough video
-- Video link: **[PASTE LINK HERE]**
-- Duration: [mm:ss]
-- What the video covers:
-  - User problem recap
-  - Blueprint explanation
-  - How it addresses journey map pain points
-  - How it improves the “What / How / Why” situations
 
-### 7.4 Evidence of contribution by each member
-> Each bullet should include a link to the artifact or a timestamp in the video.
 
-- **Pablo Galindo:** [what you did] | Evidence link: [link] | (optional) video timestamp: [mm:ss]
-- **Gabriel Padilla:** [what you did] | Evidence link: [link] | (optional) video timestamp: [mm:ss]
-- **Catalina Velez:** [what you did] | Evidence link: [link] | (optional) video timestamp: [mm:ss]
-- **Mauricio:** [what you did] | Evidence link: [link] | (optional) video timestamp: [mm:ss]
-- **Julian:** [what you did] | Evidence link: [link] | (optional) video timestamp: [mm:ss]
 
 ---
 
-## 8. Final Quality Check (Before you stop editing)
-- [ ] MS2 page exists and is readable.
-- [ ] The 4 problems are listed in section 1.
-- [ ] 5 interviews are included, 1 per member, with verifiable evidence links.
-- [ ] Interview structures include “question + purpose” for every interview.
-- [ ] Highlight reel is under 5 minutes and linked.
-- [ ] Each interview has 4 complete situations with What / How / Why.
-- [ ] At least 2 journey maps are embedded as clear images.
-- [ ] Brainstorming shows a trace from evidence to solution.
-- [ ] Prototype blueprint video is linked and every member’s contribution is evidenced.
-- [ ] You stop editing before the deadline (avoid any last-minute wiki edits).
