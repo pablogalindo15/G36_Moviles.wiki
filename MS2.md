@@ -97,7 +97,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Problem:** 3) Smart Finance and Spending Habit Tracker
 **Interviewee profile:** Medicine Student
 **Date and duration:** Thursday January 29th. Duration: ~3 minutes
-**Full audio link:** [link]  
+**Full audio link:** [[link]](https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FGabriel%20Padilla%20%20Interview%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea1bec02b%2Df789%2D45aa%2D8c9d%2D8532c394eb85)  
 **Transcript link (optional):** [link]  
 
 #### Questions asked + purpose
