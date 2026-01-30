@@ -9,6 +9,7 @@
 - Catalina Velez
 - Mauricio
 - Julian Ferreira
+- Juan Pablo Rivera
 
 ### Evidence links folder (single place for everything)
 - Shared folder link (audios, transcripts, images, video): **[PASTE LINK HERE]**
@@ -22,6 +23,8 @@
 | INT-03 | Catalina Velez | Problem __ | __ | [link] | [link] |
 | INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
 | INT-05 | Julian Ferreira| University Gastronomic Offer | __ | [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=aXzr4J) | [link] |
+| INT-06 | Juan Pablo Rivera | Problem __ | __ | [link] | [link] |
+
 
 
 ---
@@ -197,6 +200,47 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
+### INT-06 (Interviewer: Juan Pablo Rivera)
+**Problem:** Lack of control over daily spending and accumulation of small expenses  
+**Interviewee profile:** University student financially dependent on parental allowance, no salaried income, currently in an internship period  
+**Date and duration:** [2026-01-29], ~[9] minutes  
+**Full audio link:** [Audio]  
+**Transcript link (optional):** [Transcript]  
+
+1. **Q:** “To start, can you tell me a bit about your current situation as a student? Do you work, receive an allowance, a scholarship, or family support?”  
+   **Purpose:** Establish the financial context and main income sources that shape spending behavior.
+
+2. **Q:** “Do you have an approximate monthly budget?”  
+   **Purpose:** Assess whether the interviewee defines spending limits and has baseline budget awareness.
+
+3. **Q:** “How do you usually manage your day-to-day expenses? Do you use an app, notes, Excel, or do you keep it in your head?”  
+   **Purpose:** Identify current expense-tracking methods and reliance on manual or mental tracking.
+
+4. **Q:** “What type of expenses do you feel get most out of control, such as snacks, food, transportation, or outings?”  
+   **Purpose:** Confirm that small, frequent expenses are a primary source of financial leakage.
+
+5. **Q:** “Do small daily expenses affect your ability to pay for important things like transportation or social plans?”  
+   **Purpose:** Validate the real-world impact of micro-expenses on essential spending.
+
+6. **Q:** “When you exceed your monthly budget, do you usually realize it before, during, or after it happens?”  
+   **Purpose:** Understand the timing of financial awareness and the need for real-time feedback.
+
+7. **Q:** “Have you ever kept paying for a subscription you were no longer using?”  
+   **Purpose:** Validate the problem of forgotten or unnecessary recurring subscriptions.
+
+8. **Q:** “Have you ever tried using a finance app before? What did you dislike about it?”  
+   **Purpose:** Identify pain points in existing solutions, especially friction from manual input.
+
+9. **Q:** “If an app connected automatically to Apple Pay or Google Pay and categorized your expenses in real time, would it be more useful than what you’ve used before?”  
+   **Purpose:** Validate the perceived value of automation and real-time expense categorization.
+
+10. **Q:** “Would you be willing to pay for an app that helps you manage and save money effectively?”  
+    **Purpose:** Evaluate perceived value and willingness to pay, supporting idea feasibility.
+
+
+
+---
+
 ## 3. Interview Summary Audio (Max 2 points)
 > Deliver 1 highlight reel audio under 5 minutes with the best clips. Also provide full audio or transcripts for each interview.
 
@@ -211,6 +255,11 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - INT-03 full audio: [link] | transcript (optional): [link]
 - INT-04 full audio: [link] | transcript (optional): [link]
 - INT-05 full audio: [link] | transcript (optional): [link]
+
+---
+
+
+
 
 ---
 
