@@ -370,25 +370,27 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### 4.3 INT-03 Situations
-#### Situation 1 (ID: INT-03-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
 
-#### Situation 2 (ID: INT-03-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### Situation 1 (ID: INT-03-S1)
+- **What:** The student defaults to familiar restaurants near the university due to limited time between classes.
+- **How:** When facing a short break, the student avoids searching or comparing options and goes directly to places they already know are fast and reliable.
+- **Why:** The student wants to reduce the risk of long waiting times or slow service that could cause them to arrive late to class.
 
-#### Situation 3 (ID: INT-03-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### Situation 2 (ID: INT-03-S2)
+- **What:** The student struggles to choose where to eat due to unclear or overwhelming information across different platforms.
+- **How:** The student switches between apps, scrolls through reviews and menus, and compares distances and prices without reaching a clear decision.
+- **Why:** The lack of concise, student-relevant information creates decision fatigue and increases perceived risk.
 
-#### Situation 4 (ID: INT-03-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### Situation 3 (ID: INT-03-S3)
+- **What:** The student experiences peak stress after committing to a restaurant without knowing if it will be crowded or slow.
+- **How:** While walking to the restaurant, the student repeatedly checks the time and mentally questions whether the choice was correct.
+- **Why:** Uncertainty about waiting time and service speed threatens the student’s ability to return to class on time.
+
+### Situation 4 (ID: INT-03-S4)
+- **What:** The student prioritizes estimated waiting time over ratings when choosing a restaurant.
+- **How:** The student compares options based on total time cost, preferring predictable short waits over uncertain alternatives.
+- **Why:** Time predictability is more valuable than popularity or ratings in a tight academic schedule.
+
 
 ---
 
