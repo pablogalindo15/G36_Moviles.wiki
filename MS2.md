@@ -153,14 +153,10 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. 
-
-2. 
-
-3.
-
-4. 
-
+1. Students prioritize proximity, speed, and affordability over discovering new restaurants. Even when they express interest in trying new places, time constraints between classes often push them to choose familiar options.
+2. The abundance of options combined with limited and inconsistent information leads students to feel overwhelmed. As a result, they often abandon the search process and default to habitual choices.
+3. Students place higher trust in recommendations and reviews from other students than in generic online ratings. They value opinions from people who share similar schedules, budgets, and expectations.
+4. Students are highly sensitive to price, but often avoid trying new restaurants due to unclear or unreliable pricing information. The lack of visible menus or price ranges creates uncertainty, which discourages exploration.
 ---
 
 ### INT-04 (Interviewer: Mauricio Martinez)
