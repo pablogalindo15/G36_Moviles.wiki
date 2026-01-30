@@ -191,13 +191,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
    **Purpose:** To explore social scheduling needs and collaborative challenges among students.
 8. **Q:** What strategies do you currently use to figure out when your friends are free, and how effective or inefficient do you find this process?
    **Purpose:** To understand existing workarounds and identify opportunities for automation or improvement.
-9. **Q (optional):** How useful would it be for you to have a tool that automatically shows which of your friends are available at a specific time, and in what situations would you use it? 
+9. **Q:** How useful would it be for you to have a tool that automatically shows which of your friends are available at a specific time, and in what situations would you use it? 
    **Purpose:** To validate interest in a potential solution and understand its perceived value.
-10. **Q (optional):** If the tool you currently use to manage your schedule were no longer available, what alternative methods would you rely on to keep track of your classes?
+10. **Q:** If the tool you currently use to manage your schedule were no longer available, what alternative methods would you rely on to keep track of your classes?
     **Purpose:** To assess dependency on current tools and identify fallback behaviors.
-11. **Q (optional):** How do you currently keep track of your grades throughout the semester, and what tools or methods do you use to monitor your academic performance?
+11. **Q:** How do you currently keep track of your grades throughout the semester, and what tools or methods do you use to monitor your academic performance?
    **Purpose:** To understand how students manage academic performance beyond scheduling.
-12. **Q (optional):** Do you feel that your current method for tracking grades is time-consuming or prone to mistakes, and why?
+12. **Q:** Do you feel that your current method for tracking grades is time-consuming or prone to mistakes, and why?
    **Purpose:** To identify additional pain points related to manual processes and potential product expansion opportunities.
 
 **Insights:** 
