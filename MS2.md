@@ -81,6 +81,15 @@ An app to coordinate schedules with friends, find common free time, and plan act
 7. **Q:** “Tell me about a time you could not park or it took too long. What did you do instead, and what was the cost for you? Time, money, stress, safety, missing a class.”  
    **Purpose:** Quantify the cost of failure and identify alternatives users choose when the parking lot fails them.
 
+**Insights:** 
+1. 
+
+2. 
+
+3
+
+4. 
+
 ---
 
 ### INT-02 (Interviewer: Gabriel Padilla)
