@@ -83,13 +83,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. 
+1. **The stress comes from uncertainty:** The worst part is leaving one full lot and driving to another without knowing if it will also be full, especially during peak traffic.
 
-2. 
+2. **Wait-time info would change decisions:** An estimated wait time is more useful than “spots available” because it tells him whether it’s smarter to stay in line or move.
 
-3.
+3. **Parking delays affect classes:** Even when he leaves earlier than needed, he can still arrive late or miss the whole class.
 
-4. 
+4. **No monthly spot means trial-and-error:** Without a reserved monthly space, he ends up “parking hopping” between lots and sometimes parking far away and walking to campus.
 
 ---
 
@@ -114,13 +114,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. **The stress comes from uncertainty:** The worst part is leaving one full lot and driving to another without knowing if it will also be full, especially during peak traffic.
+1. 
 
-2. **Wait-time info would change decisions:** An estimated wait time is more useful than “spots available” because it tells him whether it’s smarter to stay in line or move.
+2. 
 
-3. **Parking delays affect classes:** Even when he leaves earlier than needed, he can still arrive late or miss the whole class.
+3. 
 
-4. **No monthly spot means trial-and-error:** Without a reserved monthly space, he ends up “parking hopping” between lots and sometimes parking far away and walking to campus.
+4.
 
 
 ---
