@@ -369,27 +369,33 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.3 INT-03 Situations
+### 4.3 INT-03 Situations CATALINA - University Gastronomic Offer
 
 ### Situation 1 (ID: INT-03-S1)
-- **What:** The student defaults to familiar restaurants near the university due to limited time between classes.
-- **How:** When facing a short break, the student avoids searching or comparing options and goes directly to places they already know are fast and reliable.
-- **Why:** The student wants to reduce the risk of long waiting times or slow service that could cause them to arrive late to class.
+- ***What:*** The student consistently defaults to familiar restaurants located near the university when deciding where to eat between classes, even if they feel bored with those options or would like more variety.
+- ***How:*** Faced with a limited break, the student avoids opening multiple apps or comparing alternatives and instead relies on past experience, choosing places they know have predictable service speed and acceptable prices.
+- ***Why:*** The student prioritizes punctuality and stress reduction, assuming that trying a new restaurant introduces uncertainty around waiting times, service speed, and overall experience, which could result in arriving late to class.
+
+---
 
 ### Situation 2 (ID: INT-03-S2)
-- **What:** The student struggles to choose where to eat due to unclear or overwhelming information across different platforms.
-- **How:** The student switches between apps, scrolls through reviews and menus, and compares distances and prices without reaching a clear decision.
-- **Why:** The lack of concise, student-relevant information creates decision fatigue and increases perceived risk.
+- ***What:*** The student spends a significant amount of time searching for restaurants but struggles to make a confident decision due to excessive or poorly structured information.
+- ***How:*** They move between platforms such as Google Maps and social media, reading reviews, checking menus, and estimating distances, often revisiting the same options without reaching a clear conclusion.
+- ***Why:*** The lack of concise, relevant, and student-focused information increases cognitive load, causing decision fatigue and leading the student to either rush a choice or abandon the search entirely.
+
+---
 
 ### Situation 3 (ID: INT-03-S3)
-- **What:** The student experiences peak stress after committing to a restaurant without knowing if it will be crowded or slow.
-- **How:** While walking to the restaurant, the student repeatedly checks the time and mentally questions whether the choice was correct.
-- **Why:** Uncertainty about waiting time and service speed threatens the student’s ability to return to class on time.
+- ***What:*** The student experiences the highest level of stress after committing to a restaurant and walking toward it without knowing whether the choice will actually fit their time constraints.
+- ***How:*** While walking, the student constantly checks the time, reconsiders alternative options, and mentally prepares for the possibility of encountering long lines, slow service, or unexpected delays.
+- ***Why:*** This uncertainty transforms a routine activity into a high-pressure situation, as a poor decision directly affects the student’s ability to return to class on time and maintain academic performance.
+
+---
 
 ### Situation 4 (ID: INT-03-S4)
-- **What:** The student prioritizes estimated waiting time over ratings when choosing a restaurant.
-- **How:** The student compares options based on total time cost, preferring predictable short waits over uncertain alternatives.
-- **Why:** Time predictability is more valuable than popularity or ratings in a tight academic schedule.
+- ***What:*** The student bases their final restaurant choice primarily on perceived waiting or service time rather than popularity, ratings, or visual appeal.
+- ***How:*** They compare options by estimating total time cost, including walking time, potential queue duration, and speed of service, preferring options that feel predictable and controllable.
+- ***Why:*** In the context of a tight academic schedule, time predictability provides a stronger sense of control and reliability than general quality indicators, making it the dominant factor in decision-making.
 
 
 ---
