@@ -238,13 +238,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. 
+1. Price and student budget are the primary drivers of food decisions on campus, especially when the student eats alone.
 
-2. 
+2. The most stressful moment is arriving at a restaurant and finding it full or with long lines, which forces waiting or changing plans.
 
-3.
+3. Students rely mainly on past experience and informal recommendations because clear information about menus and prices is not easily available.
 
-4. 
+4. Uncertainty around availability and wait times creates mental stress, as switching food options requires extra effort and reduces satisfaction.
 
 
 ---
