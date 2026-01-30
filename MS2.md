@@ -112,6 +112,16 @@ An app to coordinate schedules with friends, find common free time, and plan act
 5. **Q:** Cuéntame sobre algún hábito que hayas intentado cambiar para ahorrar (como cocinar más en casa o cancelar suscripciones). ¿Por qué funcionó o por qué falló? ¿Qué te habría ayudado a mantener el hábito?
    **Purpose:** Cuantificar el costo del fracaso al intentar cambiar hábitos. Ayuda a identificar qué funciones (gamificación, alertas, visualizaciones) son necesarias para el largo plazo.
 
+**Insights:** 
+
+1. **The stress comes from uncertainty:** The worst part is leaving one full lot and driving to another without knowing if it will also be full, especially during peak traffic.
+
+2. **Wait-time info would change decisions:** An estimated wait time is more useful than “spots available” because it tells him whether it’s smarter to stay in line or move.
+
+3. **Parking delays affect classes:** Even when he leaves earlier than needed, he can still arrive late or miss the whole class.
+
+4. **No monthly spot means trial-and-error:** Without a reserved monthly space, he ends up “parking hopping” between lots and sometimes parking far away and walking to campus.
+
 
 ---
 
@@ -144,6 +154,16 @@ An app to coordinate schedules with friends, find common free time, and plan act
 10. **Q (optional):** [fill]  
     **Purpose:** [fill]
 
+**Insights:** 
+
+1. 
+
+2. 
+
+3.
+
+4. 
+
 ---
 
 ### INT-04 (Interviewer: Mauricio)
@@ -175,6 +195,16 @@ An app to coordinate schedules with friends, find common free time, and plan act
 10. **Q (optional):** [fill]  
     **Purpose:** [fill]
 
+**Insights:** 
+
+1. 
+
+2. 
+
+3.
+
+4. 
+
 ---
 
 ### INT-05 (Interviewer: Julian Ferreira)
@@ -205,6 +235,16 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 7. **Q:** “Tell me about a time when eating on campus didn’t work out—maybe the line was too long, the food wasn’t available, or it wasn’t worth the price. What did you do instead, and what was the cost for you? Time, money, stress, or missing an activity.”  
 **Purpose:** Quantify the cost of failure and identify alternatives users choose when the campus food system fails.
+
+**Insights:** 
+
+1. 
+
+2. 
+
+3.
+
+4. 
 
 
 ---
@@ -246,6 +286,15 @@ An app to coordinate schedules with friends, find common free time, and plan act
 10. **Q:** “Would you be willing to pay for an app that helps you manage and save money effectively?”  
     **Purpose:** Evaluate perceived value and willingness to pay, supporting idea feasibility.
 
+**Insights:** 
+
+1. 
+
+2. 
+
+3.
+
+4. 
 
 
 ---
@@ -388,6 +437,29 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
+### 4.6 INT-06 Situations
+#### Situation 1 (ID: INT-05-S1)
+- **What:** [fill]
+- **How:** [fill]
+- **Why:** [fill]
+
+#### Situation 2 (ID: INT-05-S2)
+- **What:** [fill]
+- **How:** [fill]
+- **Why:** [fill]
+
+#### Situation 3 (ID: INT-05-S3)
+- **What:** [fill]
+- **How:** [fill]
+- **Why:** [fill]
+
+#### Situation 4 (ID: INT-05-S4)
+- **What:** [fill]
+- **How:** [fill]
+- **Why:** [fill]
+
+---
+
 ## 5. Journey Maps (Max 2 points)
 > Requirement: at least 2 journey maps based on interviews, with images that are readable and clearly presented.
 > Best practice: explicitly reference which interviews and situations support each stage.
@@ -401,16 +473,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Journey Map image:**  
 ![Journey Map 1](PASTE_IMAGE_LINK_HERE)
 
-#### Map explanation (tie to evidence)
-- **Stage 1:** [fill]  
-  - Actions: [fill]
-  - Pain points: [fill]
-  - Evidence: [situation IDs]
-  - Opportunity: [fill]
-- **Stage 2:** [fill]
-- **Stage 3:** [fill]
-- **Stage 4:** [fill]
-
 ---
 
 ### 5.2 Journey Map 2
@@ -421,12 +483,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Journey Map image:**  
 ![Journey Map 2](PASTE_IMAGE_LINK_HERE)
-
-#### Map explanation (tie to evidence)
-- **Stage 1:** [fill]
-- **Stage 2:** [fill]
-- **Stage 3:** [fill]
-- **Stage 4:** [fill]
 
 ---
 
