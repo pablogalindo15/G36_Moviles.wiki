@@ -128,32 +128,28 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ### INT-03 (Interviewer: Catalina Velez)
 **Problem:** 1. University Gastronomic Offer 
-**Interviewee profile:** [fill]
-**Date and duration:** [fill]
+**Interviewee profile:** Economics student
+**Date and duration:** 1/29/2026
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
 #### Questions asked + purpose
-1. **Q:** [fill]  
-   **Purpose:** [fill]
-2. **Q:** [fill]  
-   **Purpose:** [fill]
-3. **Q:** [fill]  
-   **Purpose:** [fill]
-4. **Q:** [fill]  
-   **Purpose:** [fill]
-5. **Q:** [fill]  
-   **Purpose:** [fill]
-6. **Q:** [fill]  
-   **Purpose:** [fill]
-7. **Q:** [fill]  
-   **Purpose:** [fill]
-8. **Q:** [fill]  
-   **Purpose:** [fill]
-9. **Q (optional):** [fill]  
-   **Purpose:** [fill]
-10. **Q (optional):** [fill]  
-    **Purpose:** [fill]
+1. **Q:** How often do you eat near the university?
+   **Purpose:** To understand the frequency of consumption within the university’s surrounding gastronomic offer.
+2. **Q:** How do you usually decide which restaurant to go to near the university?
+   **Purpose:** To identify current decision-making processes, tools, and information sources (apps, recommendations, habits).
+3. **Q:** What factors are most important to you when choosing where to eat near the university?  
+   **Purpose:** To identify key decision drivers such as price, proximity, time, quality, or convenience.
+4. **Q:** Do you usually go to the same places? Why?
+   **Purpose:** To detect patterns of repetition, loyalty, or lack of exploration in nearby restaurant options.
+5. **Q:** Have you ever spent time looking for a place to eat and ended up going to the same place as always?
+   **Purpose:** To identify friction points and inefficiencies in the restaurant discovery process.
+6. **Q:** What frustrates you the most when looking for restaurants near the university? 
+   **Purpose:** To uncover main pain points related to information accuracy, accessibility, or overall experience.
+7. **Q:** How likely would you be to download an app focused only on restaurants near the university?
+   **Purpose:** To measure initial interest and adoption intent.
+8. **Q:** What would that app need to have for you to definitely use it? 
+   **Purpose:** To identify key features and value propositions for the app design.
 
 **Insights:** 
 
