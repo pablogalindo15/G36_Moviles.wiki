@@ -56,8 +56,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Problem:** 2 (Los Andes Parking App)  
 **Interviewee profile:** Student who comes to campus by car (driver) or frequently uses the Los Andes parking lot  
 **Date and duration:** [YYYY-MM-DD], ~[15–25] minutes  
-**Full audio link:** https://uniandes-my.sharepoint.com/:u:/r/personal/jm_ferreira_uniandes_edu_co/Documents/Interview%20Audio-Video-Transcripts/[Pablo_Galindo.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/jm_ferreira_uniandes_edu_co/Documents/Interview%20Audio-Video-Transcripts/Pablo_Galindo.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fDoepz)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fDoepz  
-**Transcript link (optional):** [PASTE LINK HERE]  
+**Full audio link:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAapApVQ07mTbA3Ipn17vGCAUXuQaLg0v9XRERfHId2_QY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z3hcou)
 
 #### Questions asked + purpose
 
@@ -249,12 +248,6 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - Duration: [mm:ss]
 - What it contains: 5 short segments (INT-01 to INT-05)
 
-### 3.2 Full evidence per interview
-- INT-01 full audio: [link] | transcript (optional): [link]
-- INT-02 full audio: [link] | transcript (optional): [link]
-- INT-03 full audio: [link] | transcript (optional): [link]
-- INT-04 full audio: [link] | transcript (optional): [link]
-- INT-05 full audio: [link] | transcript (optional): [link]
 
 ---
 
@@ -266,26 +259,30 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ## 4. Situations (Max 2 points)
 > Requirement: 4 complete situations per interview, using What / How / Why.
 
-### 4.1 INT-01 Situations
-#### Situation 1 (ID: INT-01-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### 4.1 INT-01 Situations: PABLO GALINDO - Los Andes Parking App
+#### Situation 1 (ID: INT-01-S1) — Planning extra early due to parking uncertainty
+- **What:** Felipe organizes his morning around the fear of traffic and not finding parking. On days with peak hours (around 8:00 a.m. or afternoons), he anticipates that both the roads and the parking search will be messy and time-consuming, so he leaves earlier than he would like.
+- **How:** He changes his departure time depending on the class schedule. If the class is very early, he relies on lighter traffic and can leave later. If it is a peak time, he deliberately leaves with a large buffer to reduce the risk of arriving late because of parking.
+- **Why:** He wants control over his time and prefers the comfort and independence of driving, but he also wants to avoid the stress and academic consequences of parking delays. He assumes that leaving early is the only reliable way to protect himself from an unpredictable parking situation.
+- **Who:** Felipe (student driver), indirectly his classmates/professors (because lateness affects attendance and class performance), and the broader traffic/parking system around campus.
 
-#### Situation 2 (ID: INT-01-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 2 (ID: INT-01-S2) — “Parking hopping” between lots when the first option is full
+- **What:** Felipe arrives intending to park, but the first lot (ECD) is full and has a line. He cannot wait because he has a class, so he drives to another option (CityU), finds another line, fails again, and ends up spending 15–30 minutes circling and moving between lots until he finally finds a spot far away, then walks to campus.
+- **How:** He follows a trial-and-error sequence: attempt Lot A, see it is full, evaluate the line vs. class urgency, abandon the line, drive to Lot B, repeat. The experience is amplified by heavy congestion in the area, making even short distances between lots feel slow and frustrating.
+- **Why:** He is trying to optimize for arriving on time, but he lacks reliable information about availability. He assumes waiting in an unknown line is too risky, yet driving to another lot is also uncertain. Without a monthly reserved spot (which he had before), he is forced into this “search mode.”
+- **Who:** Felipe (driver), parking lot attendants and other drivers in the lines, and campus traffic around Los Andes (which increases delay between lots).
 
-#### Situation 3 (ID: INT-01-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 3 (ID: INT-01-S3) — Peak stress moment: moving to a second lot with no guarantee
+- **What:** The most stressful moment for Felipe happens when he discovers his target lot is full during peak hours and must move to a second lot that is physically close but practically slow to reach due to traffic, while not knowing if that second lot will also be full.
+- **How:** He experiences stress while creeping through traffic between two nearby points, constantly calculating time, thinking about his class start time, and carrying the uncertainty of whether the next lot will even work. The stress is not only “no parking,” but the forced, slow, uncertain transition.
+- **Why:** The uncertainty is the core driver of stress: he is making time-critical decisions without real data. He assumes that any wrong choice (waiting or moving) can cost him a class, and the lack of certainty turns a simple commute into a high-pressure decision-making process.
+- **Who:** Felipe, other drivers competing for the same limited spaces, and the traffic conditions around campus that turn short moves into long delays.
 
-#### Situation 4 (ID: INT-01-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 4 (ID: INT-01-S4) — Choosing to wait or leave depends on estimated wait time
+- **What:** When Felipe sees a line, the single most valuable piece of information for him is the estimated time to get a spot. He would rather wait 10 minutes for a spot than waste more time driving to another lot with unknown conditions.
+- **How:** He frames the decision as a comparison: “wait time here” versus “search time elsewhere.” If the estimated wait time is short, he stays. If it is long or unclear, he leaves and tries another lot. He values a time estimate more than a raw occupancy number because it directly supports his decision.
+- **Why:** His goal is to minimize total time lost and avoid missing class. He assumes that occupancy alone is misleading because “0 spots” might become “a spot in 10 minutes,” and making the wrong choice can lead to lateness or missing the full class.
+- **Who:** Felipe, other drivers in the queue (whose movements affect the wait time), parking staff/logistics (who influence turnover speed), and indirectly professors/class sessions affected by student lateness.
 
 ---
 
