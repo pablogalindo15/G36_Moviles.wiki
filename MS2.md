@@ -18,7 +18,7 @@
 ### Who did which interview (must be 1 per member)
 | Interview ID | Interviewer | Problem | Interviewee profile | Full audio link | Transcript link (optional) |
 |---|---|---|---|---|---|
-| INT-01 | Pablo Galindo | Los Andes Parking App | __ | https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAapApVQ07mTbA3Ipn17vGCAUXuQaLg0v9XRERfHId2_QY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z3hcou | [link] |
+| INT-01 | Pablo Galindo | Los Andes Parking App | __ | [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAapApVQ07mTbA3Ipn17vGCAUXuQaLg0v9XRERfHId2_QY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z3hcou) | [link] |
 | INT-02 | Gabriel Padilla | Problem __ | __ | [link] | [link] |
 | INT-03 | Catalina Velez | Problem __ | __ | [link] | [link] |
 | INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
