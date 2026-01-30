@@ -130,7 +130,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Problem:** 1. University Gastronomic Offer 
 **Interviewee profile:** Economics student
 **Date and duration:** 1/29/2026 - 3 min
-**Full audio link:** [link]  
+**Full audio link:** [link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_velezp2_uniandes_edu_co/IQCxcGtFu7tRS6rRapnSmzBrAaUQT54KBEH1iAnD1BcPt9I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gHTW9C) 
 **Transcript link (optional):** [link]  
 
 #### Questions asked + purpose
