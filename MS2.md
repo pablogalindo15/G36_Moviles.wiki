@@ -167,7 +167,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### INT-04 (Interviewer: Mauricio)
+### INT-04 (Interviewer: Mauricio Martinez)
 **Problem:** Smart Schedule and Friends Planner App
 **Interviewee profile:** Industrial Ingineer Student
 **Date and duration:** Thursday January 29th. Duration: ~8 minutes 
