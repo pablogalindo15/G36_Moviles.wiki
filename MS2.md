@@ -346,26 +346,30 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.2 INT-02 Situations
-#### Situation 1 (ID: INT-02-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### 4.2 INT-02 Situations: GABRIEL - Smart Finance App
+#### Situation 1 (ID: INT-02-S1) — Manual tracking fatigue vs. "Financial Blindness"
+- **What:** Joaquin maintains a basic record of his expenses, but he does it reactively. He often forgets to log "micro-expenses" (snacks, tips, small digital purchases), which creates a gap between his personal logs and his actual bank balance.
+- **How:** At the end of the day or week, he tries to reconstruct his spending by scrolling through bank notifications or relying on memory. If the numbers don't match, he gets frustrated, feels a sense of failure, and occasionally stops tracking altogether for several days.
+- **Why:** He wants to be responsible, but the data entry process is high-friction. He feels his current system is just a "rearview mirror"—it tells him what he already spent but doesn't help him stop the spend before it happens.
+- **Who:** Joaquin, Gabriel (observing the friction), and the small vendors where untracked cash/quick transactions occur.
 
-#### Situation 2 (ID: INT-02-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 2 (ID: INT-02-S2) — The "Social Outing Effect": Unplanned spending
+- **What:** When Joaquin goes out with friends, he completely loses track of his financial limits. The next morning, he experiences "sticker shock" or regret when seeing the total sum of multiple transactions (food, drinks, Ubers) that were never part of a plan.
+- **How:** He operates under a "live in the moment" mentality. Because he lacks a specific pre-set budget for "Night Out," he spends based on his total available balance until the night ends. He treats his entire savings as a single pool of money rather than buckets.
+- **Why:** He values social connection and doesn't want to feel restricted or like the "cheap friend," but he lacks a visual boundary that says, "You have $X left for tonight." He assumes that because there is money in the account, it is "safe" to spend.
+- **Who:** Joaquin, his circle of friends (social pressure), and leisure establishments.
 
-#### Situation 3 (ID: INT-02-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 3 (ID: INT-02-S3) — Mid-month anxiety due to lack of forecasting
+- **What:** Joaquin’s highest stress moment occurs mid-month. When a larger bill arrives or a friend suggests a plan, he isn't sure if his remaining money will comfortably cover his needs until the next "payday" or allowance.
+- **How:** He performs quick mental math, trying to predict upcoming fixed costs versus his current balance. Since he lacks "advanced insights" or a projected budget, he often resorts to extreme, unsustainable frugality for a few days out of fear of hitting zero.
+- **Why:** The lack of a forecasting tool forces him into a cycle of uncertainty. He knows what he has, but not what he will need. His goal is stability, but his current system only offers him a snapshot of the present.
+- **Who:** Joaquin and his recurring financial commitments (subscriptions, bills).
 
-#### Situation 4 (ID: INT-02-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 4 (ID: INT-02-S4) — Seeking a "Nudge" for better decision making
+- **What:** When faced with an impulsive purchase, Joaquin realizes he needs a clear signal of how that specific expense affects his long-term goals (e.g., saving for a new laptop or a trip).
+- **How:** Currently, he decides to buy based on immediate desire. He expressed to Gabriel that if he had a visualization of "opportunity cost" (e.g., "this pair of shoes equals 4 days of groceries"), his behavior would shift toward a more rational choice.
+- **Why:** He is a responsible person at heart, but he lacks "intelligence" in his pocket. He values a time-relative or goal-relative estimate more than just a raw spending number because it supports a "Go/No-Go" decision in real-time.
+- **Who:** Joaquin, Gabriel (identifying the need for insights), and Joaquin's future self (long-term goals).
 
 ---
 
