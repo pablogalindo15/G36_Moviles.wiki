@@ -168,8 +168,8 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-05 (Interviewer: Julian Ferreira)
 **Problem:** University Gastronomic Offer
 **Interviewee profile:** Student who frequently eats on campus or regularly uses the university’s food services  
-**Date and duration:** [2026-01-29], ~[6-7] minutes 
-**Full audio link:** [link]  
+**Date and duration:** [2026-01-29], ~[6-7] minutes
+**Full audio link:** [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=AocwhS) 
 **Transcript link (optional):** [link]  
 
 
