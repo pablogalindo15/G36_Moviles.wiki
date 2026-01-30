@@ -7,7 +7,7 @@
 - Pablo Galindo
 - Gabriel Padilla
 - Catalina Velez
-- Mauricio
+- Mauricio Martinez
 - Julian Ferreira
 - Juan Pablo Rivera
 
@@ -21,7 +21,7 @@
 | INT-01 | Pablo Galindo | Los Andes Parking App | __ | [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAapApVQ07mTbA3Ipn17vGCAUXuQaLg0v9XRERfHId2_QY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z3hcou) | [link] |
 | INT-02 | Gabriel Padilla | Smart Finance & Habit Tracker | __ | [[link]](https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FGabriel%20Padilla%20%20Interview%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea1bec02b%2Df789%2D45aa%2D8c9d%2D8532c394eb85) | [link] |
 | INT-03 | Catalina Velez | Problem __ | __ | [link] | [link] |
-| INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
+| INT-04 | Mauricio Martinez | Smart Schedule and Friends Planner App | __ | [link] | [link] |
 | INT-05 | Julian Ferreira| University Gastronomic Offer | __ | [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=aXzr4J) | [link] |
 | INT-06 | Juan Pablo Rivera | Smart Finance & Habit Tracker | __ | [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jp_riveras1_uniandes_edu_co/IQAYYOBR02hLRqFZ2eurDnf4AVKjf5Tt--_uney91OyTXwo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rh30dF) | [link] |
 
@@ -128,8 +128,8 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ### INT-03 (Interviewer: Catalina Velez)
 **Problem:** [1 / 2 / 3 / 4]  
-**Interviewee profile:** [fill]  
-**Date and duration:** [fill]  
+**Interviewee profile:** [fill]
+**Date and duration:** [fill]
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
@@ -168,43 +168,47 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### INT-04 (Interviewer: Mauricio)
-**Problem:** [1 / 2 / 3 / 4]  
-**Interviewee profile:** [fill]  
-**Date and duration:** [fill]  
+**Problem:** Smart Schedule and Friends Planner App
+**Interviewee profile:** Industrial Ingineer Student
+**Date and duration:** Thursday January 29th. Duration: ~8 minutes 
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
 #### Questions asked + purpose
-1. **Q:** [fill]  
-   **Purpose:** [fill]
-2. **Q:** [fill]  
-   **Purpose:** [fill]
-3. **Q:** [fill]  
-   **Purpose:** [fill]
-4. **Q:** [fill]  
-   **Purpose:** [fill]
-5. **Q:** [fill]  
-   **Purpose:** [fill]
-6. **Q:** [fill]  
-   **Purpose:** [fill]
-7. **Q:** [fill]  
-   **Purpose:** [fill]
-8. **Q:** [fill]  
-   **Purpose:** [fill]
-9. **Q (optional):** [fill]  
-   **Purpose:** [fill]
-10. **Q (optional):** [fill]  
-    **Purpose:** [fill]
+1. **Q:** Can you describe in detail what a typical day looks like for you during the academic semester, from the moment you wake up until you finish your classes? 
+   **Purpose:** To understand the student’s daily routine, time constraints, commuting habits, and how their academic schedule fits into their overall day.
+2. **Q:** How many courses are you currently taking this semester, and how would you describe the overall workload? 
+   **Purpose:** To identify the academic load the student is managing and assess how complex or demanding their schedule is.
+3. **Q:** How did you organize your class schedule for this semester, and what criteria did you use when deciding which days would be heavier or lighter? 
+   **Purpose:** To understand the student’s decision-making process when creating their schedule and the trade-offs they consider.
+4. **Q:** What tools or applications do you currently use to create and manage your class schedule, and why did you choose them?
+   **Purpose:** To identify existing solutions the student relies on and understand why those tools meet (or partially meet) their needs.
+5. **Q:** What difficulties or inconveniences have you experienced when creating or managing your schedule using your current method? 
+   **Purpose:** To uncover pain points, inefficiencies, and frustrations in the current scheduling process.
+6. **Q:** Have you ever made mistakes or experienced issues with your schedule, such as missing or incorrect class information, and how did that affect you?  
+   **Purpose:** To evaluate reliability issues and understand the real-life consequences of errors in scheduling tools.
+7. **Q:** Have you ever tried to coordinate your class schedule with friends in order to take classes together or find shared free time, and how was that experience?
+   **Purpose:** To explore social scheduling needs and collaborative challenges among students.
+8. **Q:** What strategies do you currently use to figure out when your friends are free, and how effective or inefficient do you find this process?
+   **Purpose:** To understand existing workarounds and identify opportunities for automation or improvement.
+9. **Q (optional):** How useful would it be for you to have a tool that automatically shows which of your friends are available at a specific time, and in what situations would you use it? 
+   **Purpose:** To validate interest in a potential solution and understand its perceived value.
+10. **Q (optional):** If the tool you currently use to manage your schedule were no longer available, what alternative methods would you rely on to keep track of your classes?
+    **Purpose:** To assess dependency on current tools and identify fallback behaviors.
+11. **Q (optional):** How do you currently keep track of your grades throughout the semester, and what tools or methods do you use to monitor your academic performance?
+   **Purpose:** To understand how students manage academic performance beyond scheduling.
+12. **Q (optional):** Do you feel that your current method for tracking grades is time-consuming or prone to mistakes, and why?
+   **Purpose:** To identify additional pain points related to manual processes and potential product expansion opportunities.
 
 **Insights:** 
 
-1. 
+1. The student manually builds and manages their class schedule using basic tools, which increases the likelihood of mistakes such as missing or incorrect class information.
 
-2. 
+2. While students value spending time with friends, existing academic systems do not make it easy to coordinate schedules or identify shared free time.
 
-3.
+3. The student deliberately concentrates classes on certain days to free up others, showing that schedule planning is a strategic activity rather than a purely administrative task.
 
-4. 
+4. The student uses manual tools like Excel to track grades and calculate outcomes, indicating a lack of trust in institutional platforms and frustration with time-consuming calculations.
 
 ---
 
