@@ -168,7 +168,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-05 (Interviewer: Julian Ferreira)
 **Problem:** University Gastronomic Offer
 **Interviewee profile:** Student who frequently eats on campus or regularly uses the university’s food services  
-**Date and duration:** [fill]  
+**Date and duration:** [2026-01-29], ~[6-7] minutes 
 **Full audio link:** [link]  
 **Transcript link (optional):** [link]  
 
