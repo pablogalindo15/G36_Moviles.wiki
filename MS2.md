@@ -82,11 +82,12 @@ An app to coordinate schedules with friends, find common free time, and plan act
    **Purpose:** Quantify the cost of failure and identify alternatives users choose when the parking lot fails them.
 
 **Insights:** 
+
 1. 
 
 2. 
 
-3
+3.
 
 4. 
 
