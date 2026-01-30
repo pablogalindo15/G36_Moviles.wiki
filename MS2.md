@@ -23,7 +23,7 @@
 | INT-03 | Catalina Velez | Problem __ | __ | [link] | [link] |
 | INT-04 | Mauricio | Problem __ | __ | [link] | [link] |
 | INT-05 | Julian Ferreira| University Gastronomic Offer | __ | [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=aXzr4J) | [link] |
-| INT-06 | Juan Pablo Rivera | Problem __ | __ | [link] | [link] |
+| INT-06 | Juan Pablo Rivera | Problem __ | __ | [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jp_riveras1_uniandes_edu_co/IQAYYOBR02hLRqFZ2eurDnf4AVKjf5Tt--_uney91OyTXwo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rh30dF) | [link] |
 
 
 
