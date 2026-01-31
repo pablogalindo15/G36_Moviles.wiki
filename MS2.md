@@ -394,7 +394,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.1 INT-02 Situations: JULIAN FERREIRA - University Gastronomic Offer
+### 4.1 INT-05 Situations: JULIAN FERREIRA - University Gastronomic Offer
 #### Situation 1 (ID: INT-02-S1) — Lunch decisions driven by routine and student budget
 - **What:** Daniel lunch behavior is highly structured: he eats around midday because he breakfasts at home, and he tends to repeat the same low-cost places near campus (e.g., “Korean Tasos”) to stay within a student budget.
 - **How:** He anchors his day around a predictable lunch window and chooses restaurants primarily by affordability; when alone, he defaults to the “cheap one,” and when with friends, his choice shifts to match the group’s preference.
@@ -421,7 +421,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.5 INT-05 Situations
+### 4.5 INT-04 Situations
 #### Situation 1 (ID: INT-05-S1)
 - **What:** [fill]
 - **How:** [fill]
@@ -492,13 +492,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### 5.2 Journey Map 2
-**Chosen problem:** [1 / 2 / 3 / 4]  
-**User persona:** [fill]  
-**Evidence used (interviews):** [INT-__, INT-__]  
-**Situation IDs used:** 1
+**Chosen problem:** Smart Schedule and Friends Planner App
+**User persona:** Los Andes University student
+**Evidence used (interviews):** INT-04
+**Situation IDs used:** INT-04-S1
 
 **Journey Map image:**  
-<img width="3508" height="2481" alt="Smart Planner" src="https://github.com/user-attachments/assets/b80019ed-b539-4f1c-abfb-5e111be20b29" />
+<img width="700" height="400" alt="Smart Planner" src="https://github.com/user-attachments/assets/b80019ed-b539-4f1c-abfb-5e111be20b29" />
 
 ---
 
