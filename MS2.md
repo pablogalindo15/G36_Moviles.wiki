@@ -285,13 +285,13 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 **Insights:** 
 
-1. 
+1. Small daily expenses accumulate without users noticing until they affect essential spending.
 
-2. 
+2. Manual expense tracking is perceived as too time-consuming, leading users to avoid finance apps.
 
-3.
+3. Users usually realize they exceeded their budget too late to correct their behavior.
 
-4. 
+4. Automatic subscriptions become invisible and are often forgotten once activated.
 
 
 ---
