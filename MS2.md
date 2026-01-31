@@ -423,24 +423,28 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ### 4.5 INT-04 Situations
 #### Situation 1 (ID: INT-04-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+- **What:** The student is sitting on her bed early in the morning, checking her phone and mentally reviewing the day ahead, thinking about her classes, commuting time, and how packed her schedule feels. Her notebook and laptop are still closed, but her academic day is already on her mind.
+- **How:** She looks slightly tense and distracted, scrolling slowly and pausing often. Her behavior shows mild anxiety and anticipation rather than action. The situation affects her negatively by creating mental pressure before the day even starts.
+- **Why:** She is realizing how demanding her academic routine is and feels the need for structure and control. The lack of a clear, reliable overview of her schedule creates uncertainty, triggering the need to better organize her time.
+- **Who:** An industrial engineering student with a heavy academic workload, disciplined and responsible, who cares about planning ahead and avoiding last-minute problems.
 
 #### Situation 2 (ID: INT-04-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+- **What:** The student is seated at a desk, building her class schedule manually in an Excel spreadsheet, carefully arranging time blocks and course information across the week.
+- **How:** She works slowly and methodically, double-checking every detail and correcting small mistakes. She appears focused but mentally exhausted, showing signs of stress caused by the high cognitive effort required.
+- **Why:** She does not fully trust institutional scheduling systems and prefers manual tools that give her a sense of control. Previous errors have made her cautious, and she believes that investing more effort now will prevent future problems.
+- **Who:** A detail-oriented engineering student who is comfortable with spreadsheets and used to managing complexity through manual organization.
 
 #### Situation 3 (ID: INT-04-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+- **What:** The student is exchanging messages with friends, comparing screenshots of schedules and calendars to find a common free time to meet or take a class together.
+- **How:** She switches back and forth between chats and her calendar, zooming in and out and rereading messages. Her body language suggests frustration and impatience, as the process feels inefficient and repetitive.
+- **Why:** She values social interaction and collaboration, but current tools do not support shared schedule visibility. She compensates by using messaging apps, even though the process is slow and error-prone.
+- **Who:** The student and her friends, all university students with busy and misaligned schedules, trying to coordinate academic and social activities.
 
 #### Situation 4 (ID: INT-04-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+- **What:** The student is updating an Excel sheet with recent grades, using formulas to calculate how many points she needs in remaining assessments to pass a course.
+- **How:** She behaves cautiously and repeatedly checks her calculations, showing concern and slight anxiety. The task feels stressful and time-consuming, especially when small mistakes force her to redo calculations.
+- **Why:** She lacks trust in institutional platforms and wants precise, personalized insight into her academic performance. Knowing exactly where she stands helps her reduce uncertainty and plan her effort for the rest of the semester.
+- **Who:** A performance-driven engineering student who is motivated by clear goals and relies on self-made tools to monitor academic progress.
 
 ---
 
