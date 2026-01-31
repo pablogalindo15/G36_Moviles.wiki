@@ -99,7 +99,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Date and duration:** Thursday January 29th. Duration: ~3 minutes
 
 **Full audio link:** [[link]](https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FGabriel%20Padilla%20%20Interview%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea1bec02b%2Df789%2D45aa%2D8c9d%2D8532c394eb85)  
-**Transcript link (optional):** [link]  
+
 
 #### Questions asked + purpose
 1. **Q:** Para empezar, ¿puedes describirme cómo manejas tu dinero actualmente? ¿Usas alguna app, un Excel, o simplemente llevas una cuenta mental de lo que vas gastando? 
@@ -131,7 +131,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Interviewee profile:** Economics student
 **Date and duration:** 1/29/2026 - 3 min
 **Full audio link:** [link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_velezp2_uniandes_edu_co/IQCxcGtFu7tRS6rRapnSmzBrAaUQT54KBEH1iAnD1BcPt9I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gHTW9C) 
-**Transcript link (optional):** [link]  
+
 
 #### Questions asked + purpose
 1. **Q:** How often do you eat near the university?
@@ -164,7 +164,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Interviewee profile:** Industrial Ingineer Student
 **Date and duration:** Thursday January 29th. Duration: ~8 minutes 
 **Full audio link:** [[link] ](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAzlxc-Oe-SSbIoWHj9QvRqAdsPo21of2XrWNwXERNfI58?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tIIAEl) 
-**Transcript link (optional):** [link]  
+  
 
 #### Questions asked + purpose
 1. **Q:** Can you describe in detail what a typical day looks like for you during the academic semester, from the moment you wake up until you finish your classes? 
@@ -209,7 +209,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Interviewee profile:** Student who frequently eats on campus or regularly uses the university’s food services  
 **Date and duration:** [2026-01-29], ~[6-7] minutes  
 **Full audio link:** [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=AocwhS)  
-**Transcript link (optional):** [link]  
+ 
 
 
  1. **Q:** “To start, can you describe a typical day when you eat on campus: what time you usually eat, how often you buy food at the university, and what usually influences that decision?”  
@@ -251,7 +251,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Interviewee profile:** University student financially dependent on parental allowance, no salaried income, currently in an internship period  
 **Date and duration:** [2026-01-29], ~[9] minutes  
 **Full audio link:** [Audio]  
-**Transcript link (optional):** [Transcript]  
+
 
 1. **Q:** “To start, can you tell me a bit about your current situation as a student? Do you work, receive an allowance, a scholarship, or family support?”  
    **Purpose:** Establish the financial context and main income sources that shape spending behavior.
