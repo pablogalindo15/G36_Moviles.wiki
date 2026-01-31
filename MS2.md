@@ -495,10 +495,10 @@ An app to coordinate schedules with friends, find common free time, and plan act
 **Chosen problem:** [1 / 2 / 3 / 4]  
 **User persona:** [fill]  
 **Evidence used (interviews):** [INT-__, INT-__]  
-**Situation IDs used:** [fill]
+**Situation IDs used:** 1
 
 **Journey Map image:**  
-![Journey Map 2](PASTE_IMAGE_LINK_HERE)
+<img width="3508" height="2481" alt="Smart Planner" src="https://github.com/user-attachments/assets/b80019ed-b539-4f1c-abfb-5e111be20b29" />
 
 ---
 
