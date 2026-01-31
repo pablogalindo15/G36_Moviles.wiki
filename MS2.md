@@ -300,9 +300,9 @@ An app to coordinate schedules with friends, find common free time, and plan act
 > Deliver 1 highlight reel audio under 5 minutes with the best clips. Also provide full audio or transcripts for each interview.
 
 ### 3.1 Highlight reel (max 5 minutes)
-- Highlight reel audio link: **[PASTE LINK HERE]**
-- Duration: [mm:ss]
-- What it contains: 5 short segments (INT-01 to INT-05)
+- Highlight reel audio link: [Summary Audio](https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FResume%5Finterview%2FInterviews%20Summary%2Emp3&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E536d04d0%2D3ef9%2D4104%2D9e6d%2D08ff762d7fd8)
+- Duration: [04:45]
+- Transcript link: [Transcript](https://uniandes-my.sharepoint.com/my?viewid=cfe6dfae%2Dee08%2D421a%2Dafad%2Dd1665e8afaa1&id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FResume%5Finterview%2FTranscript%20interview%2Etxt&parent=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FResume%5Finterview)
 
 
 ---
