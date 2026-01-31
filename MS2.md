@@ -447,27 +447,38 @@ An app to coordinate schedules with friends, find common free time, and plan act
 - **Who:** A performance-driven engineering student who is motivated by clear goals and relies on self-made tools to monitor academic progress.
 
 ---
+### 4.1 INT-06 Situations: Juan Pablo Rivera – Smart Finance & Spending Habits Tracker
 
-### 4.6 INT-06 Situations
-#### Situation 1 (ID: INT-05-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 1 (ID: INT-06-S1) — Managing daily expenses mentally without tracking tools
+- **What:** The student manages all her daily expenses mentally, without using any app, notes, or spreadsheets, even though she has an approximate monthly budget.
+- **How:** She keeps spending information “in her head,” which makes it difficult to quantify expenses over time and leads to a blurred understanding of where money goes, especially for small purchases.
+- **Why:** She has abandoned finance apps in the past because manually registering every expense felt time-consuming and exhausting, so she prefers avoiding tracking altogether.
+- **Who:** The student (primary user), past finance apps (failed support), and daily expense contexts such as food and social activities.
 
-#### Situation 2 (ID: INT-05-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+---
 
-#### Situation 3 (ID: INT-05-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 2 (ID: INT-06-S2) — Overspending on small, frequent food-related purchases
+- **What:** The student spends a significant portion of her money on snacks, meals with friends, and casual food outings, despite trying to do a basic grocery shop.
+- **How:** These expenses happen spontaneously and feel insignificant individually, but they accumulate gradually without immediate awareness, consuming a large part of her budget.
+- **Why:** Because these purchases are perceived as secondary and low-cost in the moment, she underestimates their cumulative impact until they interfere with more important expenses.
+- **Who:** The student, her social circle (who encourage outings), and everyday food vendors where micro-spending occurs.
 
-#### Situation 4 (ID: INT-05-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+---
+
+#### Situation 3 (ID: INT-06-S3) — Late realization of budget overruns
+- **What:** The student usually realizes she has exceeded her monthly budget during or after it has already happened, rather than beforehand.
+- **How:** Without real-time visibility or alerts, she only becomes aware of overspending once money is already scarce, leaving little room to adjust behavior.
+- **Why:** She lacks continuous feedback on her spending pace, so there is no early signal that would prompt her to slow down or reprioritize expenses.
+- **Who:** The student, her monthly budget constraints, and the absence of real-time monitoring tools.
+
+---
+
+#### Situation 4 (ID: INT-06-S4) — Paying for unused subscriptions without noticing
+- **What:** The student continues paying for subscriptions she no longer actively uses, such as gym memberships or digital services.
+- **How:** These subscriptions run automatically in the background as recurring charges, blending into other expenses and remaining unnoticed for long periods.
+- **Why:** Because subscriptions are passive and not part of daily spending decisions, she does not regularly reassess their value unless she actively reviews charges.
+- **Who:** The student, subscription-based services, and payment platforms that automate recurring charges.
+
 
 ---
 
