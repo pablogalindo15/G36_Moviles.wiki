@@ -516,54 +516,111 @@ An app to coordinate schedules with friends, find common free time, and plan act
 <img width="700" height="400" alt="Smart Planner" src="https://github.com/user-attachments/assets/b80019ed-b539-4f1c-abfb-5e111be20b29" />
 
 ---
+## 6. Brainstorming process and solutions (C2) (Max 1 point)
+	⁠Problem: *Smart Finance and Spending Habit Tracker (GN21)*
 
-## 6. Brainstorming Process and Solutions (Max 1 point)
-> Must describe the procedure used to derive solutions from interviews, situations, and journey maps.
+### 6.1 Inputs we used (evidence-first)
+Before ideating, we aligned on the evidence from our MS2 work:
+•⁠  ⁠*Interviews:* we re-read the key quotes and pain points from interviews related to student spending habits and budgeting.  
+  - Evidence references: [add your interview IDs here, e.g., INT-__]  
+•⁠  ⁠*Situations (What/How/Why):* we selected the situations that captured recurring patterns such as “small purchases adding up”, “not knowing how much is safe to spend”, and “forgetting subscriptions”.  
+  - Evidence references: [add your situation IDs here, e.g., INT-_-S_]  
+•⁠  ⁠*Journey maps:* we focused on the stages where users lose control: “end of week surprise”, “before paying rent”, “unexpected social plans”, and “realizing recurring charges too late”.  
+  - Evidence references: [Journey Map _, stages _]
 
-### 6.1 Brainstorming method (C2)
-- Method used: [silent ideation / crazy 8s / affinity mapping / dot voting / etc.]
-- Where it happened: [in-person / online]
-- Duration: [fill]
-- Artifacts (photos/screenshots): [link]
+From those inputs, we wrote 3 opportunity statements to guide ideation:
+1.⁠ ⁠*Help students understand where money goes without manual tracking.* (Evidence: [IDs])
+2.⁠ ⁠*Help them avoid overspending during the week while still enjoying social plans.* (Evidence: [IDs])
+3.⁠ ⁠*Help them catch recurring charges early and act fast.* (Evidence: [IDs])
 
-### 6.2 Evidence to insights
-List your top insights and cite the evidence.
-- **Insight 1:** [fill]  
-  - Supported by: [INT-__-S__, INT-__-S__]
-- **Insight 2:** [fill]  
-  - Supported by: [fill]
-- **Insight 3:** [fill]  
-  - Supported by: [fill]
+---
 
-### 6.3 Opportunity statements
-- Opportunity 1: [fill]  
-  - Evidence: [situation IDs]
-- Opportunity 2: [fill]
-- Opportunity 3: [fill]
+### 6.2 Brainstorming procedure (C2)
+We followed a structured divergence-to-convergence flow:
 
-### 6.4 Ideas generated (divergence)
-- Total ideas generated: [number]
-- Short list of ideas (10 to 20 bullets):
-  - Idea 1: [fill]
-  - Idea 2: [fill]
-  - ...
-  - Idea N: [fill]
+1.⁠ ⁠*Warm-up and scope lock (5 min)*
+   - We agreed that our solution must be based on the evidence above and aimed at university students.
 
-### 6.5 Selection process (convergence)
-- Criteria used (example): impact, feasibility, novelty, alignment with evidence
-- Voting method: [dot vote / ranking / discussion]
-- Winner(s): [fill]
+2.⁠ ⁠*“How might we” prompts (10 min)*
+   - We turned the opportunity statements into HMW prompts, for example:
+     - “How might we make small purchases visible before they become a problem?”
+     - “How might we show a clear ‘safe-to-spend’ number for the week?”
+     - “How might we detect subscriptions early and reduce friction to cancel?”
 
-### 6.6 Final selected solution(s)
-#### Solution A (the one you prototype)
-- What it is: [fill]
-- Who it is for: [fill]
-- What pain it removes: [fill]
-- Evidence chain: [Situation IDs] -> [Opportunity] -> [Feature decision]
-- Why this solution is best: [fill]
+3.⁠ ⁠*Divergence: silent ideation (15 min)*
+   - Each team member produced ideas independently (no discussion), aiming for quantity.
+   - Output: [#] raw ideas across features, onboarding, and notifications.
 
-(Optional) Solution B
-- [fill]
+4.⁠ ⁠*Clustering: affinity mapping (15 min)*
+   - We grouped ideas into themes:
+     - Automatic tracking and categorization
+     - Weekly budget guardrails and “safe to spend”
+     - Micro-spend visibility (coffee, snacks, quick buys)
+     - Subscription detection and action
+     - Social plan budgeting
+
+5.⁠ ⁠*Convergence: selection using the 4-option framework (15 min)*
+   - We sorted top candidates into four categories and then chose what to prototype:
+     - *The Rational Choice:* most feasible and achievable with available resources
+     - *The Most Likely to Delight:* highest user appeal and engagement potential
+     - *The Darling:* the team’s personal favorite idea
+     - *The Long Shot:* risky, but high upside if it works
+
+6.⁠ ⁠*Final decision (10 min)*
+   - We selected one combined solution to prototype by prioritizing:
+     - Clear connection to interview pain points
+     - High impact on the journey map pain stages
+     - Feasibility for a first version
+
+---
+
+### 6.3 Solutions that came out of brainstorming
+Below are the solutions we produced, mapped to the 4-option framework. All are grounded in our evidence (interviews, situations, journey maps).
+
+#### A) The Rational Choice (feasible, achievable)
+*Subscription Sentinel (core feature)*
+•⁠  ⁠*What it is:* Automatically flags recurring charges (subscriptions) and highlights price increases or unused subscriptions.
+•⁠  ⁠*Why it exists:* Users often realize too late that subscriptions keep charging, which quietly drains the weekly/monthly budget.  
+•⁠  ⁠*How it connects to evidence:* Supported by situations where users discover charges late and feel they “lost money without noticing”.  
+  - Evidence: [situation IDs], [journey stage]
+•⁠  ⁠*Why it is feasible:* Can work even with basic transaction labeling and simple recurrence rules.
+
+#### B) The Most Likely to Delight (high user appeal)
+*Weekly “Safe-to-Spend” and Budget Guardrails*
+•⁠  ⁠*What it is:* A weekly budget view that shows a simple number: “safe to spend today/this week” after accounting for essentials (rent, tuition, transport).
+•⁠  ⁠*Why it exists:* Students want to enjoy small purchases and social plans without the end-of-week surprise.  
+•⁠  ⁠*How it connects to evidence:* Supported by situations describing stress around unexpected plans and not knowing whether they can afford them.  
+  - Evidence: [situation IDs], [journey stage]
+•⁠  ⁠*Delight factor:* It feels immediately helpful and reduces anxiety with one clear metric.
+
+#### C) The Darling (team favorite)
+*Micro-Spend Radar (small purchases that add up)*
+•⁠  ⁠*What it is:* A feature that detects frequent small purchases (coffee, snacks) and shows weekly patterns, plus “small change” suggestions (for example: “2 coffees less per week”).
+•⁠  ⁠*Why it exists:* Users underestimate the cumulative impact of small spending.  
+•⁠  ⁠*How it connects to evidence:* Supported by interview moments about “I don’t notice it until it’s too late”.  
+  - Evidence: [situation IDs], [journey stage]
+•⁠  ⁠*Why we like it:* It turns vague guilt into concrete, actionable insights without judgment.
+
+#### D) The Long Shot (high risk, high reward)
+*Real-time auto-categorization via Apple Pay / Google Pay + proactive coaching*
+•⁠  ⁠*What it is:* Connects to digital wallet payments to categorize transactions in real time and give proactive nudges before overspending (for example: “If you buy this, you will exceed your weekly budget by $X”).
+•⁠  ⁠*Why it exists:* Manual expense tracking fails because it is time-consuming and easy to abandon.  
+•⁠  ⁠*How it connects to evidence:* Supported by repeated friction around tracking and delayed awareness.  
+  - Evidence: [situation IDs], [journey stage]
+•⁠  ⁠*Risk:* Integration complexity and trust requirements are higher, but the upside is a seamless experience.
+
+---
+
+### 6.4 Final solution chosen to prototype (what we will build next)
+We will prototype a combined solution centered on:
+1) *Weekly Safe-to-Spend* (Most Likely to Delight)  
+2) *Subscription Sentinel* (Rational Choice)  
+3) *Micro-Spend Radar* (Darling)
+
+*Reason for the choice:* Together, these address the core moments in the journey map where students lose control: week planning, small daily spending, and hidden recurring charges. They are directly traceable to our interviews and situations, and they remain feasible for an initial prototype.
+
+*Evidence chain (fill with your IDs):*
+•⁠  ⁠[Situation IDs] → Opportunity statement → Feature decision (Safe-to-Spend / Subscription Sentinel / Micro-Spend Radar)
 
 ---
 
