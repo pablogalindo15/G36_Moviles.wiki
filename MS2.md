@@ -570,7 +570,7 @@ List your top insights and cite the evidence.
 ## 7. Prototype Blueprint Video (Max 1 point)
 > Requirement: 1 video showing the solution prototype blueprint and a description. Must include evidence every member contributed.
 
-- [VIDEO PROTOTIPO](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_ferreira_uniandes_edu_co/IQAYVw0o-qUqQYBZJgudYvxrARCpHBvfXKtK1vu3UvrPrb0?e=VHMuoF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [VIDEO PROTOTIPO](https://uniandes-my.sharepoint.com/:v:/g/personal/jp_riveras1_uniandes_edu_co/IQDtT1D2gp7qTofaW8zxZ7aBAcd_OgTOvlmpd9YCkM0Fp20?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WL3QtL)
 
 
 
