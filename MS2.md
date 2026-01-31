@@ -472,13 +472,22 @@ An app to coordinate schedules with friends, find common free time, and plan act
 > Best practice: explicitly reference which interviews and situations support each stage.
 
 ### 5.1 Journey Map 1
-**Chosen problem:** [1 / 2 / 3 / 4]  
-**User persona:** [fill]  
-**Evidence used (interviews):** [INT-__, INT-__]  
-**Situation IDs used:** [INT-01-S1, INT-03-S2, etc.]
+**Chosen problem:** 1.  University Restaurant Finder
+**User persona:** Undergraduate student at Universidad de los Andes  
+**Context:** Short breaks between classes, limited budget, high sensitivity to time  
+**Goal:** Eat near campus without risking being late to class  
+**Pain point:** Uncertainty around waiting time, price, and service speed
 
-**Journey Map image:**  
-![Journey Map 1](PASTE_IMAGE_LINK_HERE)
+| Stage | Actions | Thoughts | Emotions | Pain Points | Opportunities |
+|------|--------|----------|----------|-------------|---------------|
+| **1. Hunger awareness** | The student finishes a class and realizes they are hungry during a limited break. | “I need to eat fast and get back to class on time.” | Neutral → slightly anxious | Limited time window creates pressure from the start. | Highlight fast and nearby options immediately. |
+| **2. Search & exploration** | Opens Google Maps or social media to look for nearby restaurants. | “There are too many options… I don’t know which one is safe.” | Confused | Information overload, unclear prices, outdated menus. | Curated, student-focused list with clear filters. |
+| **3. Evaluation & comparison** | Compares distance, reviews, menus, and prices across multiple apps. | “This looks good, but what if there’s a long line?” | Frustrated | No visibility into waiting time or service speed. | Show estimated wait time and service speed indicators. |
+| **4. Decision making** | Chooses a restaurant, often defaulting to a familiar one. | “I’ll go with the safe option.” | Relieved but resigned | Fear of uncertainty limits exploration of new options. | Reduce perceived risk with reliable, predictive data. |
+| **5. Walking to the restaurant** | Walks toward the chosen place while checking the time. | “I hope this was the right choice.” | Stressed | Stress peaks due to lack of real-time confirmation. | Real-time updates or crowd indicators. |
+| **6. Arrival & service** | Arrives and either queues, orders, or leaves if it’s too crowded. | “If this takes too long, I’ll be late.” | Frustrated or relieved | Unexpected lines or slow service. | Notify users before arrival about congestion. |
+| **7. Outcome & reflection** | Eats and returns to class, reflecting on the experience. | “Next time I’ll just go to my usual place.” | Neutral | Negative experiences reinforce repetitive behavior. | Build trust to encourage future exploration. |
+
 
 ---
 
