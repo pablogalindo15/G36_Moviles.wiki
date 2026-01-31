@@ -12,7 +12,7 @@
 - Juan Pablo Rivera
 
 ### Evidence links folder (single place for everything)
-- Shared folder link (audios, transcripts, images, video): **[PASTE LINK HERE]**
+- Shared folder link (audios, transcripts, images, video): [link](https://uniandes-my.sharepoint.com/my?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts&viewid=cfe6dfae%2Dee08%2D421a%2Dafad%2Dd1665e8afaa1)
   - Access: set to “Anyone with the link can view”.
 
 ### Who did which interview (must be 1 per member)
@@ -394,7 +394,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.1 INT-02 Situations: JULIAN MAURICIO - University Gastronomic Offer
+### 4.1 INT-02 Situations: JULIAN FERREIRA - University Gastronomic Offer
 #### Situation 1 (ID: INT-02-S1) — Lunch decisions driven by routine and student budget
 - **What:** Daniel lunch behavior is highly structured: he eats around midday because he breakfasts at home, and he tends to repeat the same low-cost places near campus (e.g., “Korean Tasos”) to stay within a student budget.
 - **How:** He anchors his day around a predictable lunch window and chooses restaurants primarily by affordability; when alone, he defaults to the “cheap one,” and when with friends, his choice shifts to match the group’s preference.
