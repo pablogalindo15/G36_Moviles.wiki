@@ -13,7 +13,7 @@
 
 ### Evidence links folder (single place for everything)
 - Shared folder link (audios, transcripts, images, video): [link](https://uniandes-my.sharepoint.com/my?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts&viewid=cfe6dfae%2Dee08%2D421a%2Dafad%2Dd1665e8afaa1)
-  - Access: set to “Anyone with the link can view”.
+
 
 ### Who did which interview (must be 1 per member)
 | Interview ID | Interviewer | Problem | Interviewee profile | Full audio link | Transcript link (optional) |
