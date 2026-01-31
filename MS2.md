@@ -55,7 +55,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-01 (Interviewer: Pablo Galindo)
 **Problem:** 2 (Los Andes Parking App)  
 **Interviewee profile:** Student who comes to campus by car (driver) or frequently uses the Los Andes parking lot  
-**Date and duration:** [YYYY-MM-DD], ~[15–25] minutes  
+**Date and duration:** 1/29/2026, ~[15–25] minutes  
 **Full audio link:** [Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAapApVQ07mTbA3Ipn17vGCAUXuQaLg0v9XRERfHId2_QY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z3hcou)
 
 #### Questions asked + purpose
@@ -94,9 +94,9 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### INT-02 (Interviewer: Gabriel Padilla)
-**Problem:** 3) Smart Finance and Spending Habit Tracker
-**Interviewee profile:** Medicine Student
-**Date and duration:** Thursday January 29th. Duration: ~3 minutes
+**Problem:** 3) Smart Finance and Spending Habit Tracker  
+**Interviewee profile:** Medicine Student  
+**Date and duration:** 1/29/2026, Duration: ~3 minutes
 
 **Full audio link:** [[link]](https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FGabriel%20Padilla%20%20Interview%2Em4a&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea1bec02b%2Df789%2D45aa%2D8c9d%2D8532c394eb85)  
 
@@ -128,8 +128,8 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ### INT-03 (Interviewer: Catalina Velez)
 **Problem:** 1. University Gastronomic Offer 
-**Interviewee profile:** Economics student
-**Date and duration:** 1/29/2026 - 3 min
+**Interviewee profile:** Economics student  
+**Date and duration:** 1/29/2026 - 3 min  
 **Full audio link:** [link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_velezp2_uniandes_edu_co/IQCxcGtFu7tRS6rRapnSmzBrAaUQT54KBEH1iAnD1BcPt9I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gHTW9C) 
 
 
@@ -160,9 +160,9 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ---
 
 ### INT-04 (Interviewer: Mauricio Martinez)
-**Problem:** Smart Schedule and Friends Planner App
-**Interviewee profile:** Industrial Ingineer Student
-**Date and duration:** Thursday January 29th. Duration: ~8 minutes 
+**Problem:** Smart Schedule and Friends Planner App  
+**Interviewee profile:** Industrial Ingineer Student  
+**Date and duration:** 1/29/2026 Duration: ~8 minutes   
 **Full audio link:** [[link] ](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_ferreira_uniandes_edu_co/IQAzlxc-Oe-SSbIoWHj9QvRqAdsPo21of2XrWNwXERNfI58?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tIIAEl) 
   
 
@@ -207,7 +207,7 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-05 (Interviewer: Julian Ferreira)
 **Problem:** University Gastronomic Offer  
 **Interviewee profile:** Student who frequently eats on campus or regularly uses the university’s food services  
-**Date and duration:** [2026-01-29], ~[6-7] minutes  
+**Date and duration:** [1/29/2026, ~[6-7] minutes  
 **Full audio link:** [Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_ferreira_uniandes_edu_co/IgAAkuwIbrWxRKrRMFzfj0ZNAUOlRCPg5AeWycXVtmwX81I?e=AocwhS)  
  
 
@@ -249,8 +249,8 @@ An app to coordinate schedules with friends, find common free time, and plan act
 ### INT-06 (Interviewer: Juan Pablo Rivera)
 **Problem:** Lack of control over daily spending and accumulation of small expenses  
 **Interviewee profile:** University student financially dependent on parental allowance, no salaried income, currently in an internship period  
-**Date and duration:** [2026-01-29], ~[9] minutes  
-**Full audio link:** [Audio]  
+**Date and duration:** 1/29/2026, ~[9] minutes  
+**Full audio link:** [Audio](https://uniandes-my.sharepoint.com/my?id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts&viewid=cfe6dfae%2Dee08%2D421a%2Dafad%2Dd1665e8afaa1)
 
 
 1. **Q:** “To start, can you tell me a bit about your current situation as a student? Do you work, receive an allowance, a scholarship, or family support?”  
