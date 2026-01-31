@@ -394,26 +394,30 @@ An app to coordinate schedules with friends, find common free time, and plan act
 
 ---
 
-### 4.4 INT-04 Situations
-#### Situation 1 (ID: INT-04-S1)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+### 4.1 INT-02 Situations: JULIAN MAURICIO - University Gastronomic Offer
+#### Situation 1 (ID: INT-02-S1) — Lunch decisions driven by routine and student budget
+- **What:** Daniel lunch behavior is highly structured: he eats around midday because he breakfasts at home, and he tends to repeat the same low-cost places near campus (e.g., “Korean Tasos”) to stay within a student budget.
+- **How:** He anchors his day around a predictable lunch window and chooses restaurants primarily by affordability; when alone, he defaults to the “cheap one,” and when with friends, his choice shifts to match the group’s preference.
+- **Why:** He wants a reliable, low-effort lunch routine that fits his schedule and financial constraints, so he optimizes for familiarity and price rather than exploring new options.
+- **Who:** Daniel (student eater), nearby campus restaurants (demand patterns), and his friend group (influences choices when eating socially).
 
-#### Situation 2 (ID: INT-04-S2)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 2 (ID: INT-02-S2) — “Capacity checking” and waiting outside when the restaurant is full
+- **What:** When Daniel feels hungry, he goes to a restaurant he already knows, then immediately checks whether it is full; if it is full, he either waits outside or searches for another nearby option.
+- **How:** He follows a simple routine: arrive → check crowding/fullness → decide to wait or switch; the waiting happens “outside,” which becomes the main friction point when demand is high.
+- **Why:** He wants to minimize time and uncertainty; he assumes going to a known place is the fastest path, but fullness forces an unplanned delay and creates discomfort because the waiting environment is not ideal.
+- **Who:** Daniel, other students in the queue (affecting crowding), and the restaurant staff/system (throughput determines how fast the line moves).
 
-#### Situation 3 (ID: INT-04-S3)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 3 (ID: INT-02-S3) — Peak stress moment: long lines and having to abandon a desired choice
+- **What:** The most stressful moment occurs when there is a long line: Julian strongly dislikes lines, so he abandons the place he wanted and goes elsewhere, even if that means giving up the meal he had in mind.
+- **How:** He evaluates the line length and quickly “bails” to another option; this forces an on-the-fly re-decision and breaks his preference for a “simple” process where he goes somewhere and does not think about alternatives.
+- **Why:** The stress comes from cognitive load and choice disruption: he wants to eat one specific thing, but the line forces a substitution, which he describes as feeling “weird” and mentally draining.
+- **Who:** Daniel, the restaurants with high demand (cause long lines), and alternative food options nearby (benefit when users defect from crowded places).
 
-#### Situation 4 (ID: INT-04-S4)
-- **What:** [fill]
-- **How:** [fill]
-- **Why:** [fill]
+#### Situation 4 (ID: INT-02-S4) — Information gap: wanting menu and prices before choosing
+- **What:** Daniel lacks reliable information at decision time: he wants to know the menu and item prices (and optionally calories), but student word-of-mouth only provides vague “average price” guidance, and Google Maps often does not show menus for these student-known spots.
+- **How:** He relies on recommendations from other students and then attempts to verify details online; when he cannot find menus/prices, he is forced to decide with incomplete information or only after arriving and seeing the situation.
+- **Why:** He wants to reduce uncertainty and avoid wasted time; having clear menus and prices would let him choose faster and more confidently, especially when deciding between quick “pay and grab” options versus sit-down restaurants.
+- **Who:** Daniel, other students (share recommendations), and restaurants (visibility of menu/price info influences traffic and reduces decision friction).
 
 ---
 
