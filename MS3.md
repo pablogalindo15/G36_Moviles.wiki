@@ -1,5 +1,3 @@
-# MS3
-
 ## 1. Brainstorming process (Max 1 point)
 > Requirement: Thorough explanation AND evidence (screenshots). List the ideas derived from brainstorming.
 
@@ -143,7 +141,6 @@
 
 ---
 
-## 5. Solution description (Max 3 points)
 ## 5. Solution description (Max 3 points)
 
 ### Selected problem
