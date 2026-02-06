@@ -2,11 +2,17 @@
 > Requirement: Thorough explanation AND evidence (screenshots). List the ideas derived from brainstorming.
 
 ### 1.1 Brainstorming setup
-- Date:
-- Participants:
-- Selected problem space (one sentence):
+- **Date:** February 3, 2026  
+- **Participants:** Six undergraduate students from Universidad de los Andes  
+- **Selected problem space:** Daily decision-making problems experienced by university students, focusing on recurring friction related to time, money, and routine activities.
+
+The brainstorming process was framed around identifying high-frequency problems in students’ everyday lives that generate stress, uncertainty, or inefficient decision-making, and that could potentially be addressed through a mobile solution.
+
 
 ### 1.2 Technique used (what we did)
+
+To generate ideas, we applied divergent thinking techniques taught in class, avoiding early judgment or feasibility constraints.
+
 - Divergence method used:
 - How we generated ideas (steps):
 - How we documented ideas:
