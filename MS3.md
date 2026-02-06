@@ -81,31 +81,31 @@
 
 ### 3.2 Empathy maps 
 #### EM-01: 
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="Captura de pantalla 2026-02-05 a la(s) 15 11 11" src="https://github.com/user-attachments/assets/72111f34-2dde-4876-a10f-c1979be9ca7e" />
 
 
 #### EM-02: 
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/618843e7-5a43-426e-918d-b24a4d8e3d3f" />
 
 
 #### EM-03:
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/12a3cf5f-79cc-498c-84d1-6cd12e7e31e7" />
 
 
 #### EM-04:
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/995f4c90-0e18-4b5a-958b-aa6f97221639" />
 
 
 #### EM-05:
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/b7ec74d1-73ce-4f38-acb0-bc2260468a0a" />
 
 #### EM-06:
-- Empathy map image (template filled):
+- Empathy map image:
   - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/3c0950b3-53aa-45d2-ad79-d16ff904d7cf" />
 
 
