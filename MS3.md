@@ -1,7 +1,7 @@
 ## 1. Brainstorming process (Max 1 point)
 
 ### 1.1 Brainstorming setup
-- **Date:** February 3, 2026  
+- **Date:** January 30th, 2026  
 - **Participants:** All team members 
 - **Selected problem space:** Daily decision-making problems experienced by university students, focusing on recurring friction related to time, money, and routine activities.
 
