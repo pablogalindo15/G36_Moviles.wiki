@@ -12,16 +12,27 @@ The brainstorming process was framed around identifying high-frequency problems 
 
 To generate ideas, we applied divergent thinking techniques taught in class, avoiding early judgment or feasibility constraints.
 
-- Divergence method used:
-- How we generated ideas (steps):
+- Divergence method used: Open brainstorming focused on divergence, followed by thematic clustering.
+- How we generated ideas:
+
+  1. Each team member individually proposed problems based on personal experience as a university student.
+  2. Ideas were shared with the group without filtering or prioritization.
+  3. The team expanded ideas by discussing *when*, *why*, and *how often* the problems occurred.
+  4. Similar ideas were grouped to identify recurring themes and shared pain points across users.
+  5. No ideas were discarded at this stage in order to preserve breadth and creativity.
+
 - How we documented ideas:
 
-### 1.3 Ideas generated (list)
-> Paste the full list of ideas here (bullet list). Keep it complete.
-- Idea 1:
-- Idea 2:
-- Idea 3:
-- ...
+ Ideas were documented on a shared digital board, allowing all members to contribute simultaneously and visualize emerging patterns, prioritizing idea quantity and variety before moving into any decision-making phase.
+
+### 1.3 Ideas generated 
+
+- Platform to help students choose where to eat on campus based on price, time availability, and waiting conditions (University Gastronomic Offer).
+- Smart finance application to help students track spending habits and control micro-expenses.
+- Tool to visualize academic workload and deadlines across multiple courses.
+- App to reduce stress caused by last-minute academic responsibilities.
+- System to identify forgotten or unused subscriptions and recurring charges.
+- Decision-support app for everyday student routines under time pressure.
 
 ### 1.4 Evidence (mandatory)
 > Add screenshots showing the brainstorming.
