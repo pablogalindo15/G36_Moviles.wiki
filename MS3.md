@@ -32,36 +32,83 @@
 > Requirement: Explain the decision process to select ONE idea for the semester.
 > Must clearly show you used a convergence/divergence technique taught in class. Include evidence.
 
-### 2.1 Candidate ideas (shortlist)
-> From the brainstorming list, which ideas made it to evaluation.
-- Candidate A:
-- Candidate B:
-- Candidate C:
+### 2.1 Decision process
+The decision to select the Smart Finance App as the final project for the semester was the result of a structured design process that combined divergence and convergence strategies, as taught in class.
+This process was grounded in real user interviews, analysis of pain points, and systematic evaluation criteria to ensure that the selected idea addressed a meaningful problem, was feasible to implement, and had clear value for students.
+
+During the early stages, two strong ideas emerged from the ideation phase: University Gastronomic Offer and Smart Finance – Spending Habit Tracker. Both ideas were validated through interviews with undergraduate students and explored in depth before making a final decision.
+
+Ultimately, the Smart Finance App was selected as the final idea.
+The following sections explain how this decision was made, detailing the divergence and convergence process used to compare both proposals, the evaluation criteria applied, and the reasons why the Smart Finance App emerged as the most suitable project for the semester.
 
 
-### 2.2 Decision technique used (mandatory)
-- Technique name:
-- How we applied it (steps):
+### 2.2 Divergence phase
+The brainstorming and exploration phase focused on generating and validating multiple ideas without early judgment. The team deliberately explored different problem spaces within the university context, guided by user interviews and daily student experiences.
+The brainstorming and exploration phase focused on generating and validating multiple ideas without early judgment. The team deliberately explored different problem spaces within the university context, guided by user interviews and daily student experiences.
 
-### 2.3 Evaluation criteria
-> Define what criteria you used to pick the final idea.
-- Criterion 1:
-- Criterion 2:
-- Criterion 3:
+### Idea 1: University Gastronomic Offer
+
+This idea aimed to improve the campus food experience by helping students find restaurants based on price, time, location, and waiting conditions.
+
+Interviews revealed several recurring issues:
+
+- Students often eat around midday under strict time constraints.
+
+- Decision-making is driven by budget, familiarity, and fear of long lines.
+
+- Many students rely on word-of-mouth because online information is incomplete or outdated.
+
+- Waiting outside full restaurants was described as “the most stressful moment”.
+
+This idea clearly addressed time-related friction and information gaps in everyday campus life.
+
+### Idea 2: Smart Finance/Spending Habit Tracker
+
+This idea focused on helping students better understand and control their personal finances, especially small daily expenses that accumulate over time.
+
+Interviews with students from engineering and economics revealed strong and consistent pain points:
+
+- Most students do not track expenses systematically and rely on mental estimates.
+
+- Small expenses like snacks, meals, and outings are perceived as harmless but cause budget problems.
+
+- Students often realize they are overspending during or after it happens.
+
+- Existing finance apps fail because they require manual input, which users find tedious.
+
+- Students explicitly expressed the desire for an app that “does the work for me”.
+
+- Alerts about spending pace and unused subscriptions were described as “super useful”.
+
+- Emotional drivers such as stress, guilt, and lack of control were repeatedly mentioned.
+
+Both ideas were kept intentionally open during this phase to avoid premature convergence.
+
+### 2.3 Convergence phase
+
+After generating and validating both ideas, the team entered a convergence phase focused on refining, comparing, and prioritizing the proposed solutions. This phase aimed to move from a broad exploration of ideas to a well-justified and evidence-based decision.
+
+Insights gathered from the interviews were organized and analyzed by identifying recurring patterns related to how often the problem occurs, the severity of the pain points experienced by users, the emotional impact associated with each problem, users’ willingness to adopt and potentially pay for a solution, and the feasibility of developing a meaningful product within the time constraints of the semester.
+
+To ensure an objective selection, a multi-voting and criteria-based evaluation approach was applied. Each idea was assessed against the same set of criteria, allowing the team to compare them systematically. Although both proposals addressed real and relevant student needs, the Smart Finance App consistently scored higher across most dimensions due to the depth, persistence, and personal relevance of the problem it targeted.
+
+Unlike the University Gastronomic Offer, which mainly affects short, isolated daily decisions, the financial management problem impacts students continuously throughout the month. It has long-term consequences on stress levels and decision-making, generates strong emotional responses such as anxiety and loss of control, and reveals a clear gap between existing financial tools and actual user expectations. These factors ultimately led the team to converge on the Smart Finance App as the most suitable project for the semester.
 
 
-### 2.4 Decision outcome
-- Final selected idea (name):
-- Selected problem (1-2 sentences):
-- Why this idea won (tight justification aligned to your criteria):
+### 2.4 Evaluation criteria
 
-### 2.5 Evidence (mandatory)
-> Add screenshots showing the convergence/decision process.
-- Evidence image 1:
-  - <img width="700" alt="Decision evidence 1" src="PASTE_IMAGE_URL_HERE" />
-- Evidence image 2:
-  - <img width="700" alt="Decision evidence 2" src="PASTE_IMAGE_URL_HERE" />
-- Evidence notes (1-3 lines explaining what the screenshots prove):
+The final idea was selected based on a set of evaluation criteria that guided the convergence process. These criteria included the severity and recurrence of the problem, focusing on how frequently it occurs and how strongly it affects students’ daily lives; the level of user pain and emotional impact, evidenced by expressions of frustration, stress, and loss of control during interviews; and the feasibility and differentiation of the solution, considering whether it could be meaningfully implemented within the semester while clearly improving upon existing alternatives.
+
+### 2.5 Decision outcome
+
+- Final selected idea:
+Smart Finance – Spending Habit Tracker
+
+- Selected problem:
+University students struggle to control their personal finances due to the accumulation of small daily expenses and the high effort required by existing manual tracking tools, leading to stress and loss of financial control.
+
+- Why this idea won:
+The Smart Finance App was selected because it addresses a high-frequency, high-impact problem with strong emotional relevance, clear user demand for automation, and a well-defined opportunity to improve upon current solutions, making it both meaningful and feasible within the scope of the course.
 
 ---
 
