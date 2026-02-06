@@ -34,12 +34,12 @@ To generate ideas, we applied divergent thinking techniques taught in class, avo
 - System to identify forgotten or unused subscriptions and recurring charges.
 - Decision-support app for everyday student routines under time pressure.
 
-### 1.4 Evidence (mandatory)
+### 1.4 Evidence
 > Add screenshots showing the brainstorming.
 - Evidence image 1:
-  - <img width="1510" height="1160" alt="image" src="https://github.com/user-attachments/assets/480f07c0-7280-4200-8cc4-28133bfaf928" />
+  - <img width="1510" height="800" alt="image" src="https://github.com/user-attachments/assets/480f07c0-7280-4200-8cc4-28133bfaf928" />
 - Evidence image 2:
-  - <img width="1638" height="1324" alt="image" src="https://github.com/user-attachments/assets/18e33d84-3c57-4da6-9a68-8c736592119a" />
+  - <img width="1638" height="900" alt="image" src="https://github.com/user-attachments/assets/18e33d84-3c57-4da6-9a68-8c736592119a" />
 - Evidence notes (1-3 lines explaining what the screenshots prove):
 
 ---
