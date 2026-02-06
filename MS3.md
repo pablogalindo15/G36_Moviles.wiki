@@ -3,7 +3,7 @@
 
 ### 1.1 Brainstorming setup
 - **Date:** February 3, 2026  
-- **Participants:** Six undergraduate students from Universidad de los Andes  
+- **Participants:** All team members 
 - **Selected problem space:** Daily decision-making problems experienced by university students, focusing on recurring friction related to time, money, and routine activities.
 
 The brainstorming process was framed around identifying high-frequency problems in students’ everyday lives that generate stress, uncertainty, or inefficient decision-making, and that could potentially be addressed through a mobile solution.
