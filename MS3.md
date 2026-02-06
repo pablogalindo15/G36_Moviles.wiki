@@ -35,12 +35,21 @@ To generate ideas, we applied divergent thinking techniques taught in class, avo
 - Decision-support app for everyday student routines under time pressure.
 
 ### 1.4 Evidence
-> Add screenshots showing the brainstorming.
-- Evidence image 1:
-  - <img width="1510" height="800" alt="image" src="https://github.com/user-attachments/assets/480f07c0-7280-4200-8cc4-28133bfaf928" />
-- Evidence image 2:
-  - <img width="1638" height="800" alt="image" src="https://github.com/user-attachments/assets/18e33d84-3c57-4da6-9a68-8c736592119a" />
-- Evidence notes (1-3 lines explaining what the screenshots prove):
+After generating six initial ideas during the brainstorming phase, each idea was further explored by identifying specific problems associated with it. For every idea, three concrete problems were defined based on insights from user interviews and observations of students’ daily experiences. This step aimed to deepen the understanding of each idea by breaking it down into tangible and relatable problem statements.
+
+The purpose of this activity was not to compare or prioritize ideas, but to expand and clarify the problem space surrounding each one. By identifying multiple problems per idea, the team ensured that different perspectives, situations, and pain points were captured before moving into any form of evaluation or synthesis.
+
+At this stage, all problems were treated equally and documented without judgment, allowing the team to preserve divergence and maintain a broad exploratory view of the challenges faced by university students.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/480f07c0-7280-4200-8cc4-28133bfaf928" />
+
+After identifying three specific problems for each of the six ideas, the team proceeded to organize all the problem statements in order to better understand relationships and recurring patterns. This was done through a thematic clustering process. During this process, all post-its were reviewed and compared, focusing on how different problems related to students’ daily experiences. 
+
+Problems were clustered based on shared aspects such as time pressure, financial awareness, academic demands, emotional impact, and decision-making constraints. The objective was to synthesize insights while maintaining the diversity of the original ideas.
+
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/18e33d84-3c57-4da6-9a68-8c736592119a" />
+  
 
 ---
 
