@@ -72,12 +72,12 @@
 > - Group of 5 or 6: at least 5 empathy maps total.
 
 ### 3.1 Empathy Map list (what users we covered)
-- EM-01 User:
-- EM-02 User:
-- EM-03 User:
-- EM-04 User:
-- EM-05 User:
-- (Add more if you want)
+- EM-01: Pablo Galindo
+- EM-02: Gabriel Padilla
+- EM-03: Julian Ferreira
+- EM-04: Catalina Velez
+- EM-05: Mauricio Martinez
+- EM-06: Juan Pablo Rivera
 
 ### 3.2 Empathy maps 
 #### EM-01: 
