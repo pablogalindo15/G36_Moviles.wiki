@@ -37,7 +37,7 @@
 - Candidate A:
 - Candidate B:
 - Candidate C:
-- (Add more if needed)
+
 
 ### 2.2 Decision technique used (mandatory)
 - Technique name:
@@ -48,7 +48,7 @@
 - Criterion 1:
 - Criterion 2:
 - Criterion 3:
-- (Optional) Criterion 4:
+
 
 ### 2.4 Decision outcome
 - Final selected idea (name):
