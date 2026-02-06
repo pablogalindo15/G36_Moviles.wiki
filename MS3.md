@@ -121,7 +121,6 @@
 - P-01 Persona name:
 - P-02 Persona name:
 - P-03 Persona name:
-- (Add more if you want)
 
 ### 4.2 Personas (use template, include image)
 #### P-01: [Persona name]
