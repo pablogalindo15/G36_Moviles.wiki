@@ -5,7 +5,7 @@
 - **Participants:** All team members 
 - **Selected problem space:** Daily decision-making problems experienced by university students, focusing on recurring friction related to time, money, and routine activities.
 
-The brainstorming process was framed around identifying high-frequency problems in students’ everyday lives that generate stress, uncertainty, or inefficient decision-making, and that could potentially be addressed through a mobile solution.
+The brainstorming process was framed around identifying high-frequency problems in students everyday lives that generate stress, uncertainty, or inefficient decision-making, and that could potentially be addressed through a mobile solution.
 
 
 ### 1.2 Technique used (what we did)
