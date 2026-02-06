@@ -1,5 +1,4 @@
 ## 1. Brainstorming process (Max 1 point)
-> Requirement: Thorough explanation AND evidence (screenshots). List the ideas derived from brainstorming.
 
 ### 1.1 Brainstorming setup
 - **Date:** February 3, 2026  
