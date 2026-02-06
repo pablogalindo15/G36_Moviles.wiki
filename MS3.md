@@ -30,8 +30,7 @@
 
 ## 2. Problem descriptions and the decision (Max 1 point)
 > Requirement: Explain the decision process to select ONE idea for the semester.
-> Must clearly show you used a convergence/divergence technique taught in class. Include evidence.
-
+> Must clearly show you used a convergence/divergence technique taught in class.
 ### 2.1 Decision process
 The decision to select the Smart Finance App as the final project for the semester was the result of a structured design process that combined divergence and convergence strategies, as taught in class.
 This process was grounded in real user interviews, analysis of pain points, and systematic evaluation criteria to ensure that the selected idea addressed a meaningful problem, was feasible to implement, and had clear value for students.
