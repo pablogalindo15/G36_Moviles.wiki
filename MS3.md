@@ -196,8 +196,8 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 ### 4.2 Personas (use template, include image)
 #### P-01: [Persona name]
 - Persona template image (filled):
-  - <img width="900" alt="P-01 Persona" src="PASTE_IMAGE_URL_HERE" />
-- Short description (2-4 lines):
+  - <img width="900" alt="P-01 Persona" src="https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FPP%2Epng&parent=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts" />
+- Short description (2-4 lines): Undergraduate student who manages money week-to-week using a limited allowance and occasional income. She struggles to notice how small daily expenses accumulate and often realizes overspending too late. She wants a simple, automatic way to understand how much she can safely spend and stay in control without tracking everything manually.
 
 #### P-02: [Persona name]
 - Persona template image (filled):
