@@ -189,7 +189,7 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 > - Group of 6: at least 3 personas total.
 
 ### 4.1 Persona list
-- P-01 Persona name:
+- P-01 Persona name: Joaquin
 - P-02 Persona name:
 - P-03 Persona name:
 
