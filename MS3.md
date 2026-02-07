@@ -196,7 +196,7 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 ### 4.2 Personas (use template, include image)
 #### P-01: Joaquin
 - Persona template image (filled):
-  https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FPP%2Epng&parent=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts
+<img width="1521" height="1636" alt="PP" src="https://github.com/user-attachments/assets/129b6d30-ac54-431d-a1d1-6363a80f25f4" />
 - Short description (2-4 lines): Undergraduate student who manages money week-to-week using a limited allowance and occasional income. She struggles to notice how small daily expenses accumulate and often realizes overspending too late. She wants a simple, automatic way to understand how much she can safely spend and stay in control without tracking everything manually.
 
 #### P-02: Mateo Ramirez
@@ -205,10 +205,10 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 - Short description (2-4 lines): Mateo is a postgraduate student with irregular income who values financial stability and independence.
 Although financially literate and comfortable with digital tools, income variability makes it difficult for art him to feel consistently in control of his spending. He seeks automated, adaptive guidance that reduces mental effort while providing confidence in daily and weekly financial decisions.
 
-#### P-03: [Persona name]
+#### P-03: Camila Torres
 - Persona template image (filled):
-  - <img width="900" alt="P-03 Persona" src="PASTE_IMAGE_URL_HERE" />
-- Short description (2-4 lines):
+<img width="1521" height="1636" alt="PERSONA3" src="https://github.com/user-attachments/assets/b5d8a7e4-8a7c-404c-80bb-ecc6313975f7" />
+- Short description (2-4 lines): Camila is a university student with a fixed income who wants to save money while maintaining an active social life. She feels stressed by small, everyday expenses that add up over time and wants a simple, automated way to understand and control her spending without constant manual tracking.
 
 ---
 
