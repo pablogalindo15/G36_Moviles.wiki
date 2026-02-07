@@ -191,7 +191,7 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 ### 4.1 Persona list
 - P-01 Persona name: Joaquin
 - P-02 Persona name: Mateo Ramirez
-- P-03 Persona name:
+- P-03 Persona name: Camila Torres
 
 ### 4.2 Personas (use template, include image)
 #### P-01: Joaquin
