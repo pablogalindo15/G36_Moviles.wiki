@@ -190,19 +190,20 @@ The Smart Finance App was selected because it addresses a high-frequency, high-i
 
 ### 4.1 Persona list
 - P-01 Persona name: Joaquin
-- P-02 Persona name:
+- P-02 Persona name: Mateo Ramirez
 - P-03 Persona name:
 
 ### 4.2 Personas (use template, include image)
-#### P-01: [Persona name]
+#### P-01: Joaquin
 - Persona template image (filled):
   https://uniandes-my.sharepoint.com/personal/jm_ferreira_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts%2FPP%2Epng&parent=%2Fpersonal%2Fjm%5Fferreira%5Funiandes%5Fedu%5Fco%2FDocuments%2FInterview%20Audio%2DVideo%2DTranscripts
 - Short description (2-4 lines): Undergraduate student who manages money week-to-week using a limited allowance and occasional income. She struggles to notice how small daily expenses accumulate and often realizes overspending too late. She wants a simple, automatic way to understand how much she can safely spend and stay in control without tracking everything manually.
 
-#### P-02: [Persona name]
+#### P-02: Mateo Ramirez
 - Persona template image (filled):
-  - <img width="900" alt="P-02 Persona" src="PASTE_IMAGE_URL_HERE" />
-- Short description (2-4 lines):
+<img width="1521" height="1636" alt="PERSONA2" src="https://github.com/user-attachments/assets/5f8b5dd0-c765-4057-801d-b358bc1112ee" />
+- Short description (2-4 lines): Mateo is a postgraduate student with irregular income who values financial stability and independence.
+Although financially literate and comfortable with digital tools, income variability makes it difficult for art him to feel consistently in control of his spending. He seeks automated, adaptive guidance that reduces mental effort while providing confidence in daily and weekly financial decisions.
 
 #### P-03: [Persona name]
 - Persona template image (filled):
