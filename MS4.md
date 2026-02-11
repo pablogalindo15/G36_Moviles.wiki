@@ -48,6 +48,7 @@ Minimum distribution by type:
 - Type 3: 3 questions
 - Type 4: 1 question
 - Type 5: 1 question -->
+- NOTE* We decided to add more than the minimum requirement taking advantage of the Business Questions we formulated during class
 
 ## Type 1 (1 question)
 1. What percentage of the sessions in the last week experienced transaction-sync failures (Apple Pay/Google Pay/bank connection), and on which screens do these failures happen most often?
