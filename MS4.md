@@ -37,15 +37,123 @@ Follow the guidelines from Chapter 3 of the book. -->
 ---
 
 # PAS Diagram (Problems-Alternative-Solutions)
-<!-- Insert the PAS diagram image here.
-It MUST contain at least the required number of PAS items depending on group size:
-- Group of 6: 12
-- Group of 5: 10
-- Group of 4: 8
-- Group of 3: 6
-Follow the guidelines from the course slides/book. -->
 
-![PAS Diagram](PASTE_IMAGE_LINK_HERE)
+## Julian Ferreira
+
+### PAS 1
+
+List | Description
+-- | --
+PROBLEM | A student reaches the end of the week and feels stressed because they don’t know where their money went, even though they “didn’t buy anything big.”
+ALTERNATIVES | They check their bank balance and try to remember purchases mentally, but they forget small daily expenses and cannot see clear categories or trends.
+SOLUTIONS | A Smart Finance App automatically tracks transactions, categorizes them, and shows a simple weekly breakdown that explains where the money went.
+
+### PAS 2
+
+List | Description
+-- | --
+PROBLEM | A student thinks they have enough money to go out, but later realizes they are almost at zero and has to cancel plans.
+ALTERNATIVES | They refresh their banking app repeatedly and make decisions based only on the current balance, without forecasting the rest of the week.
+SOLUTIONS | The app predicts “safe-to-spend” money and warns: “If you spend at this rate, you may run out before Friday.”
+---
+## Pablo Galindo
+
+### PAS 3
+
+List | Description
+-- | --
+PROBLEM | A student wants to save, but giving up spending is not the hardest part—the hardest part is tracking and categorizing every purchase manually.
+ALTERNATIVES | They try spreadsheets or finance apps for a few days, but stop because logging every snack or coffee feels like extra work.
+SOLUTIONS | The app auto-imports transactions (Apple Pay / Google Pay / bank sync) and only asks for manual input when needed (cash), reducing friction.
+
+### PAS 4
+
+List | Description
+-- | --
+PROBLEM | A student repeatedly overspends on “small things” like snacks and quick meals, and later realizes it affects bigger priorities.
+ALTERNATIVES | They keep saying “I’ll be more careful,” but they don’t quantify how much those micro-expenses add up.
+SOLUTIONS | The app detects micro-transaction patterns and displays a clear weekly total, plus a gentle alert when spending spikes.
+---
+## Gabriel Padilla
+
+### PAS 5
+
+List | Description
+-- | --
+PROBLEM | A student keeps paying for subscriptions they barely use and only notices when the charge appears.
+ALTERNATIVES | They ignore the charge or postpone canceling because finding subscriptions across apps and emails is annoying.
+SOLUTIONS | The app detects recurring payments, lists them in one place, and sends a soft reminder like: “You paid this 3 months in a row—still using it?”
+
+### PAS 6
+
+
+List | Description
+-- | --
+PROBLEM | A student wants to feel in control of money, but their finances feel unpredictable across the month.
+ALTERNATIVES | They rely on vague rules like “I’ll spend less,” without a clear monthly plan or spending limits per category.
+SOLUTIONS | The app creates a simple student budget template (food, transport, hobbies) and shows progress bars for each category.
+
+---
+
+## Mauricio Martinez
+
+### PAS 7
+
+List | Description
+-- | --
+PROBLEM | A student receives money (allowance) but doesn’t separate savings early, so it disappears through random spending.
+ALTERNATIVES | They try to save “what’s left,” but there is rarely anything left at the end of the month.
+SOLUTIONS | The app suggests an automatic “save-first” rule and tracks whether the saving goal is still on track each week.
+
+### PAS 8
+
+List | Description
+-- | --
+PROBLEM | A student feels guilty after going out with friends because the spending is higher than expected.
+ALTERNATIVES | They tell themselves they will “compensate later,” but they do not adjust other spending categories realistically.
+SOLUTIONS | The app detects an unusual outing expense and suggests a small adjustment plan for the rest of the week to stay within budget.
+
+
+---
+
+## Juan Pablo Rivera
+
+### PAS 9
+
+List | Description
+-- | --
+PROBLEM | A student sometimes uses cash, and this creates blind spots that break their financial tracking.
+ALTERNATIVES | They skip registering cash expenses because it is inconvenient, so categories become inaccurate.
+SOLUTIONS | The app allows fast cash logging (two taps + category suggestion) so the user can keep tracking without effort.
+
+
+### PAS 10
+
+List | Description
+-- | --
+PROBLEM | A student wants financial alerts, but aggressive warnings would feel stressful and annoying.
+ALTERNATIVES | They disable notifications entirely, losing the value of reminders and guidance.
+SOLUTIONS | The app offers “soft” personalized notifications (with name and tone preference) to keep trust and reduce anxiety.
+---
+
+## Catalina Velez
+
+### PAS 11
+
+List | Description
+-- | --
+PROBLEM | A student wants to trust a finance app, but worries about privacy and security when connecting accounts.
+ALTERNATIVES | They avoid finance apps or only use the bank app, even though it lacks insights and habit support.
+SOLUTIONS | The app connects through trusted payment platforms, never requests card security codes, and clearly explains what data is used and why.
+
+
+### PAS 12
+
+List | Description
+-- | --
+PROBLEM | A student wants to “spend better,” not just “spend less,” but they don’t know which expenses are actually worth it.
+ALTERNATIVES | They cut random things temporarily, then return to the same habits because there is no feedback loop.
+SOLUTIONS | The app highlights “high-cost / low-value” patterns and suggests smarter alternatives while still allowing intentional spending.
 
 ---
 
