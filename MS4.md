@@ -51,8 +51,7 @@ Follow the guidelines from the course slides/book. -->
 
 # Context Canvas
 <!-- Insert the Context Canvas here (image or structured content), following the course slides/book. -->
-
-![Context Canvas](PASTE_IMAGE_LINK_HERE)
+<img width="2328" height="1265" alt="Context Canvas" src="https://github.com/user-attachments/assets/7f560c60-3d37-4993-a99f-c98fd78f8f16" />
 
 ---
 
