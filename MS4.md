@@ -1,10 +1,13 @@
 # MS4
 
 ## Short problem description
-<!-- Write a short description of the selected problem. -->
+
+University students face persistent difficulties in managing their personal finances due to the accumulation of small daily expenses, irregular income patterns, and the limitations of existing budgeting tools. Micro-expenses such as coffee, snacks, transport, and spontaneous social plans are often perceived as insignificant in isolation, yet they accumulate throughout the week and lead to unexpected financial stress. Additionally, recurring subscriptions and automatic charges frequently go unnoticed, creating “balance surprises” that reinforce a sense of loss of control.
+
+Many students rely on mental estimates instead of structured tracking, mainly because traditional finance applications require manual input, complex setup, or constant categorization. This high cognitive effort discourages consistent use and leads to abandonment after a few days. As a result, students often realize they have overspent only after the fact, which generates anxiety, guilt, and reactive spending behavior (e.g., cutting expenses abruptly). The core problem is not the lack of information, but the lack of actionable, timely, and low-effort financial guidance that supports everyday decisions before overspending occurs.
 
 ## Short solution description
-<!-- Write a short description of the proposed solution. -->
+
 
 ---
 
