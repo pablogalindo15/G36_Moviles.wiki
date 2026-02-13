@@ -8,6 +8,10 @@ Many students rely on mental estimates instead of structured tracking, mainly be
 
 ## Short solution description
 
+To address this problem, we propose a Smart Finance mobile application designed to support proactive and low-friction financial decision-making for university students. The solution focuses on three main principles: simplicity, automation, and behavioral awareness. Instead of functioning as a traditional budgeting spreadsheet, the app centers around a dynamic “Safe-to-Spend” indicator that provides a clear and continuously updated weekly guardrail. This single number helps students quickly understand how much they can safely spend without jeopardizing essential expenses.
+
+The system automatically analyzes transaction patterns to highlight micro-spending trends and detect recurring subscriptions that may represent hidden financial leaks. By reducing manual input and emphasizing automatic categorization and real-time feedback, the solution lowers cognitive effort and increases long-term usability. Additionally, the app includes lightweight “purchase impact” checks that allow students to simulate how a potential expense would affect their weekly financial balance. Overall, the goal is to transform financial tracking from a reactive review activity into a proactive decision-support tool that increases confidence, reduces stress, and promotes healthier spending habits.
+
 
 ---
 
