@@ -237,5 +237,5 @@ Minimum distribution by type:
 
 # VD Map
 For the VD Map the following business questions were chosen: Type 1, Question 1. Type 2, Questions 1, 2, 4, 5. Type 3, Questions 1, 2, 3. Type 4, Question 3. Type 5, Question 2.
-<img width="2101" height="1421" alt="vdmapsmartfinance" src="https://github.com/user-attachments/assets/66f7d2e1-f7cc-43ef-9568-a58db04f80cc" />
+<img width="2101" height="1000" alt="vdmapsmartfinance" src="https://github.com/user-attachments/assets/66f7d2e1-f7cc-43ef-9568-a58db04f80cc" />
 
