@@ -1,35 +1,31 @@
-## 1) App: Bitwarden Password Manager (iOS)
+1) App: Bitwarden Password Manager (iOS)
 
-Bitwarden es un gestor de contraseñas que permite guardar y organizar credenciales, passkeys y otra información sensible en una bóveda cifrada. En iOS, su uso principal es consultar la bóveda, generar contraseñas y autocompletar credenciales en apps y navegadores mediante AutoFill, además de sincronizar todo entre dispositivos.
+Bitwarden is a password manager that allows users to store and organize credentials, passkeys, and other sensitive information in an encrypted vault. On iOS, its main use is to access the vault, generate passwords, and autofill credentials in apps and browsers through AutoFill, as well as synchronize everything across devices.
 
-Su modelo de ingresos es freemium: ofrece un plan gratuito funcional y planes de pago (Premium, Families, Teams y Enterprise) que añaden funciones avanzadas y capacidades para organizaciones.
+Its revenue model is freemium: it offers a functional free plan and paid plans (Premium, Families, Teams, and Enterprise) that add advanced features and capabilities for organizations.
 
-Apple no publica un número oficial de “descargas” en App Store, así que ese valor no es verificable directamente desde la tienda. Como proxy público, la app muestra un volumen alto de calificaciones, lo que indica una base amplia de usuarios.
+Apple does not publish an official number of “downloads” on the App Store, so that value cannot be verified directly from the store. As a public proxy, the app shows a high volume of ratings, which indicates a large user base.
 
-Lo más interesante de Bitwarden es que es de código abierto y está diseñado alrededor de seguridad y transparencia: una bóveda cifrada, sincronización multi plataforma y una integración nativa con iOS para el flujo de inicio de sesión.
+The most interesting aspect of Bitwarden is that it is open source and designed around security and transparency: an encrypted vault, cross-platform synchronization, and native integration with iOS for the login flow.
 
----
+2) Repo: bitwarden/ios
 
-## 2) Repo: bitwarden/ios
+The main repository is bitwarden/ios. The dominant language is Swift, and the repository history shows thousands of commits (more than 2,000). On GitHub, forks, releases, and recent activity are also visible, suggesting a maintained project with an active community.
 
-El repositorio principal es `bitwarden/ios`. El lenguaje dominante es Swift y el historial del repositorio muestra miles de commits (más de 2.000). En GitHub también se observan forks, releases y actividad reciente, lo que sugiere un proyecto mantenido y con comunidad.
+GitHub does not provide a single lines-of-code count as a standard metric visible on the repository homepage. To report LoC, it must be calculated using a counting tool on a local copy of the repo.
 
-GitHub no entrega un conteo único de líneas de código como métrica estándar visible en la portada del repositorio. Para reportar LoC se debe calcular con una herramienta de conteo sobre una copia del repo.
+Regarding important components of the repository, there is a clear separation by targets and modules: mobile app(s) (Password Manager and Authenticator), shared modules to reuse logic, iOS extensions for AutoFill and actions/sharing, Apple Watch support, a networking layer, configuration and scripts, build/release automation (for example with fastlane), and folders dedicated to testing and helpers. This structure points to a modular architecture designed to reuse critical logic between the main app and its extensions.
 
-En cuanto a componentes importantes del repositorio, se observa una separación por targets y módulos: app(s) móviles (Password Manager y Authenticator), módulos compartidos para reutilizar lógica, extensiones de iOS para AutoFill y acciones/compartir, soporte para Apple Watch, una capa de networking, configuración y scripts, automatización de builds/releases (por ejemplo con fastlane) y carpetas dedicadas a testing y helpers. Esta estructura apunta a una arquitectura modular pensada para reutilizar lógica crítica entre la app principal y sus extensiones.
+3) Business Questions (2 type 2, 1 type 4/5)
 
----
+BQ (Type 2) 1: Which items are most important for quick access (Favorites)?
+a) Possible data source: metadata of each vault item (the “favorite” flag), stored locally and synchronized with the backend.
+b) How it is shown in the app: items marked as favorites appear grouped as a “Favorites” section/shortcut in the vault interface.
 
-## 3) Business Questions (2 tipo 2, 1 tipo 4/5)
+BQ (Type 2) 2: Which credentials require immediate attention due to security risk (for example, a compromised password)?
+a) Possible data source: internal security signals associated with each item (risk flags calculated by the client or provided by the service), in addition to item edit/update events.
+b) How it is shown in the app: when opening an item, the app can display a contextual warning indicating that the credential requires action (for example, a suggestion to change the password).
 
-**BQ (Tipo 2) 1: ¿Cuáles ítems son los más importantes para acceso rápido (Favoritos)?**  
-a) Posible fuente de datos: metadata de cada ítem de la bóveda (bandera de “favorite”), almacenada localmente y sincronizada con el backend.  
-b) Cómo se muestra en la app: los ítems marcados como favoritos aparecen agrupados como sección/atajo de “Favorites” en la interfaz de la bóveda.
-
-**BQ (Tipo 2) 2: ¿Qué credenciales requieren atención inmediata por riesgo de seguridad (por ejemplo, contraseña en riesgo)?**  
-a) Posible fuente de datos: señales internas de seguridad asociadas a cada ítem (flags de riesgo calculados por el cliente o provistos por el servicio), además de eventos de edición/actualización del ítem.  
-b) Cómo se muestra en la app: al abrir un ítem, la app puede mostrar un aviso contextual indicando que esa credencial requiere acción (por ejemplo, sugerencia de cambiar la contraseña).
-
-**BQ (Tipo 4/5) 3: ¿Qué cambio de producto aumenta más la adopción de AutoFill en iOS sin afectar la retención (por ejemplo, mejoras en onboarding)?**  
-a) Posible fuente de datos: telemetría de producto (eventos de activación de AutoFill, intentos y éxito/fallo, tiempo a primer autofill), tickets de soporte categorizados y métricas de retención/conversión por cohorte.  
-c) Beneficio para el negocio/app: más uso de AutoFill reduce fricción diaria, mejora la experiencia, baja incidencias de soporte y aumenta la probabilidad de retención y conversión a planes pagos.
+BQ (Type 4/5) 3: Which product change most increases AutoFill adoption on iOS without affecting retention (for example, onboarding improvements)?
+a) Possible data source: product telemetry (AutoFill activation events, attempts and success/failure, time to first autofill), categorized support tickets, and retention/conversion metrics by cohort.
+c) Benefit for the business/app: increased AutoFill usage reduces daily friction, improves the experience, lowers support incidents, and increases the likelihood of retention and conversion to paid plans.
