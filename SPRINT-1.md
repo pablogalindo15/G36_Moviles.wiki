@@ -14,10 +14,49 @@
 # 1. Problem, Solution, Revenue Model & Value Proposition (5 pts)
 
 ## 1.1 Problem Description
-[Clearly describe the selected problem. Include context, scope, affected users, and evidence.]
+
+University students face persistent difficulties in managing their personal finances due to the accumulation of small daily expenses, irregular income patterns, and the limitations of existing budgeting tools. Micro-expenses such as coffee, snacks, transport, and spontaneous social plans are often perceived as insignificant in isolation, yet they accumulate throughout the week and lead to unexpected financial stress. Additionally, recurring subscriptions and automatic charges frequently go unnoticed, creating “balance surprises” that reinforce a sense of loss of control.
+
+Many students rely on mental estimates instead of structured tracking, mainly because traditional finance applications require manual input, complex setup, or constant categorization. This high cognitive effort discourages consistent use and leads to abandonment after a few days. As a result, students often realize they have overspent only after the fact, which generates anxiety, guilt, and reactive spending behavior (e.g., cutting expenses abruptly). The core problem is not the lack of information, but the lack of actionable, timely, and low-effort financial guidance that supports everyday decisions before overspending occurs.
 
 ## 1.2 Proposed Solution
-[Describe the solution at a high level. What it does, how it works, and why it solves the problem.]
+
+
+### General solution (high-level)
+We propose a **Smart Finance and Spending Habits Tracker** that reduces friction and helps students make fast decisions before overspending happens. Instead of forcing users to manually categorize every purchase or build complex budgets, the solution focuses on three principles:
+1) **One clear weekly guardrail**,  
+2) **Automatic detection of hidden money leaks**, and  
+3) **Simple nudges at the moment of spending**.
+
+### How it would solve the problem (main components)
+
+#### 1) Safe-to-Spend (weekly guardrail)
+The app starts with a single number: **“Safe-to-Spend Today/This Week”**.  
+This value is calculated from the user’s available money for the week and their spending pace so far. The objective is to eliminate mental math and answer the question students actually have in real life: *“Can I afford this right now and still be okay later this week?”*  
+A weekly progress indicator shows whether the user is on track or drifting off track.
+
+#### 2) Micro-Spend Radar (make small expenses visible)
+To address the fact that small purchases accumulate unnoticed, the app highlights **micro-expending patterns** (coffee, snacks, impulse buys) and shows how they add up across the week.  
+Instead of blaming the user, it surfaces simple insights like “Most micro-spending happens between classes” and offers **small, realistic adjustments** (for example: set a daily snack cap, reduce one coffee per day, or define a weekly micro-spend limit).  
+The purpose is habit awareness: turning “I don’t know where my money went” into a visible pattern.
+
+#### 3) Subscription Sentinel (stop recurring leaks)
+The solution automatically detects **recurring charges** and flags:
+- subscriptions renewing soon,
+- subscriptions that increased in price,
+- subscriptions the user might have forgotten.
+
+It then reduces friction by making actions quick: **review, pause, or cancel**.  
+This prevents the common “balance surprise” moment, where students feel they lost money without noticing.
+
+#### 4) Purchase Check (support the decision moment)
+For the exact moment when a student is about to spend (a night out, an online purchase, dinner after class), the app provides a quick “impact check.”  
+The user enters an estimated cost, and the app immediately shows how that cost would affect their **Safe-to-Spend** for the week. If the purchase creates risk, the app suggests alternatives (lower-cost options or spending limits) without forcing the student to cancel the plan.  
+This keeps flexibility while still maintaining control.
+
+### Expected result
+By combining a weekly guardrail (Safe-to-Spend), visibility into micro-expenses (Micro-Spend Radar), and prevention of hidden recurring leaks (Subscription Sentinel), the solution helps students stay aware with minimal effort, reduce surprises, and make better decisions in real time. The key is that the system is designed to be **lightweight, fast, and behavior-oriented**, not a heavy budgeting spreadsheet.
+
 
 ## 1.3 Revenue Model
 - Primary Revenue Stream:
@@ -36,56 +75,234 @@
 
 # 2. PAS Structure (12 PAS Required – 5 pts)
 
-## PAS 1
-- **Problem:**
-- **Agitation:**
-- **Solution:**
+## Julian Ferreira
 
-## PAS 2
-- Problem:
-- Agitation:
-- Solution:
+### PAS 1
 
-## PAS 3
-## PAS 4
-## PAS 5
-## PAS 6
-## PAS 7
-## PAS 8
-## PAS 9
-## PAS 10
-## PAS 11
-## PAS 12
+List | Description
+-- | --
+PROBLEM | A student reaches the end of the week and feels stressed because they don’t know where their money went, even though they “didn’t buy anything big.”
+ALTERNATIVES | They check their bank balance and try to remember purchases mentally, but they forget small daily expenses and cannot see clear categories or trends.
+SOLUTIONS | A Smart Finance App automatically tracks transactions, categorizes them, and shows a simple weekly breakdown that explains where the money went.
+
+### PAS 2
+
+List | Description
+-- | --
+PROBLEM | A student thinks they have enough money to go out, but later realizes they are almost at zero and has to cancel plans.
+ALTERNATIVES | They refresh their banking app repeatedly and make decisions based only on the current balance, without forecasting the rest of the week.
+SOLUTIONS | The app predicts “safe-to-spend” money and warns: “If you spend at this rate, you may run out before Friday.”
+---
+## Pablo Galindo
+
+### PAS 3
+
+List | Description
+-- | --
+PROBLEM | A student wants to save, but giving up spending is not the hardest part—the hardest part is tracking and categorizing every purchase manually.
+ALTERNATIVES | They try spreadsheets or finance apps for a few days, but stop because logging every snack or coffee feels like extra work.
+SOLUTIONS | The app auto-imports transactions (Apple Pay / Google Pay / bank sync) and only asks for manual input when needed (cash), reducing friction.
+
+### PAS 4
+
+List | Description
+-- | --
+PROBLEM | A student repeatedly overspends on “small things” like snacks and quick meals, and later realizes it affects bigger priorities.
+ALTERNATIVES | They keep saying “I’ll be more careful,” but they don’t quantify how much those micro-expenses add up.
+SOLUTIONS | The app detects micro-transaction patterns and displays a clear weekly total, plus a gentle alert when spending spikes.
+---
+## Gabriel Padilla
+
+### PAS 5
+
+List | Description
+-- | --
+PROBLEM | A student keeps paying for subscriptions they barely use and only notices when the charge appears.
+ALTERNATIVES | They ignore the charge or postpone canceling because finding subscriptions across apps and emails is annoying.
+SOLUTIONS | The app detects recurring payments, lists them in one place, and sends a soft reminder like: “You paid this 3 months in a row—still using it?”
+
+### PAS 6
+
+
+List | Description
+-- | --
+PROBLEM | A student wants to feel in control of money, but their finances feel unpredictable across the month.
+ALTERNATIVES | They rely on vague rules like “I’ll spend less,” without a clear monthly plan or spending limits per category.
+SOLUTIONS | The app creates a simple student budget template (food, transport, hobbies) and shows progress bars for each category.
+
+---
+
+## Mauricio Martinez
+
+### PAS 7
+
+List | Description
+-- | --
+PROBLEM | A student receives money (allowance) but doesn’t separate savings early, so it disappears through random spending.
+ALTERNATIVES | They try to save “what’s left,” but there is rarely anything left at the end of the month.
+SOLUTIONS | The app suggests an automatic “save-first” rule and tracks whether the saving goal is still on track each week.
+
+### PAS 8
+
+List | Description
+-- | --
+PROBLEM | A student feels guilty after going out with friends because the spending is higher than expected.
+ALTERNATIVES | They tell themselves they will “compensate later,” but they do not adjust other spending categories realistically.
+SOLUTIONS | The app detects an unusual outing expense and suggests a small adjustment plan for the rest of the week to stay within budget.
+
+
+---
+
+## Juan Pablo Rivera
+
+### PAS 9
+
+List | Description
+-- | --
+PROBLEM | A student sometimes uses cash, and this creates blind spots that break their financial tracking.
+ALTERNATIVES | They skip registering cash expenses because it is inconvenient, so categories become inaccurate.
+SOLUTIONS | The app allows fast cash logging (two taps + category suggestion) so the user can keep tracking without effort.
+
+
+### PAS 10
+
+List | Description
+-- | --
+PROBLEM | A student wants financial alerts, but aggressive warnings would feel stressful and annoying.
+ALTERNATIVES | They disable notifications entirely, losing the value of reminders and guidance.
+SOLUTIONS | The app offers “soft” personalized notifications (with name and tone preference) to keep trust and reduce anxiety.
+---
+
+## Catalina Velez
+
+### PAS 11
+
+List | Description
+-- | --
+PROBLEM | A student wants to trust a finance app, but worries about privacy and security when connecting accounts.
+ALTERNATIVES | They avoid finance apps or only use the bank app, even though it lacks insights and habit support.
+SOLUTIONS | The app connects through trusted payment platforms, never requests card security codes, and clearly explains what data is used and why.
+
+
+### PAS 12
+
+List | Description
+-- | --
+PROBLEM | A student wants to “spend better,” not just “spend less,” but they don’t know which expenses are actually worth it.
+ALTERNATIVES | They cut random things temporarily, then return to the same habits because there is no feedback loop.
+SOLUTIONS | The app highlights “high-cost / low-value” patterns and suggests smarter alternatives while still allowing intentional spending.
 
 ---
 
 # 3. Context Canvas (5 pts)
 
-*(Follow MS3-O1 template strictly)*
+<!-- Insert the Context Canvas here (image or structured content), following the course slides/book. -->
+<img width="2328" height="1265" alt="Context Canvas" src="https://github.com/user-attachments/assets/7f560c60-3d37-4993-a99f-c98fd78f8f16" />
 
 ## 3.1 Users & Stakeholders
-- Primary Users:
-- Secondary Users:
-- Indirect Stakeholders:
-- Strategic Partners:
+
+- **Primary Users:**
+  - University students who struggle to understand and control their personal finances.
+  - Students with frequent micro-expenses, irregular income, and weekly spending variability.
+  - Smartphone-first users who need quick alerts and low-effort financial tracking.
+  - Students with low tolerance for manual expense logging.
+
+- **Secondary Users:**
+  - Students using tablets as secondary devices.
+  - Students using smartwatches for quick notifications and alerts.
+  - Users interested in behavioral insights and spending pattern recommendations.
+
+- **Indirect Stakeholders:**
+  - Universities (student wellbeing and financial stability impact).
+  - Families supporting students financially.
+  - Financial institutions providing payment services.
+  - App stores (Google Play / App Store).
+
+- **Strategic Partners:**
+  - Apple Pay
+  - Google Pay
+  - Banking APIs / Financial institutions
+  - Backend analytics and data processing infrastructure providers
+  - Push notification service providers
+
+---
 
 ## 3.2 Environment
-- Physical Context:
-- Technological Context:
-- Social Context:
-- Economic Context:
-- Legal/Regulatory Context:
+
+- **Physical Context:**
+  - Usage in dynamic environments such as campus and public transportation.
+  - Mobile-first interaction (on the move).
+  - Variable connectivity conditions.
+  - Need for offline or low-data mode functionality.
+
+- **Technological Context:**
+  - Integration with external financial and payment services (Apple Pay, Google Pay, banking APIs).
+  - Use of camera recognition for object and person detection.
+  - Microphone input for voice interaction.
+  - REST APIs for backend services.
+  - Analytics pipelines for behavior analysis.
+  - Push notification systems.
+  - Multi-device ecosystem (smartphone primary, tablet secondary, smartwatch notifications).
+
+- **Social Context:**
+  - Students experience stress, loss of control, and anxiety related to finances.
+  - High sensitivity to privacy and trust.
+  - Low financial literacy variability.
+  - Resistance to apps requiring manual expense input.
+  - Need for non-intrusive alerts and recommendations.
+
+- **Economic Context:**
+  - Irregular income sources (allowances, part-time jobs).
+  - Frequent micro-transactions (transport, food, small purchases).
+  - Weekly and monthly spending variability.
+  - Cost sensitivity toward subscription-based apps.
+
+- **Legal/Regulatory Context:**
+  - Compliance with data protection and privacy regulations.
+  - Secure processing of financial transaction metadata.
+  - Explicit consent for behavioral data usage.
+  - Ethical handling of financial behavior analytics.
+
+---
 
 ## 3.3 Constraints
-- Technical Constraints:
-- Business Constraints:
-- Regulatory Constraints:
-- Resource Constraints:
+
+- **Technical Constraints:**
+  - Integration with banking APIs may be restricted or unavailable.
+  - Accuracy of spending categorization depends on data quality.
+  - Real-time analytics requires stable connectivity and processing power.
+  - Notification overload may cause app abandonment.
+  - Ethical use and secure storage of behavioral financial data must be guaranteed.
+
+- **Business Constraints:**
+  - Users may resist connecting bank accounts due to privacy concerns.
+  - Trust must be built before enabling transaction analysis.
+  - Students abandon apps requiring manual expense input.
+  - Revenue model must be aligned with student affordability.
+
+- **Regulatory Constraints:**
+  - Data privacy and financial data protection requirements.
+  - Secure API communication standards.
+  - Explicit user consent for camera, microphone, and financial data access.
+
+- **Resource Constraints:**
+  - Smartphone is the primary device.
+  - Tablet access is secondary.
+  - Smartwatch functionality limited to notifications and quick alerts.
+  - Dependency on third-party APIs and external financial systems.
+
+---
 
 ## 3.4 Assumptions
-- Assumption 1:
-- Assumption 2:
-- Assumption 3:
+
+- **Assumption 1:**
+  Students are willing to grant camera and transaction metadata access if value and privacy transparency are clearly communicated.
+
+- **Assumption 2:**
+  Automating expense tracking through recognition and pattern detection reduces friction compared to manual logging.
+
+- **Assumption 3:**
+  Personalized, timely, and non-intrusive alerts increase financial awareness and reduce overspending behavior.
 
 ---
 
@@ -93,40 +310,23 @@
 
 ---
 
-## Persona 1 – Prospective
+#### P-01: Joaquin
+- Persona template image (filled):
+<img width="1521" height="1636" alt="PP" src="https://github.com/user-attachments/assets/129b6d30-ac54-431d-a1d1-6363a80f25f4" />
+- Short description (2-4 lines): Undergraduate student who manages money week-to-week using a limited allowance and occasional income. She struggles to notice how small daily expenses accumulate and often realizes overspending too late. She wants a simple, automatic way to understand how much she can safely spend and stay in control without tracking everything manually.
 
-- Name:
-- Age:
-- Occupation:
-- Background:
-- Goals:
-- Frustrations:
-- Needs:
-- Behaviors:
-- Technology Usage:
-- Quote:
-- Relationship to Problem:
+#### P-02: Mateo Ramirez
+- Persona template image (filled):
+<img width="1521" height="1636" alt="PERSONA2" src="https://github.com/user-attachments/assets/5f8b5dd0-c765-4057-801d-b358bc1112ee" />
+- Short description (2-4 lines): Mateo is a postgraduate student with irregular income who values financial stability and independence.
+Although financially literate and comfortable with digital tools, income variability makes it difficult for art him to feel consistently in control of his spending. He seeks automated, adaptive guidance that reduces mental effort while providing confidence in daily and weekly financial decisions.
 
----
+#### P-03: Camila Torres
+- Persona template image (filled):
+<img width="1521" height="1636" alt="PERSONA3" src="https://github.com/user-attachments/assets/b5d8a7e4-8a7c-404c-80bb-ecc6313975f7" />
+- Short description (2-4 lines): Camila is a university student with a fixed income who wants to save money while maintaining an active social life. She feels stressed by small, everyday expenses that add up over time and wants a simple, automated way to understand and control her spending without constant manual tracking.
 
-## Persona 2 – Prospective
-[Same structure]
-
----
-
-## Persona 3 – Prospective
-[Same structure]
-
----
-
-## Persona 4 – Analytics Persona
-
-- Behavioral Patterns (Data-based):
-- Usage Frequency:
-- Feature Preferences:
-- Retention Indicators:
-- Pain Points from Metrics:
-- Why This Persona Matters Strategically:
+## New persona (Analytic Persona)
 
 ---
 
@@ -134,28 +334,24 @@
 
 ---
 
-## Empathy Map 1 – Persona 1
+#### EM-03:
+- Empathy map image:
+  - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/12a3cf5f-79cc-498c-84d1-6cd12e7e31e7" />
 
-### Thinks
--  
 
-### Feels
--  
+#### EM-04:
+- Empathy map image:
+  - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/995f4c90-0e18-4b5a-958b-aa6f97221639" />
 
-### Sees
--  
 
-### Does
--  
+#### EM-05:
+- Empathy map image:
+  - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/b7ec74d1-73ce-4f38-acb0-bc2260468a0a" />
 
-### Explicit Link to Selected Problem
--  
+#### EM-06:
+- Empathy map image:
+  - <img width="500" height="650" alt="image" src="https://github.com/user-attachments/assets/3c0950b3-53aa-45d2-ad79-d16ff904d7cf" />
 
----
-
-## Empathy Map 2 – Persona 2
-## Empathy Map 3 – Persona 3
-## Empathy Map 4 – Analytics Persona
 
 ---
 
@@ -172,33 +368,44 @@
 
 ## Type 1 – App Telemetry (2+)
 
-1.  
-2.  
+1. What percentage of the sessions in the last week experienced transaction-sync failures (Apple Pay/Google Pay/bank connection), and on which screens do these failures happen most often?
+2. What are the app minimum requirements in terms of cpu and ram?
+3. How does app performance vary across different device models, operating systems, and hardware configurations?
+4. What is the battery consumption per 10 minutes of active use, segmented by feature.
+5. What is the average app loading time (ms) and crash rate (%) per device model and OS version during the last 7 days?
 
 ---
 
 ## Type 2 – Direct User Experience Improvement (4+)
 
-3.  
-4.  
-5.  
-6.  
+1. For a given user, how much money has been spent in non-essential categories during the last 5 days compared to their weekly spending threshold?
+2. For a user who has already spent more than 80% of their monthly budget and still has 10 days left in the month, what personalized alert should the app show today to help them adjust spending without increasing stress?
+3. At which step in the weekly spending overview do users most frequently drop off, and how can we simplify that interaction to reduce friction?
+4. Which spending category is the user most likely to overspend in during the next 72 hours, based on their last 4 weeks of patterns?
+5. For a specific user, how many days in the last 14 days did their daily micro-spending exceed their defined daily limit?
+6. Which are the usual users’ spendings on each spending category specified by the app?
 
 ---
 
 ## Type 3 – Business Strategy / Growth (4+)
 
-7.  
-8.  
-9.  
-10.  
+1. Which core app functionalities are used less than 3 times per user per week during the last 30 days?
+2. Which notification types have the highest opt-out rate (%) and the lowest open-to-action rate (%)?
+3. What is the abandonment rate (%) of users who start but do not complete the weekly budget configuration process?
+4. Which budgeting features (e.g., weekly summaries, spending insights, category limits, visual charts) are most frequently accessed but abandoned before completion, indicating friction or low perceived value in the current design?
+5. Which feature contributes most to improving user engagement and financial discipline?
+6. The users that have the alert notifications option on, stay more in the app, that the ones who don’t?
 
 ---
 
 ## Type 4 – Predictive / Optimization (2+)
 
-11.  
-12.  
+1. What percentage of users categorized as university students cancel at least one recurring subscription within 30 days after receiving a subscription alert, segmented by subscription type?
+2. During which hourly ranges does the highest volume of aggregated micro-transactions (under 20,000 COP) occur by geographic area?
+3. How can aggregated and anonymized spending pattern insights be used to improve financial recommendations or create strategic partnerships without compromising user privacy?
+4. What is the average monthly spend distribution by category for the student segment
+5. Which anonymized student spending patterns indicate a high risk of short-term cash flow stress before month-end, and how can this insight inform financial products or partnerships without compromising user privacy?
+6. In which months do users cancel their subscriptions, and how can we sell that information to other companies?
 
 ---
 
@@ -212,8 +419,7 @@
 # 7. VD Map (10 pts)
 
 ## 7.1 VD Map Diagram
-*(Insert high-resolution image here — no pixelation)*
-
+<img width="2101" height="1000" alt="vdmapsmartfinance" src="https://github.com/user-attachments/assets/66f7d2e1-f7cc-43ef-9568-a58db04f80cc" />
 ## 7.2 VD Mapping Table
 
 | Q# | Type | Data Needed | Data Source | Internal/Public | Business Value |
