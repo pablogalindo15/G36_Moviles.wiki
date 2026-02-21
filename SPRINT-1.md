@@ -702,21 +702,39 @@ https://github.com/user-attachments/assets/9e77956e-6cab-4e17-b462-cd39bd449041
 
 ---
 
-# 11. Collaboration & Repository Evidence
+# 11. Collaboration & Repository Evidence - Kanban Board
 
-## 14.1 Git Flow
-- Branching model
-- Merge strategy
-- Review process
+![Captura de pantalla 2026-02-20 a la(s) 11 33 20 p m](https://github.com/user-attachments/assets/118f6bd2-df4c-42fb-abb4-da558b77c19c)
 
-## 14.2 Task Management
-- Kanban Board Link:
-- Milestones:
-- Issues management process:
+---
 
-## 14.3 Contribution Evidence
-- Commits per member
-- Artifact ownership
-- Review participation
+## Pablo Galindo
+![Captura de pantalla 2026-02-20 a la(s) 11 34 30 p m](https://github.com/user-attachments/assets/4dfecb93-71b6-45c4-b28f-92b420c0b477)
+
+---
+
+## Julian Mauricio Ferreira
+![Captura de pantalla 2026-02-20 a la(s) 11 35 14 p m](https://github.com/user-attachments/assets/2ba3f932-9262-463c-96dd-4050c87bd8e8)
+
+---
+
+## Catalina Velez
+![Captura de pantalla 2026-02-20 a la(s) 11 35 43 p m](https://github.com/user-attachments/assets/5de8476e-ce44-43b4-9a7b-93fd8efdc039)
+
+---
+
+## Gabriel Padilla
+![Captura de pantalla 2026-02-20 a la(s) 11 36 26 p m](https://github.com/user-attachments/assets/fe853b28-000e-48e0-8009-2125e7198f62)
+
+---
+
+## Mauricio Martinez
+![Captura de pantalla 2026-02-20 a la(s) 11 37 01 p m](https://github.com/user-attachments/assets/fd6833cf-4823-441b-a256-4bbee18ce03b)
+
+---
+
+## Juan Pablo Rivera
+![Captura de pantalla 2026-02-20 a la(s) 11 37 24 p m](https://github.com/user-attachments/assets/30f64812-9abe-4902-960d-163430115830)
+
 
 ---
