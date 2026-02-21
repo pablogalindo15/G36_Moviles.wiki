@@ -411,8 +411,19 @@ Although financially literate and comfortable with digital tools, income variabi
 
 ## Type 5 – Ethical / Social Impact (2+)
 
-13.  
-14.  
+13.  What is the net effect of proactive “risk of overspending” messages: reduced overspending vs. increased user annoyance (opt-outs), and does that differ by user segment
+
+Type 2: impacto en comportamiento del usuario (reducir overspending)
+Type 3: evaluar si la “feature” de mensajes funciona o debe ajustarse
+
+
+14. Which features drive the highest battery drain on a mobile device, and does that drain correlate with lower weekly active users for mobile device users?
+
+Type 1: consumo de batería, performance, métricas técnicas del app
+Type 3: identificar qué features causan el problema y decidir cambios/remoción
+
+
+
 
 ---
 
