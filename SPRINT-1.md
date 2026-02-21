@@ -61,7 +61,7 @@ By combining a weekly guardrail (Safe-to-Spend), visibility into micro-expenses 
 ## 1.3 Revenue Model
 **Primary Revenue Stream:** Freemium subscription model. The core features (Safe-to-Spend indicator and basic subscription detection) are free, while advanced features such as predictive spending insights, advanced micro-spend analytics, and personalized financial recommendations are available under a monthly or annual premium subscription.
 
-**Secondary Revenue Stream:**The app can be offered as a financial wellness tool for universities, bundled into student orientation programs or mental health initiatives. Institutions would pay a licensing or per-student access fee to provide the platform to their students as part of campus wellbeing services.
+**Secondary Revenue Stream:** The app can be offered as a financial wellness tool for universities, bundled into student orientation programs or mental health initiatives. Institutions would pay a licensing or per-student access fee to provide the platform to their students as part of campus wellbeing services.
 
 **Pricing Model:**
 
@@ -110,7 +110,9 @@ Because the product has no physical distribution constraints, scaling mainly dep
 
 ## 1.4 Value Proposition
 **Target Customer Segment:** University students and young adults (18–28 years old) with limited or irregular income who struggle with impulsive spending, micro-expenses, and forgotten subscriptions, and who find traditional budgeting apps too complex or time-consuming.
+
 **Core Value Delivered: Immediate financial clarity before overspending happens.**
+
 **Differentiation vs Alternatives:** Smart Finance differentiates itself from traditional budgeting and banking apps by focusing on simplicity, prevention, and real-life decision support rather than complex financial management.
 
 1. Prevention over Retrospection
@@ -128,7 +130,7 @@ Instead of presenting complex charts and financial reports, the app delivers sim
 5. Designed for Students, Not General Consumers
 While most finance apps target broad audiences, Smart Finance is intentionally built around the financial behavior and constraints of university students and young adults.
 
-**Why Now? ** Smart Finance is especially relevant today due to shifts in financial behavior and economic pressure among young adults. Students face rising living costs, increasing subscription-based services, and greater financial uncertainty. At the same time, digital payments and micro-transactions have made spending more fragmented and less visible, causing small expenses to accumulate unnoticed. In this context, a lightweight, preventive, and behavior-focused financial clarity tool like Smart Finance responds directly to current market needs.
+**Why Now?** Smart Finance is especially relevant today due to shifts in financial behavior and economic pressure among young adults. Students face rising living costs, increasing subscription-based services, and greater financial uncertainty. At the same time, digital payments and micro-transactions have made spending more fragmented and less visible, causing small expenses to accumulate unnoticed. In this context, a lightweight, preventive, and behavior-focused financial clarity tool like Smart Finance responds directly to current market needs.
 
 ---
 
