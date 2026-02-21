@@ -258,7 +258,8 @@ SOLUTIONS | The app highlights “high-cost / low-value” patterns and suggests
 # 3. Context Canvas (5 pts)
 
 <!-- Insert the Context Canvas here (image or structured content), following the course slides/book. -->
-<img width="2328" height="1265" alt="Context Canvas" src="https://github.com/user-attachments/assets/7f560c60-3d37-4993-a99f-c98fd78f8f16" />
+<img width="2048" height="1112" alt="Variable connectivity and usage on the move (transportcampus) requires partial offline mode and a fast UI with few steps  Smartphone as the primary device; smartwatch for quick alerts; laptop is n" src="https://github.com/user-attachments/assets/1ecb5f6c-016c-44fb-a04e-fe837f5d4a83" />
+ />
 
 ## 3.1 Users & Stakeholders
 
