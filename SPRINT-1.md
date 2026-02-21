@@ -59,11 +59,52 @@ By combining a weekly guardrail (Safe-to-Spend), visibility into micro-expenses 
 
 
 ## 1.3 Revenue Model
-- Primary Revenue Stream:
-- Secondary Revenue Stream:
+- Primary Revenue Stream: Freemium subscription model. The core features (Safe-to-Spend indicator and basic subscription detection) are free, while advanced features such as predictive spending insights, advanced micro-spend analytics, and personalized financial recommendations are available under a monthly or annual premium subscription.
+- Secondary Revenue Stream:The app can be offered as a financial wellness tool for universities, bundled into student orientation programs or mental health initiatives. Institutions would pay a licensing or per-student access fee to provide the platform to their students as part of campus wellbeing services.
 - Pricing Model:
-- Cost Structure:
+
+Free tier: access to the core Safe-to-Spend feature and basic subscription detection.
+Premium tier: between COP 8,000 – 12,000 per month, or a discounted annual plan (~COP 80,000 – 100,000 per year).
+
+The pricing is intentionally affordable for university students, lowering adoption barriers while creating a sustainable recurring revenue stream. This positioning supports early user growth and encourages long-term retention before introducing higher-tier features in the future.
+
+- Cost Structure: The main costs of Smart Finance are primarily technological and operational, since it is a fully digital product.
+
+1. Cloud Infrastructure and Hosting
+Costs related to servers, databases, storage, and computing power for running analytics and pattern detection. These expenses scale with user growth.
+
+2. Development and Maintenance
+Ongoing costs for software development, bug fixes, feature improvements, and performance optimization.
+
+3. Security and Compliance
+Investment in data encryption, secure authentication systems, and compliance with financial data protection regulations.
+
+4. API Integrations
+Costs associated with integrating banking APIs or third-party financial data providers.
+
+5. Marketing and User Acquisition
+Digital marketing campaigns, university partnerships, and promotional efforts to attract and retain users.
+
+Since the product is digital, there are no physical production or distribution costs, making it highly scalable once the core infrastructure is established.
+
 - Scalability Strategy:
+
+1. Horizontal Technological Scalability
+The platform can scale through cloud infrastructure that automatically adjusts computing power and storage as the user base grows. This ensures performance stability while accommodating increased data processing from spending analytics.
+
+2. Geographic Expansion
+The app can expand beyond its initial university market by adapting to different currencies, financial regulations, and banking integrations. Localization allows expansion to other cities and countries without redesigning the core system.
+
+3. Segment Expansion
+After focusing on university students, the product can expand to young professionals, freelancers with irregular income and families managing shared budgets. Each segment can unlock new premium features.
+
+4. Feature-Based Upscaling
+New premium modules can be added without changing the core architecture, increasing average revenue per user.
+
+5. Institutional Partnerships
+The app can scale through partnerships with universities and student support programs, offering institutional licenses and increasing adoption without high individual acquisition costs.
+
+Because the product has no physical distribution constraints, scaling mainly depends on infrastructure capacity, data security, and strategic partnerships.
 
 ## 1.4 Value Proposition
 - Target Customer Segment:
