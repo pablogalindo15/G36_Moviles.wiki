@@ -753,7 +753,9 @@ Observation → Insight → Need → Feature → Scenario → Business Question
 
 # 13. Ethics (Max 46 pts)
 
-https://github.com/user-attachments/assets/1d54e59a-68e4-41cf-a2d3-42b2a05b3e97
+https://github.com/user-attachments/assets/9e77956e-6cab-4e17-b462-cd39bd449041
+
+
 
 
 
