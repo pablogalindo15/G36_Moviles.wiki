@@ -485,23 +485,7 @@ Although financially literate and comfortable with digital tools, income variabi
 
 # 7. VD Map (10 pts)
 
-## 7.1 VD Map Diagram
-<img width="2101" height="1000" alt="vdmapsmartfinance" src="https://github.com/user-attachments/assets/66f7d2e1-f7cc-43ef-9568-a58db04f80cc" />
-## 7.2 VD Mapping Table
-
-| Q# | Type | Data Needed | Data Source | Internal/Public | Business Value |
-|----|------|------------|------------|----------------|----------------|
-| Q1 | Type 1 | | | | |
-| Q2 | Type 1 | | | | |
-| Q3 | Type 2 | | | | |
-| ... | | | | | |
-| Q14 | Type 5 | | | | |
-
-## 7.3 Data Feasibility Justification
-- Why data is obtainable
-- Technical feasibility
-- Alignment with architecture
-- Privacy considerations
+<img width="3000" height="1500" alt="vdmapfinancial" src="https://github.com/user-attachments/assets/8839d86d-73cb-437b-8440-cd925b027816" />
 
 ---
 
