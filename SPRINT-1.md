@@ -59,18 +59,18 @@ By combining a weekly guardrail (Safe-to-Spend), visibility into micro-expenses 
 
 
 ## 1.3 Revenue Model
-#Primary Revenue Stream: Freemium subscription model. The core features (Safe-to-Spend indicator and basic subscription detection) are free, while advanced features such as predictive spending insights, advanced micro-spend analytics, and personalized financial recommendations are available under a monthly or annual premium subscription.
+**Primary Revenue Stream:** Freemium subscription model. The core features (Safe-to-Spend indicator and basic subscription detection) are free, while advanced features such as predictive spending insights, advanced micro-spend analytics, and personalized financial recommendations are available under a monthly or annual premium subscription.
 
-#Secondary Revenue Stream:The app can be offered as a financial wellness tool for universities, bundled into student orientation programs or mental health initiatives. Institutions would pay a licensing or per-student access fee to provide the platform to their students as part of campus wellbeing services.
+**Secondary Revenue Stream:**The app can be offered as a financial wellness tool for universities, bundled into student orientation programs or mental health initiatives. Institutions would pay a licensing or per-student access fee to provide the platform to their students as part of campus wellbeing services.
 
-#Pricing Model:
+**Pricing Model:**
 
 Free tier: access to the core Safe-to-Spend feature and basic subscription detection.
 Premium tier: between COP 8,000 – 12,000 per month, or a discounted annual plan (~COP 80,000 – 100,000 per year).
 
 The pricing is intentionally affordable for university students, lowering adoption barriers while creating a sustainable recurring revenue stream. This positioning supports early user growth and encourages long-term retention before introducing higher-tier features in the future.
 
-#Cost Structure: The main costs of Smart Finance are primarily technological and operational, since it is a fully digital product.
+**Cost Structure:** The main costs of Smart Finance are primarily technological and operational, since it is a fully digital product.
 
 1. Cloud Infrastructure and Hosting
 Costs related to servers, databases, storage, and computing power for running analytics and pattern detection. These expenses scale with user growth.
@@ -89,7 +89,7 @@ Digital marketing campaigns, university partnerships, and promotional efforts to
 
 Since the product is digital, there are no physical production or distribution costs, making it highly scalable once the core infrastructure is established.
 
-#Scalability Strategy:
+**Scalability Strategy:**
 
 1. Horizontal Technological Scalability
 The platform can scale through cloud infrastructure that automatically adjusts computing power and storage as the user base grows. This ensures performance stability while accommodating increased data processing from spending analytics.
@@ -109,9 +109,9 @@ The app can scale through partnerships with universities and student support pro
 Because the product has no physical distribution constraints, scaling mainly depends on infrastructure capacity, data security, and strategic partnerships.
 
 ## 1.4 Value Proposition
-#Target Customer Segment: University students and young adults (18–28 years old) with limited or irregular income who struggle with impulsive spending, micro-expenses, and forgotten subscriptions, and who find traditional budgeting apps too complex or time-consuming.
-#Core Value Delivered: **Immediate financial clarity before overspending happens.**
-#Differentiation vs Alternatives: Smart Finance differentiates itself from traditional budgeting and banking apps by focusing on simplicity, prevention, and real-life decision support rather than complex financial management.
+**Target Customer Segment:** University students and young adults (18–28 years old) with limited or irregular income who struggle with impulsive spending, micro-expenses, and forgotten subscriptions, and who find traditional budgeting apps too complex or time-consuming.
+**Core Value Delivered: Immediate financial clarity before overspending happens.**
+**Differentiation vs Alternatives:** Smart Finance differentiates itself from traditional budgeting and banking apps by focusing on simplicity, prevention, and real-life decision support rather than complex financial management.
 
 1. Prevention over Retrospection
 Most banking and budgeting apps show past transactions. Smart Finance focuses on preventing overspending by providing forward-looking insights and timely alerts before financial stress occurs.
@@ -128,8 +128,7 @@ Instead of presenting complex charts and financial reports, the app delivers sim
 5. Designed for Students, Not General Consumers
 While most finance apps target broad audiences, Smart Finance is intentionally built around the financial behavior and constraints of university students and young adults.
 
-#Why Now? (Market timing justification)
-Smart Finance is especially relevant today due to shifts in financial behavior and economic pressure among young adults. Students face rising living costs, increasing subscription-based services, and greater financial uncertainty. At the same time, digital payments and micro-transactions have made spending more fragmented and less visible, causing small expenses to accumulate unnoticed. In this context, a lightweight, preventive, and behavior-focused financial clarity tool like Smart Finance responds directly to current market needs.
+**Why Now? ** Smart Finance is especially relevant today due to shifts in financial behavior and economic pressure among young adults. Students face rising living costs, increasing subscription-based services, and greater financial uncertainty. At the same time, digital payments and micro-transactions have made spending more fragmented and less visible, causing small expenses to accumulate unnoticed. In this context, a lightweight, preventive, and behavior-focused financial clarity tool like Smart Finance responds directly to current market needs.
 
 ---
 
