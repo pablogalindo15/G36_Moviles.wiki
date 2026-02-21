@@ -411,18 +411,9 @@ Although financially literate and comfortable with digital tools, income variabi
 
 ## Type 5 – Ethical / Social Impact (2+)
 
-13.  What is the net effect of proactive “risk of overspending” messages: reduced overspending vs. increased user annoyance (opt-outs), and does that differ by user segment
+1.  What is the net effect of proactive “risk of overspending” messages: reduced overspending vs. increased user annoyance (opt-outs), and does that differ by user segment
 
-Type 2: impacto en comportamiento del usuario (reducir overspending)
-Type 3: evaluar si la “feature” de mensajes funciona o debe ajustarse
-
-
-14. Which features drive the highest battery drain on a mobile device, and does that drain correlate with lower weekly active users for mobile device users?
-
-Type 1: consumo de batería, performance, métricas técnicas del app
-Type 3: identificar qué features causan el problema y decidir cambios/remoción
-
-
+2. Which features drive the highest battery drain on a mobile device, and does that drain correlate with lower weekly active users for mobile device users?
 
 
 ---
@@ -453,24 +444,83 @@ Type 3: identificar qué features causan el problema y decidir cambios/remoción
 
 Format: **User Action – System Response – Execution Context**
 
+These functional scenarios follow the book’s framework: **user action, system response, and execution context**.  
+Assumption for realism: the app is **simple**, mainly **manual input**, quick buckets, and a **safe-to-spend** number. No complex integrations.
+
 ---
 
-## FS1 – [Scenario Name]
-- User Action:
-- System Response:
-- Execution Context:
+## FS-01. First-time setup to get a “Safe-to-Spend” number (fixed allowance)
 
-## FS2
-## FS3
-## FS4
-## FS5
-## FS6
-## FS7
-## FS8
-## FS9
-## FS10
-## FS11
-## FS12
+**Persona:** Joaquín Isaza  
+**Execution context:** First day of the month, on campus, limited time, smartphone, wants a fast setup and hates complexity.
+
+| Step | User action | System response |
+|---|---|---|
+| 1 | Joaquín opens the app for the first time. | The app shows a 3-step setup: Income, Buckets, Safe-to-Spend. |
+| 2 | He selects “Fixed monthly allowance” and chooses COP. | The app shows a single field for monthly allowance and a simple explanation of buckets. |
+| 3 | He enters his allowance (example: COP 1,200,000). | The app confirms and moves to bucket setup with default suggestions. |
+| 4 | He accepts a simple split: Fixed, Flexible, Social (editable). | The app stores the split and shows the monthly caps for each bucket. |
+| 5 | He taps “Finish”. | The app calculates and displays “safe-to-spend today” and “safe-to-spend this week” on the home screen. |
+
+---
+
+## FS-02. Log a micro-expense in under 10 seconds and see the impact
+
+**Persona:** Joaquín Isaza  
+**Execution context:** Mid-week, walking between classes, short attention window, may have weak connectivity.
+
+| Step | User action | System response |
+|---|---|---|
+| 1 | Joaquín taps “Add expense”. | The app opens a minimal form with amount + quick categories (Food, Transport, Social, Other). |
+| 2 | He enters COP 9,500 and taps “Food”. | The app saves the expense instantly and updates bucket totals. |
+| 3 | He returns to the home screen. | The app updates “safe-to-spend today/this week” immediately and shows a simple progress bar for the week. |
+| 4 | If connectivity is missing, he still taps “Save”. | The app saves locally and marks it as stored, with no blocking errors, keeping the updated safe-to-spend visible. |
+
+---
+
+## FS-03. Quick decision check before spending (everyday control)
+
+**Persona:** Camila Torres  
+**Execution context:** Friday night, about to go out with friends, wants a quick yes/no without a complex dashboard, smartphone.
+
+| Step | User action | System response |
+|---|---|---|
+| 1 | Camila opens the app home screen. | The app shows “safe-to-spend today” and “safe-to-spend this week” in a large, glanceable view. |
+| 2 | She taps “Social” bucket. | The app shows how much is left for Social this week and what spending would exceed it. |
+| 3 | She adds a planned expense (example: COP 45,000) as a quick entry. | The app previews the new safe-to-spend and warns if it crosses the weekly guardrail. |
+| 4 | She confirms the expense if she decides to spend. | The app logs it and updates the safe-to-spend numbers. |
+| 5 | If she cancels the entry, she taps “Discard”. | The app returns to the home screen without saving and keeps the original safe-to-spend. |
+
+---
+
+## FS-04. Irregular income update and automatic adjustment (stability without manual recalculation)
+
+**Persona:** Mateo Ramirez  
+**Execution context:** Mid-month, receives freelance payment, income is unpredictable, wants the app to adjust safely with minimal effort.
+
+| Step | User action | System response |
+|---|---|---|
+| 1 | Mateo taps “Add income”. | The app opens a simple form: amount, source, date. |
+| 2 | He enters a freelance payment (example: COP 400,000). | The app updates the month total income and recalculates safe-to-spend for the rest of the month. |
+| 3 | He opens “This month plan”. | The app shows updated caps for Fixed, Flexible, Social, and highlights the change since the last plan. |
+| 4 | He taps “Apply recommended caps”. | The app adjusts weekly guardrails automatically so he stays stable despite income variability. |
+
+---
+
+## FS-05. Weekly check-in to understand where money went (minimal effort)
+
+**Persona:** Camila Torres  
+**Execution context:** Sunday evening, 5 minutes, wants clarity and a reset for next week without spreadsheets.
+
+| Step | User action | System response |
+|---|---|---|
+| 1 | Camila taps the weekly notification “Weekly check-in”. | The app opens a 1-screen summary: total spent, safe-to-spend next week, and bucket breakdown. |
+| 2 | She taps “Where did it go?”. | The app shows the top 3 categories and highlights “micro-expenses” as count + total (example: 12 small purchases). |
+| 3 | She taps “Set next week Social cap”. | The app lets her set one number for Social spending next week. |
+| 4 | She confirms the cap. | The app updates next week’s guardrail and shows the new safe-to-spend number for next week. |
+| 5 | She closes the app. | The app keeps the home screen simple and ready for quick daily checks. |
+
+
 
 ---
 
