@@ -696,75 +696,13 @@ Format:
 
 ---
 
-# 10. Design Decisions Justification – Context (Viva Voce – 30 pts)
-
-## 10.1 PAS Justification
-- Evidence from research/interviews
-- Why these problems are relevant
-
-## 10.2 Personas Justification
-- Data sources
-- Validation logic
-- Segment reasoning
-
-## 10.3 Empathy Maps Justification
-- Behavioral analysis
-- Observational support
-
-## 10.4 Context Canvas Justification
-- Environmental constraints reasoning
-- Assumptions validation
-
----
-
-# 11. Design Decisions Justification – Scenarios (Viva Voce – 30 pts)
-
-## 11.1 Functional Scenarios Rationale
-- Why prioritized
-- Coverage of user journey
-
-## 11.2 Quality Attributes Rationale
-- Trade-offs analysis
-- Architectural impact
-
-## 11.3 Architectural Implications
-- Backend implications
-- Frontend implications
-- Infrastructure implications
-
----
-
-# 12. Design Process (DP) Justification (Viva Voce – 30 pts)
-
-## 12.1 Observations
-- Field research
-- Interviews
-- Secondary research
-
-## 12.2 Artifacts Used
-- PAS
-- Personas
-- Empathy Maps
-- VD Map
-- Context Canvas
-- Scenario modeling
-
-## 12.3 Transformation Process
-Observation → Insight → Need → Feature → Scenario → Business Question
-
----
-
-# 13. Ethics (Max 46 pts)
+# 10. Ethics (Max 46 pts)
 
 https://github.com/user-attachments/assets/9e77956e-6cab-4e17-b462-cd39bd449041
 
-
-
-
-
 ---
 
-# 14. Collaboration & Repository Evidence
+# 11. Collaboration & Repository Evidence
 
 ## 14.1 Git Flow
 - Branching model
@@ -782,27 +720,3 @@ https://github.com/user-attachments/assets/9e77956e-6cab-4e17-b462-cd39bd449041
 - Review participation
 
 ---
-
-# 15. Individual Process Competences
-
-## 15.1 Artifact Quality Assurance
-- Formatting consistency
-- High-resolution diagrams
-- Clear structure
-
-## 15.2 Repository Tools Usage
-- Milestones
-- Issues
-- Merge Requests
-- Squash & merge
-- Kanban board
-- Verbose commits
-
----
-
-# Appendix
-
-## A. High-Resolution Diagrams
-## B. Extended Tables
-## C. References
-```
