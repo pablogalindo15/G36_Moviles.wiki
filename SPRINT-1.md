@@ -485,7 +485,7 @@ Although financially literate and comfortable with digital tools, income variabi
 
 # 7. VD Map (10 pts)
 
-<img width="3000" height="1500" alt="vdmapfinancial" src="https://github.com/user-attachments/assets/8839d86d-73cb-437b-8440-cd925b027816" />
+<img width="3000" height="1000" alt="vdmapfinancial" src="https://github.com/user-attachments/assets/8839d86d-73cb-437b-8440-cd925b027816" />
 
 ---
 
