@@ -596,23 +596,99 @@ Format:
 
 ---
 
-## QS1 – [Scenario Name]
-- Quality Attribute:
-- App Status:
-- Change:
-- System Reaction:
+## QS1 – Offline Expense Logging
+- Quality Attribute: Availability / Eventual Connectivity / Usability
+- App Status: User is logged in, mid-week, Safe-to-Spend already calculated. Running on smartphone with unstable campus WiFi.
+- Change: Connectivity is lost while the user logs a micro-expense between classes.
+- System Reaction: The app stores the expense locally, updates Safe-to-Spend using cached data, shows a subtle “Saved offline” indicator, and syncs automatically when connectivity is restored without data duplication.
 
-## QS2
-## QS3
-## QS4
-## QS5
-## QS6
-## QS7
-## QS8
-## QS9
-## QS10
-## QS11
-## QS12
+---
+
+## QS2 – Low Battery Mode During Usage
+- Quality Attribute: Performance / Energy Efficiency / Responsiveness
+- App Status: App is open on home screen displaying Safe-to-Spend and weekly breakdown.
+- Change: The device enters low battery mode (<15%) while the user navigates through buckets.
+- System Reaction: The app reduces background refresh frequency, disables non-critical animations, postpones heavy recalculations, and maintains fast UI responsiveness without blocking core features.
+
+---
+
+## QS3 – High Transaction Volume Sync
+- Quality Attribute: Scalability / Performance / Resilience
+- App Status: User connects a bank account for the first time with 3 months of historical transactions.
+- Change: A large batch of transactions (e.g., 800+) is pushed to the backend for categorization.
+- System Reaction: The system processes transactions asynchronously, shows progress feedback, prioritizes recent transactions for immediate Safe-to-Spend calculation, and avoids UI freezing.
+
+---
+
+## QS4 – Incomplete or Corrupted Transaction Data
+- Quality Attribute: Data Integrity / Robustness
+- App Status: App receives transaction metadata from an external banking API.
+- Change: Some transactions arrive without category or with malformed descriptions.
+- System Reaction: The app assigns a default “Uncategorized” label, flags the transaction for optional user review, and ensures Safe-to-Spend calculation remains consistent without crashing.
+
+---
+
+## QS5 – Accessibility: Visually Impaired User
+- Quality Attribute: Accessibility / Usability
+- App Status: App installed on a device using screen reader (VoiceOver / TalkBack).
+- Change: A visually impaired user navigates the Safe-to-Spend dashboard.
+- System Reaction: All interactive elements include semantic labels, numeric values are read clearly, color indicators are not the sole information carrier, and navigation remains fully functional without visual cues.
+
+---
+
+## QS6 – Notification Overload Risk
+- Quality Attribute: Usability / User Experience / Ethical Design
+- App Status: User has enabled financial alerts and has high spending variability.
+- Change: Multiple spending events trigger risk-of-overspending thresholds within a short period.
+- System Reaction: The system throttles notifications, aggregates them into one summary alert, and avoids sending repetitive warnings to reduce anxiety and prevent notification opt-out.
+
+---
+
+## QS7 – Multi-Device Consistency
+- Quality Attribute: Consistency / Synchronization / Reliability
+- App Status: User logs an expense on smartphone, then opens app on tablet.
+- Change: User expects updated Safe-to-Spend on second device.
+- System Reaction: Backend synchronization ensures consistent state across devices, resolving conflicts by timestamp and preserving most recent data.
+
+---
+
+## QS8 – Slow Backend Response
+- Quality Attribute: Performance / Responsiveness
+- App Status: User taps “Purchase Check” before a social event.
+- Change: Backend Safe-to-Spend recalculation takes longer than expected due to server load.
+- System Reaction: The app shows an immediate provisional calculation using cached data, displays a loading indicator for final confirmation, and avoids blocking interaction.
+
+---
+
+## QS9 – Privacy Concern During Account Linking
+- Quality Attribute: Security / Transparency / Trust
+- App Status: User is on the “Connect Account” screen.
+- Change: User hesitates before granting transaction metadata access.
+- System Reaction: The app clearly explains what data is accessed, how it is stored, and what is not collected (e.g., passwords), offers manual mode as alternative, and requires explicit consent before continuing.
+
+---
+
+## QS10 – Sudden App Crash Recovery
+- Quality Attribute: Reliability / Fault Tolerance
+- App Status: User is entering a new expense.
+- Change: The app unexpectedly crashes due to OS interruption.
+- System Reaction: Upon restart, the app restores the last input state (draft expense), prevents duplicate entries, and logs crash telemetry for diagnostics.
+
+---
+
+## QS11 – Internationalization / Currency Adaptation
+- Quality Attribute: Internationalization / Flexibility
+- App Status: App originally configured in COP for Colombian users.
+- Change: User travels abroad or changes default currency.
+- System Reaction: The app supports currency selection, adapts formatting, recalculates Safe-to-Spend using selected currency, and preserves historical records accurately.
+
+---
+
+## QS12 – Data Growth Over Time
+- Quality Attribute: Scalability / Maintainability / Performance
+- App Status: User has been using the app for 2+ years with thousands of stored transactions.
+- Change: User opens yearly analytics view.
+- System Reaction: The app retrieves summarized pre-aggregated data instead of raw transactions, ensures fast loading, and maintains smooth navigation even with large historical datasets.
 
 ---
 
