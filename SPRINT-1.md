@@ -389,6 +389,9 @@ Although financially literate and comfortable with digital tools, income variabi
 - Short description (2-4 lines): Camila is a university student with a fixed income who wants to save money while maintaining an active social life. She feels stressed by small, everyday expenses that add up over time and wants a simple, automated way to understand and control her spending without constant manual tracking.
 
 ## New persona (Analytic Persona)
+- Persona template image (filled):
+<img width="1522" height="1636" alt="AnalyticsPersona" src="https://github.com/user-attachments/assets/a288581e-c9a9-430c-bea0-db14ab983275" />
+-Short description (2-4 lines): Laura Gómez is a Student Wellbeing Data Coordinator who analyzes aggregated student behavior trends to detect early signals of financial stress. She does not focus on individual transactions, but on patterns that can inform institutional support strategies. She needs privacy-safe, explainable insights to design proactive interventions and justify decisions to university leadership.
 
 ---
 
