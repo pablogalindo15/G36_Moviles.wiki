@@ -753,27 +753,9 @@ Observation → Insight → Need → Feature → Scenario → Business Question
 
 # 13. Ethics (Max 46 pts)
 
-## 13.1 Ethical Risks
-- Data misuse
-- Algorithm bias
-- Accessibility exclusion
-- Over-reliance risks
+https://github.com/user-attachments/assets/1d54e59a-68e4-41cf-a2d3-42b2a05b3e97
 
-## 13.2 Mitigation Strategies
-- Privacy-by-design
-- Transparent algorithms
-- Consent mechanisms
-- Accessibility compliance
 
-## 13.3 Data Governance
-- Data minimization
-- Storage policy
-- Anonymization strategy
-
-## 13.4 Social Impact
-- Positive impacts
-- Potential unintended consequences
-- Long-term ecosystem effects
 
 ---
 
