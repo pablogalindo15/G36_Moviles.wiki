@@ -1,5 +1,4 @@
 # MS6 Optional Deliverable: Value Proposition + UI/UX Foundations
----
 
 ## 1) Value proposition
 
