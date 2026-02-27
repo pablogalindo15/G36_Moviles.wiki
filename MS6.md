@@ -109,7 +109,7 @@ Below we include the main screens shown in the Figma prototype screenshot.
 - <img width="271" height="632" alt="image" src="https://github.com/user-attachments/assets/d7dcfc6e-6653-4150-816b-1a1adb5f3804" />
 - <img width="276" height="628" alt="image" src="https://github.com/user-attachments/assets/ca92120f-fa62-4bd9-9133-c88ce9fd80cd" />
 
-(Images must be uploaded into the GitHub Wiki repository so the wiki remains self contained. :contentReference[oaicite:5]{index=5})
+
 
 ---
 
