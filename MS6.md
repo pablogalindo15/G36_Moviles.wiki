@@ -2,8 +2,7 @@
 
 ## 1) Value proposition
 
-At this stage we focus on a single solution idea and go deeper into what makes it valuable and different. :contentReference[oaicite:1]{index=1}
-
+At this stage we focus on a single solution idea and go deeper into what makes it valuable and different.
 ### Problem we solve
 People who want to manage their personal finances often face two practical frictions:
 1) They do not know how much is truly safe to spend today without breaking the month’s budget.
