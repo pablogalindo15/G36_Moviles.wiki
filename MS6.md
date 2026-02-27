@@ -1,7 +1,4 @@
 # MS6 Optional Deliverable: Value Proposition + UI/UX Foundations
-
-This page covers the two requested parts of MS6: (1) value proposition and differentiation, and (2) key UI/UX decisions including colour palette, fonts, icons and images, UI prototype, and navigational patterns. :contentReference[oaicite:0]{index=0}
-
 ---
 
 ## 1) Value proposition
@@ -107,11 +104,11 @@ Below we include the main screens shown in the Figma prototype screenshot.
    - Balance, spending trend chart, and top categories breakdown
 
 #### Prototype images (embed your uploaded wiki images here)
-- ![Prototype overview](./images/ms6-prototype-overview.png)
-- ![Home summary](./images/ms6-home-summary.png)
-- ![Budget categories](./images/ms6-budget-categories.png)
-- ![Goals](./images/ms6-goals.png)
-- ![Insights](./images/ms6-insights.png)
+- <img width="278" height="631" alt="image" src="https://github.com/user-attachments/assets/a7e329bd-ff03-4fc3-bba1-a35445f941e4" />
+- <img width="281" height="676" alt="image" src="https://github.com/user-attachments/assets/f936475f-8a29-4208-8687-b4ff0732d420" />
+- <img width="281" height="716" alt="image" src="https://github.com/user-attachments/assets/006f4d14-e1a9-47e8-8cf9-429be58755be" />
+- <img width="271" height="632" alt="image" src="https://github.com/user-attachments/assets/d7dcfc6e-6653-4150-816b-1a1adb5f3804" />
+- <img width="276" height="628" alt="image" src="https://github.com/user-attachments/assets/ca92120f-fa62-4bd9-9133-c88ce9fd80cd" />
 
 (Images must be uploaded into the GitHub Wiki repository so the wiki remains self contained. :contentReference[oaicite:5]{index=5})
 
@@ -146,8 +143,3 @@ Navigation is designed for fast switching between primary sections and a clear h
 - Date pickers are used for target dates and filtering time ranges in insights
 
 ---
-
-## Notes for consistency and quality
-- Keep the same format and structure across all sections. :contentReference[oaicite:6]{index=6}
-- Do not upload pixelated screenshots. :contentReference[oaicite:7]{index=7}
-- This MS6 page is meant to get feedback for MS7 and the GUI of the full app. :contentReference[oaicite:8]{index=8}
