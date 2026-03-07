@@ -134,20 +134,6 @@ While most finance apps target broad audiences, Smart Finance is intentionally b
 
 Smart Finance is especially relevant today due to shifts in financial behavior and economic pressure among young adults. Students face rising living costs, increasing subscription-based services, and greater financial uncertainty. At the same time, digital payments and micro-transactions have made spending more fragmented and less visible, causing small expenses to accumulate unnoticed. In this context, a lightweight, preventive, and behavior-focused financial clarity tool like Smart Finance responds directly to current market needs.
 
-**How do the Smart Features help generate value?**
-
-The smart features of the application generate value by transforming raw financial data into simple, actionable insights that support real-time decision-making. Features such as the Safe-to-Spend indicator, Micro-Spend Radar, and Subscription Sentinel analyze spending behavior and detect patterns automatically. Instead of requiring users to manually track expenses or interpret complex financial reports, the system provides clear signals about whether their current spending pace is sustainable.
-
-This reduces cognitive effort and financial uncertainty for students, allowing them to make faster and more informed decisions. By anticipating potential overspending and highlighting hidden expense patterns, the smart features shift the experience from reactive tracking to proactive financial awareness. As a result, users gain greater control over their spending habits with minimal effort.
-
-**How do the CAS Features help generate value?**
-
-The CAS (Context-Aware System) features generate value by adapting the app’s behavior and recommendations based on the user’s current context and financial situation. The system evaluates variables such as spending pace, time within the week, and recent transaction patterns to provide personalized feedback.
-
-For example, when a user considers a purchase, the Purchase Check feature immediately shows how that expense would affect their remaining safe-to-spend balance for the week. This context-aware feedback helps users understand the impact of their decisions at the exact moment they are about to spend.
-
-By providing timely and relevant guidance instead of static financial reports, CAS features support better behavioral decisions and reduce impulsive spending. This contextual intelligence makes the app more helpful, personalized, and aligned with real-life financial behavior.
-
 ---
 
 # 2. PAS Structure (12 PAS Required – 5 pts)
