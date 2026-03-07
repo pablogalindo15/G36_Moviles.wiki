@@ -39,6 +39,41 @@ For example, when a user considers a purchase, the Purchase Check feature immedi
 
 By providing timely and relevant guidance instead of static financial reports, CAS features support better behavioral decisions and reduce impulsive spending. This contextual intelligence makes the app more helpful, personalized, and aligned with real-life financial behavior.
 
+## Views
+
+### **Login Screen** 
+<img width="430" height="900" alt="Login Screen" src="https://github.com/user-attachments/assets/d87a0a21-e658-460c-b66c-54643c2e9519" />
+
+### **Dashboard**
+<img width="414" height="1009" alt="Dashboard" src="https://github.com/user-attachments/assets/54a89360-f5e9-49c2-a94b-21637d80615d" />
+
+### **Categories**
+<img width="466" height="960" alt="Categories" src="https://github.com/user-attachments/assets/81de60fe-e904-4808-90f2-735f6b6a665a" />
+
+### **Add Expense**
+<img width="390" height="884" alt="Add Expense" src="https://github.com/user-attachments/assets/d01a1ecf-1abc-4243-8356-ececac6f3a6c" />
+
+### **Delete Expense**
+<img width="398" height="892" alt="Delete Confirmation" src="https://github.com/user-attachments/assets/9193bc5d-621b-450a-8643-90efd41a5939" />
+
+### **Category Detail**
+<img width="390" height="884" alt="Category Detail" src="https://github.com/user-attachments/assets/17fdd679-521e-4c0c-ac4f-3b438c793e88" />
+
+### **Transaction List**
+<img width="466" height="960" alt="Transactions List" src="https://github.com/user-attachments/assets/75c146c7-7b5f-44ae-b6ef-8e70294727b1" />
+
+### **Profile**
+<img width="394" height="1007" alt="Edit Profile" src="https://github.com/user-attachments/assets/66b288e3-0410-44bd-9d8e-d3a0a51db7bb" />
+
+### **Monthly Summary**
+<img width="430" height="1217" alt="Monthly Summary" src="https://github.com/user-attachments/assets/a7bd6c43-d6f4-4a4a-abfd-9c416e8dcd01" />
+
+### **Monthly Limit**
+<img width="430" height="924" alt="Set Monthly Limit" src="https://github.com/user-attachments/assets/be74a356-9b5d-4551-a15e-1bc3b0ce5e16" />
+
+### **Settings and Privacy**
+<img width="430" height="924" alt="Settings   Privacy" src="https://github.com/user-attachments/assets/dd7b565b-abb8-4a08-bd37-159aba46a075" />
+
 ## Mockups Flow
 
 https://github.com/user-attachments/assets/a1dae24e-981d-4fd7-bcf2-81798d287c22
