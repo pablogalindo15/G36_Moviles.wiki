@@ -6,28 +6,7 @@
 This page documents the complete architectural design of the SmartFinance Android application: the layered structure, design patterns, data flow, and the rationale behind every decision.</p>
 </blockquote>
 <hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#1-system-overview">System Overview</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#2-layered-architecture">Layered Architecture</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#3-package-structure">Package Structure</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#4-design-patterns">Design Patterns</a>
-<ul>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#41-mvvm-model-view-viewmodel">4.1 MVVM</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#42-application-service">4.2 Application Service</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#43-facade-pattern">4.3 Facade</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#44-repository--adapter-port--adapter">4.4 Repository + Adapter (Port &amp; Adapter)</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#45-dto--vo--internal-request-objects">4.5 DTO / VO / Internal Request Objects</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#46-observer-pattern--stateflow">4.6 Observer (StateFlow)</a></li>
-</ul>
-</li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#5-dependency-injection-chain">Dependency Injection Chain</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#6-end-to-end-data-flow--onboarding-sequence">End-to-End Data Flow — Onboarding</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#7-navigation-flow">Navigation Flow</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#8-database-schema">Database Schema</a></li>
-<li><a href="https://claude.ai/chat/73eb0627-d721-461a-9ab4-9bc5b68c6fae#9-architecture-tactics--key-decisions">Architecture Tactics &amp; Key Decisions</a></li>
-</ol>
-<hr>
+
 <h2>1. System Overview</h2>
 <p>SmartFinance is a native Android application written in Kotlin. It allows users to register, sign in, and receive a dynamically calculated personal spending plan based on their income, expenses, savings goal, and next payday.</p>
 <p>The backend is entirely powered by <strong>Supabase</strong>, which provides three services consumed by the app:</p>
@@ -42,6 +21,36 @@ Postgrest | CRUD on tables: profiles, financial_setups, generated_plans
 
 > **SmartFinance** — ISIS-3510 · Mobile Application Development  
 > This page documents the complete architectural design of the SmartFinance Android application: the layered structure, design patterns, data flow, and the rationale behind every decision.
+
+
+
+## 1. Business Questions (BQs)
+
+Below are the business questions defined in Sprint 1 and implemented in this sprint through the analytics system and mobile application.
+
+### BQ1: How much can the user safely spend until the next payday?
+Type: Type 2 (Decision-support)
+
+This question gives the user a clear recommendation of how much money they can spend without affecting their financial stability. It is calculated based on their income, expenses, savings goal, and next payday.
+
+---
+
+### BQ2: What weekly spending cap should be recommended until the next payday?
+Type: Type 2 (Decision-support)
+
+This question breaks the total available money into a weekly limit. It helps the user manage their spending in a more controlled and practical way over time.
+
+---
+
+### BQ3: What target savings should be recommended for the current cycle?
+Type: Type 2 (Decision-support)
+
+This question provides a savings recommendation based on the user’s current financial situation. It helps the user stay aligned with their financial goals.
+
+---
+
+### BQ4: What contextual insight can be generated based on the user’s financial situation and timing?
+Type: Smart / Context-aware
 
 ---
 
