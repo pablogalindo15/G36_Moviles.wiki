@@ -2,13 +2,13 @@
 
 <html><head></head><body><h1>Architectural Design</h1>
 <blockquote>
-<p><strong>SmartFinance</strong> — ISIS-3510 · Mobile Application Development<br>
+<p><strong>Fluxo</strong> — ISIS-3510 · Mobile Application Development<br>
 This page documents the complete architectural design of the SmartFinance Android application: the layered structure, design patterns, data flow, and the rationale behind every decision.</p>
 </blockquote>
 <hr>
 
 <h2>1. System Overview</h2>
-<p>SmartFinance is a native Android application written in Kotlin. It allows users to register, sign in, and receive a dynamically calculated personal spending plan based on their income, expenses, savings goal, and next payday.</p>
+<p>Fluxo is a native Android application written in Kotlin. It allows users to register, sign in, and receive a dynamically calculated personal spending plan based on their income, expenses, savings goal, and next payday.</p>
 <p>The backend is entirely powered by <strong>Supabase</strong>, which provides three services consumed by the app:</p>
 
 Supabase Service | Used For
@@ -19,8 +19,6 @@ Postgrest | CRUD on tables: profiles, financial_setups, generated_plans
 
 </body></html># Architectural Design
 
-> **SmartFinance** — ISIS-3510 · Mobile Application Development  
-> This page documents the complete architectural design of the SmartFinance Android application: the layered structure, design patterns, data flow, and the rationale behind every decision.
 
 
 
