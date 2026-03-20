@@ -7,7 +7,7 @@ This page documents the complete architectural design of the SmartFinance Androi
 </blockquote>
 <hr>
 
-<h2>1. System Overview</h2>
+<h2>0. System Overview</h2>
 <p>Fluxo is a native Android application written in Kotlin. It allows users to register, sign in, and receive a dynamically calculated personal spending plan based on their income, expenses, savings goal, and next payday.</p>
 <p>The backend is entirely powered by <strong>Supabase</strong>, which provides three services consumed by the app:</p>
 
