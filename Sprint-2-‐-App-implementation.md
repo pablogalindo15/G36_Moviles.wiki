@@ -520,3 +520,7 @@ erDiagram
 | **`@Serializable` models in `core/model/`** | Isolates Supabase SDK annotations from domain objects, preventing circular package dependencies |
 | **`ByteArray` for profile images** | Reads from Android MediaStore as raw bytes and uploads directly to Supabase Storage — avoids file path fragmentation across Android versions |
 | **`viewModelScope` for coroutines** | Coroutines launched in `viewModelScope` are automatically cancelled when the ViewModel is cleared — no manual cancellation needed |
+
+## 10. Issues and Kanban Board
+
+https://github.com/users/pablogalindo15/projects/3/views/2
