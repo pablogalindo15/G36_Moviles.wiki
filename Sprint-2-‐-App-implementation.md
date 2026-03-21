@@ -906,7 +906,11 @@ erDiagram
 
 ## 10. Issues and Kanban Board
 
-https://github.com/users/pablogalindo15/projects/3/views/2
+Android Team:
+- https://github.com/users/pablogalindo15/projects/3/views/2
+
+iOS Team:
+- https://github.com/pablogalindo15/G36_Moviles/milestone/2
 
 
 ## 11. Ethics Video
