@@ -907,3 +907,10 @@ erDiagram
 ## 10. Issues and Kanban Board
 
 https://github.com/users/pablogalindo15/projects/3/views/2
+
+
+## 11. Ethics Video
+
+https://github.com/user-attachments/assets/f6702abe-8e6e-4b9f-af16-81d2811fbe0d
+
+
