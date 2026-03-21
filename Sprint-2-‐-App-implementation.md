@@ -823,21 +823,6 @@ flowchart TD
     D -->|BQ1-BQ4 results persisted| C
     D -->|plan returned| E
 ```
-
----
-
-### 6.7 Delivery Checklist
-
-- [x] Textual description of each layer with specific project components
-- [x] Justification of the pipeline type chosen (batch / real-time / cloud-native)
-- [x] Visual Mermaid diagram of the full stack
-- [x] Explicit connection between the pipeline and the BQs from the VD Map
-- [x] Location of the Analytics Engine (Processing layer)
-- [x] How results are presented to the user and/or dev team
-- [x] Ready to upload to project Wiki
-
-
-
 ---
 
 ## 7. Navigation Flow
