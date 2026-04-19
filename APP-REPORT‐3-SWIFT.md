@@ -1,6 +1,9 @@
 # App Report 3 — Bitwarden iOS
 
 **Repository:** https://github.com/bitwarden/ios
+- Juan Pablo Rivera
+- Gabriel Padilla
+- Pablo Galindo
 
 ---
 
