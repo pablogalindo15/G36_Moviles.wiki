@@ -230,3 +230,16 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 - **Manual refresh bypass**
   - When the user performs `pull to refresh`, the app bypasses the memory cache and requests fresh data from the backend.
   - This keeps the cache useful, but still allows the user to explicitly request the newest content.
+
+---
+- **Kanban Board**
+- Gabriel Padilla
+<img width="2010" height="1122" alt="Captura de pantalla 2026-04-24 a la(s) 8 05 19 p m" src="https://github.com/user-attachments/assets/651adb0a-4a86-4892-a622-a5f596b5d455" />
+
+- Pablo Galindo
+<img width="2126" height="1106" alt="Captura de pantalla 2026-04-24 a la(s) 8 05 41 p m" src="https://github.com/user-attachments/assets/10dfba33-a6d9-4bb9-9b28-b528203afe82" />
+
+- Juan Pablo Rivera
+<img width="2146" height="960" alt="Captura de pantalla 2026-04-24 a la(s) 8 06 06 p m" src="https://github.com/user-attachments/assets/d9b82f2c-946f-4ac6-864d-c00f7aafa398" />
+
+
