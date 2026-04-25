@@ -190,7 +190,7 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 - **Current implementation in Fluxo:** this is shown in the `Top categories` insight card.
 
 ---
-##STRATEGIES
+## STRATEGIES
 
 
 ### Local storage strategies
