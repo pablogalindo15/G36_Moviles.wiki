@@ -225,6 +225,13 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 <img width="1911" height="747" alt="image" src="https://github.com/user-attachments/assets/4fc94afa-d782-4304-aea6-ac233e1188fe" />
 
 
+## 6. Ethics
+
+https://github.com/user-attachments/assets/59613c0a-8395-4ad6-a182-2fb30b1b89a5
+
+
+
+
 - Catalina Velez
 <img width="1912" height="739" alt="image" src="https://github.com/user-attachments/assets/6ffc04e9-9bbf-4a35-a1c6-ff44a794989c" />
 
