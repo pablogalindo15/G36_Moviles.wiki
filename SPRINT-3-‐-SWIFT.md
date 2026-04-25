@@ -213,6 +213,9 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 
 ## Multi-threading strategies
 
+- **Grand Central Dispatch (GCD) for file export **
+  - The JSON encoding and disk write in exportExpensesToFile() are dispatched to a background thread using DispatchQueue.global(qos: .background).async, keeping the main thread free. Once the write completes, UI state is updated back on the main thread via DispatchQueue.main.async. This supports the Export expenses (JSON) feature.
+
 
 ## Caching strategies
 - **In-memory cache with `NSCache`**
