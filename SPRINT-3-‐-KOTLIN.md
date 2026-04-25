@@ -1,6 +1,6 @@
 # Sprint 3
 
-## 4. Features Delivered in This Sprint
+## 1. Features Delivered in This Sprint
 
 ### Feature 1
 - **User sign in**
@@ -190,7 +190,7 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 - **Current implementation in Fluxo:** this is shown in the `Top categories` insight card.
 
 ---
-## Strategies
+## 4. Strategies
 
 
 ### Local storage strategies
@@ -220,7 +220,7 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 - **Manual Refresh Bypass:** The "Pull to refresh" mechanism bypasses the in-memory state to force a fresh network fetch.
 
 ---
-## Kanban Board
+## 5. Kanban Board
 - Mauricio Martínez
 
 - Catalina Velez
