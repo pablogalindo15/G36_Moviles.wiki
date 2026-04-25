@@ -1,6 +1,6 @@
 # Sprint 3
 
-## 4. Features Delivered in This Sprint
+## 1. Features Delivered in This Sprint
 
 ### Feature 1
 - **User sign in**
@@ -190,10 +190,10 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 - **Current implementation in Fluxo:** this is shown in the `Top categories` insight card.
 
 ---
-##STRATEGIES##
+## 4. Strategies
 
 
-## Local storage strategies
+### Local storage strategies
 - **SwiftData**
   - We use SwiftData as the main persistent local storage for `LocalPlan`, `LocalExpense`, and `LocalFinancialSetup`.
   - It stores the user’s saved plan, expenses, and setup data on the device.
@@ -211,14 +211,14 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
   - We use FileManager to export expenses as a local JSON file in the app’s Documents directory.
   - This supports the `Export expenses (JSON)` feature.
 
-## Multi-threading strategies
+### Multi-threading strategies
 
 - **Grand Central Dispatch (GCD) for file export**
 
   - The JSON encoding and disk write in `exportExpensesToFile()` are dispatched to a background thread using `DispatchQueue.global(qos: .background).async`, keeping the main thread free. Once the write completes, UI state is updated back on the main thread via `DispatchQueue.main.async`. This supports the Export expenses (JSON) feature.
 
 
-## Caching strategies
+### Caching strategies
 - **In-memory cache with `NSCache`**
   - We use `NSCache` to temporarily cache the latest `PlanSnapshot` in memory.
   - This improves performance when the user accesses the dashboard again during the same app session.
