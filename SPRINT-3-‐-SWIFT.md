@@ -248,3 +248,10 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 </div>
 
 
+## 6. Ethics
+
+
+https://github.com/user-attachments/assets/747a0a0d-f7bb-40bc-a3f1-941cb4159aa3
+
+
+
