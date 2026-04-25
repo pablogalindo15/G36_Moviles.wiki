@@ -222,10 +222,15 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
 ---
 ## 5. Kanban Board
 - Mauricio Martínez
+<img width="1911" height="747" alt="image" src="https://github.com/user-attachments/assets/4fc94afa-d782-4304-aea6-ac233e1188fe" />
+
 
 - Catalina Velez
+<img width="1912" height="739" alt="image" src="https://github.com/user-attachments/assets/6ffc04e9-9bbf-4a35-a1c6-ff44a794989c" />
+
 
 - Julian Mauricio Ferreira
+<img width="1912" height="658" alt="image" src="https://github.com/user-attachments/assets/d49bb203-e2c3-4d00-958f-7a5c5cf562c6" />
 
 
 
