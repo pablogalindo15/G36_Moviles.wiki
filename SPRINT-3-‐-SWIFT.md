@@ -232,7 +232,7 @@ This design keeps the app predictable, avoids the anti-patterns discussed in cla
   - This keeps the cache useful, but still allows the user to explicitly request the newest content.
 
 ---
-## Kanban Board
+## 5. Kanban Board
 - Gabriel Padilla
 <div align="left" style="width: 100%;">
 <img width="2010" height="1122" alt="Captura de pantalla 2026-04-24 a la(s) 8 05 19 p m" src="https://github.com/user-attachments/assets/651adb0a-4a86-4892-a622-a5f596b5d455" />
