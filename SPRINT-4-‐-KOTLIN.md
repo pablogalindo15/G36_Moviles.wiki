@@ -2,9 +2,9 @@
 
 ## 1. Functionalities and design details delivered in this sprint
 
-### Functionality 1: 
+### Feature 1: 
 
-My Expenses (Catalina Velez)
+####My Expenses (Catalina Velez)
 
 - **Description:** the app displays a list of the user's registered expenses.
 - **How the user uses it:** the user can open the `Expenses` tab from the bottom navigation and review recent expenses.
@@ -17,9 +17,9 @@ My Expenses (Catalina Velez)
 - **Current implementation in Fluxo:** this is shown in the `My Expenses` view.
 
 
-### Functionality 2: 
+### Feature 2: 
 
-Expense Detail (Catalina Velez)
+####Expense Detail (Catalina Velez)
 
 - **Description:** the app allows the user to open a specific expense and see its details.
 - **How the user uses it:** the user taps an expense card from `My Expenses` and navigates to the detail screen.
@@ -32,9 +32,9 @@ Expense Detail (Catalina Velez)
 - **Current implementation in Fluxo:** this is shown in the `Expense Detail` view.
 
 
-### Functionality 3 
+### Feature 3 
 
-Edit and Delete Expense (Catalina Velez)
+####Edit and Delete Expense (Catalina Velez)
 
 - **Description:** the app allows the user to update or delete an existing expense.
 - **How the user uses it:** from the `Expense Detail` view, the user presses the edit icon, modifies the expense, and saves the changes. The user can also delete the expense using the trash icon.
@@ -50,9 +50,9 @@ Edit and Delete Expense (Catalina Velez)
 - **Current implementation in Fluxo:** this is implemented in the `Expense Detail` flow.
 
 
-### Functionality 4
+### Feature 4
 
-Spending Insights (Catalina Velez)
+####Spending Insights (Catalina Velez)
 
 - **Description:** the app displays insight cards based on the user's financial behavior.
 - **How the user uses it:** the user opens the `Insights` tab from the bottom navigation.
@@ -66,7 +66,7 @@ Spending Insights (Catalina Velez)
 ---
 
 
-### Functionality — [Name]
+### Feature — [Name]
 
 - **Description:** [Add description].
 - **How the user uses it:** [Add explanation].
@@ -76,7 +76,7 @@ Spending Insights (Catalina Velez)
 ---
 
 
-### Functionality — [Name]
+### Feature — [Name]
 
 - **Description:** [Add description].
 - **How the user uses it:** [Add explanation].
@@ -89,7 +89,7 @@ Spending Insights (Catalina Velez)
 
 ### BQ 1
 
-Top Spending Categories (Catalina Velez)
+####Top Spending Categories (Catalina Velez)
 
 - **Question:** Which categories represent the highest spending for the user during the current month?
 - **Type:** Type 2 — Direct user experience improvement.
@@ -98,7 +98,9 @@ Top Spending Categories (Catalina Velez)
 
 ---
 
-### BQ 2 — [Teammate 1 BQ]
+### BQ 2 
+
+####[Teammate 1 BQ]
 
 - **Question:** [Add question].
 - **Type:** [Add type].
@@ -107,7 +109,9 @@ Top Spending Categories (Catalina Velez)
 
 ---
 
-### BQ 3 — [Teammate 2 BQ]
+### BQ 3
+
+####[Teammate 2 BQ]
 
 - **Question:** [Add question].
 - **Type:** [Add type].
