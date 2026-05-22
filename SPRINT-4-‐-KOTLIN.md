@@ -4,7 +4,7 @@
 
 ### Feature 1: 
 
-####My Expenses (Catalina Velez)
+##My Expenses (Catalina Velez)
 
 - **Description:** the app displays a list of the user's registered expenses.
 - **How the user uses it:** the user can open the `Expenses` tab from the bottom navigation and review recent expenses.
