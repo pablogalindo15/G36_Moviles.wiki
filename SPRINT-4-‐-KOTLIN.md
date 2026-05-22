@@ -2,9 +2,7 @@
 
 ## 1. Functionalities and design details implemented in this sprint
 
-### Catalina Velez — Android / Kotlin
-
-#### Functionality 1 — My Expenses
+### Functionality 1 — My Expenses (Catalina Velez)
 
 - **Description:** the app displays a list of the user's registered expenses.
 - **How the user uses it:** the user can open the `Expenses` tab from the bottom navigation and review recent expenses.
@@ -17,7 +15,7 @@
 - **Current implementation in Fluxo:** this is shown in the `My Expenses` view.
 
 
-#### Functionality 2 — Expense Detail
+### Functionality 2 — Expense Detail (Catalina Velez)
 
 - **Description:** the app allows the user to open a specific expense and see its details.
 - **How the user uses it:** the user taps an expense card from `My Expenses` and navigates to the detail screen.
@@ -30,7 +28,7 @@
 - **Current implementation in Fluxo:** this is shown in the `Expense Detail` view.
 
 
-#### Functionality 3 — Edit and Delete Expense
+### Functionality 3 — Edit and Delete Expense (Catalina Velez)
 
 - **Description:** the app allows the user to update or delete an existing expense.
 - **How the user uses it:** from the `Expense Detail` view, the user presses the edit icon, modifies the expense, and saves the changes. The user can also delete the expense using the trash icon.
@@ -46,7 +44,7 @@
 - **Current implementation in Fluxo:** this is implemented in the `Expense Detail` flow.
 
 
-#### Functionality 4 — Spending Insights
+### Functionality 4 — Spending Insights (Catalina Velez)
 
 - **Description:** the app displays insight cards based on the user's financial behavior.
 - **How the user uses it:** the user opens the `Insights` tab from the bottom navigation.
@@ -59,9 +57,8 @@
 
 ---
 
-### [Teammate 1] — 
 
-#### Functionality — [Name]
+### Functionality — [Name]
 
 - **Description:** [Add description].
 - **How the user uses it:** [Add explanation].
@@ -70,9 +67,8 @@
 
 ---
 
-### [Teammate 2] — 
 
-#### Functionality — [Name]
+### Functionality — [Name]
 
 - **Description:** [Add description].
 - **How the user uses it:** [Add explanation].
@@ -83,7 +79,7 @@
 
 ## 2. Sprint 4 Business Questions
 
-### BQ 1 — Top Spending Categories
+### BQ 1 — Top Spending Categories (Catalina Velez)
 
 - **Question:** Which categories represent the highest spending for the user during the current month?
 - **Type:** Type 2 — Direct user experience improvement.
