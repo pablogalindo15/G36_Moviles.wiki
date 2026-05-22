@@ -189,7 +189,7 @@ Minimum distribution by type:
 
 
 ## Type 2 (4 questions)
-1. For a given user, how much money has been spent in non-essential categories during the last 5 days compared to their weekly spending threshold?
+1. For a given user, how much money has been spent in each category during the last month?
 2. For a user who has already spent more than 80% of their monthly budget and still has 10 days left in the month, what personalized alert should the app show today to help them adjust spending without increasing stress?
 3. At which step in the weekly spending overview do users most frequently drop off, and how can we simplify that interaction to reduce friction?
 4. Which spending category is the user most likely to overspend in during the next 72 hours, based on their last 4 weeks of patterns?
