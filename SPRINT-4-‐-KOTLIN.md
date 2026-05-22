@@ -4,7 +4,7 @@
 
 ### Feature 1: 
 
-##My Expenses (Catalina Velez)
+**My Expenses (Catalina Velez)**
 
 - **Description:** the app displays a list of the user's registered expenses.
 - **How the user uses it:** the user can open the `Expenses` tab from the bottom navigation and review recent expenses.
@@ -18,8 +18,7 @@
 
 
 ### Feature 2: 
-
-####Expense Detail (Catalina Velez)
+**Expense Detail (Catalina Velez)**
 
 - **Description:** the app allows the user to open a specific expense and see its details.
 - **How the user uses it:** the user taps an expense card from `My Expenses` and navigates to the detail screen.
@@ -32,9 +31,9 @@
 - **Current implementation in Fluxo:** this is shown in the `Expense Detail` view.
 
 
-### Feature 3 
+### Feature 3:
 
-####Edit and Delete Expense (Catalina Velez)
+**Edit and Delete Expense (Catalina Velez)**
 
 - **Description:** the app allows the user to update or delete an existing expense.
 - **How the user uses it:** from the `Expense Detail` view, the user presses the edit icon, modifies the expense, and saves the changes. The user can also delete the expense using the trash icon.
@@ -52,7 +51,7 @@
 
 ### Feature 4
 
-####Spending Insights (Catalina Velez)
+**Spending Insights (Catalina Velez)**
 
 - **Description:** the app displays insight cards based on the user's financial behavior.
 - **How the user uses it:** the user opens the `Insights` tab from the bottom navigation.
@@ -89,7 +88,7 @@
 
 ### BQ 1
 
-####Top Spending Categories (Catalina Velez)
+**Top Spending Categories (Catalina Velez)**
 
 - **Question:** Which categories represent the highest spending for the user during the current month?
 - **Type:** Type 2 — Direct user experience improvement.
@@ -100,7 +99,7 @@
 
 ### BQ 2 
 
-####[Teammate 1 BQ]
+**[Teammate 1 BQ]**
 
 - **Question:** [Add question].
 - **Type:** [Add type].
@@ -111,7 +110,7 @@
 
 ### BQ 3
 
-####[Teammate 2 BQ]
+**[Teammate 2 BQ]**
 
 - **Question:** [Add question].
 - **Type:** [Add type].
@@ -175,9 +174,6 @@
 - **Problem before optimization:** expense and insight lists can grow as the user registers more data. Redrawing the full list every time data changes creates unnecessary UI work.
 - **Optimization:** the app uses `RecyclerView`, `ListAdapter`, and `DiffUtil`.
 - **How Fluxo uses it:** only changed rows are updated instead of redrawing the full list.
-- **Current implementation in Fluxo:**
-  - `feature/expenses/MyExpensesAdapter.kt`
-  - `feature/spending_insights/CategoryInsightsAdapter.kt`
 
 <img width="1856" height="1022" alt="image" src="https://github.com/user-attachments/assets/6b603a6f-f51a-444c-963c-34d3f2eb816c" />
 
