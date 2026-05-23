@@ -86,42 +86,28 @@
 
 ## 2. Sprint 4 Business Questions
 
-### BQ 1
-
-**Top Spending Categories (Catalina Velez)**
-
-- **Question:** Which categories represent the highest spending for the user during the current month?
-- **Type:** Type 2 — Direct user experience improvement.
-- **How Fluxo uses it:** the app shows the categories where the user spends the most money, ordered hierarchically from highest to lowest spending.
-- **Current implementation in Fluxo:** this is shown in the `Spending by category` insight card inside the `Insights` view.
-
+### Sprint 2 BQs
+How much can the user safely spend until the next payday?
+What weekly spending cap should be recommended until the next payday?
+What target savings should be recommended for the current cycle?
+What contextual insight can be generated based on the user’s financial situation and timing?
 ---
-
-### BQ 2 
-
-**[Teammate 1 BQ]**
-
-- **Question:** [Add question].
-- **Type:** [Add type].
-- **How Fluxo uses it:** [Add explanation].
-- **Current implementation in Fluxo:** this is shown in the `[view/card name]`.
-
+### Sprint 3 BQs
+How does this user’s weekly spending compare with other users that have a similar income and currency context?
+Is the user on track to reach the savings goal by the next payday according to the current spending rate?
+What are the top spending categories across Fluxo users in the recent period?
 ---
-
-### BQ 3
-
-**[Teammate 2 BQ]**
-
-- **Question:** [Add question].
-- **Type:** [Add type].
-- **How Fluxo uses it:** [Add explanation].
-- **Current implementation in Fluxo:** this is shown in the `[view/card name]`.
-- **Data used:** [Add data sources].
-- **Implementation:** [Add technical implementation].
-- **Visualization:** [Add visualization].
-
+### Sprint 4 BQs
+BQ D - Category cycle comparison
+Question: How does the user's spending per category in the current cycle compare with the previous cycle?
+Use in Fluxo: the app shows category-level changes between cycles in the advanced insights experience.
+BQ E - Category streaks
+Question: Which categories have the longest streak without recent spending?
+Use in Fluxo: the app highlights categories where the user has maintained a spending-free streak.
+BQ F - Biggest expense of the cycle
+Question: What is the biggest expense in the current cycle and what percentage of the user's budget does it represent?
+Use in Fluxo: the app makes high-impact spending visible in relation to the current cycle budget.
 ---
-
 ## 3. Strategies
 
 ### Eventual Connectivity
