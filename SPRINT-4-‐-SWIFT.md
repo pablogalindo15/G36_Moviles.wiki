@@ -103,19 +103,20 @@ dashboardLoadedSuccessfully = await loadSavingsProjection() && dashboardLoadedSu
 ```
 
 ## 2.3 Profiling result before the micro-optimization
+<img width="1568" height="784" alt="BEFORE_IMG" src="https://github.com/user-attachments/assets/92ed3e94-9e35-40bd-a10e-d3c6cb3227a1" />
+The dashboard loaded its sections sequentially. The average task duration was 429.83 ms, with an average waiting time of 728.22 ms and average suspended time of 728.65 ms, reflecting that each section blocked the start of the next one before the concurrent loading optimization was applied.
 
-> **TODO Juan Pablo - required before submission**
->
-> Add the profiling evidence for the dashboard before the optimization.
->
-> 1. Open the iOS project in Xcode and run the pre-optimization dashboard version from the Git revision immediately before commit `fb7b43d`.
-> 2. Use a real iPhone if available; if that is not possible for the profiling screenshot, state the exact simulator/device used.
-> 3. Open `Product > Profile` and choose the Instruments template used for the comparison, preferably `Time Profiler`.
-> 4. Use one fixed scenario for the measurement: sign in with a user that has a plan and expenses, open the dashboard, and trigger one dashboard refresh.
-> 5. Take a clear screenshot where the Instruments timeline and relevant dashboard profiling result are readable.
-> 6. Paste the screenshot below and write 2-4 lines with the measured observation that will be compared with the after screenshot.
 
-`TODO Juan Pablo: paste BEFORE profiling screenshot and the short measured observation here.`
+![Uploading AFTER_IMG.webp…]()
+After replacing VStack with LazyVStack and introducing concurrent loading via async let, the average task duration dropped to 144.36 ms (66% reduction). Average waiting time fell to 177.02 ms (76% less) and average suspended time to 240.26 ms (67% less), confirming that dashboard sections now load in parallel without blocking each other.
+
+| Metric | BEFORE | AFTER | Improvement |
+|---|---|---|---|
+| Avg Task Duration | 429.83 ms | 144.36 ms | 66% reduction |
+| Avg Waiting | 728.22 ms | 177.02 ms | 76% reduction |
+| Avg Suspended | 728.65 ms | 240.26 ms | 67% reduction |
+| Avg Continuation | 1.82 s | 765.49 ms | 58% reduction |
+
 
 ## 2.4 Micro-optimization implementation
 
