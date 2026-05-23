@@ -1,4 +1,4 @@
-# Sprint 4
+# Sprint 4 - Kotlin
 
 ## 1. Value Proposition
 
@@ -172,13 +172,10 @@ The current Android product collects and processes data that is directly related
 - Fallback Cache: In SupabaseExpenseAdapter.kt, the getExpensesByUser method attempts a remote fetch but silently falls back to the local Flow if a network error or Airplane Mode is detected.
 ---
 
-
-
 ## 5. Micro-optimization strategies
 
 ### Micro-optimization 1 — RecyclerView with ListAdapter and DiffUtil
 
-- **Implemented by:** Catalina Velez.
 - **Feature:** My Expenses and Spending Insights.
 - **Problem before optimization:** expense and insight lists can grow as the user registers more data. Redrawing the full list every time data changes creates unnecessary UI work.
 - **Optimization:** the app uses `RecyclerView`, `ListAdapter`, and `DiffUtil`.
@@ -187,30 +184,10 @@ The current Android product collects and processes data that is directly related
 <img width="1856" height="1022" alt="image" src="https://github.com/user-attachments/assets/6b603a6f-f51a-444c-963c-34d3f2eb816c" />
 
 
+## 6. App Distribution - Firebase
 
----
-
-
-
-### Micro-optimization 3 — [Teammate 1]
-
-- **Implemented by:** [Name].
-- **Feature:** [Feature].
-- **Problem before optimization:** [Add problem].
-- **Optimization:** [Add optimization].
-- **Evidence required:** [Add evidence].
-
----
-
-### Micro-optimization 4 — [Teammate 2]
-
-- **Implemented by:** [Name].
-- **Feature:** [Feature].
-- **Problem before optimization:** [Add problem].
-- **Optimization:** [Add optimization].
-- **Evidence required:** [Add evidence].
-
----
+- Link Invitation: https://appdistribution.firebase.dev/i/839b63edd416e126
+- Release Link: https://appdistribution.firebase.google.com/testerapps/1:260181783414:android:086437d054af8b32050057/releases/0guajna33ggo0?utm_source=firebase-console
 
 
 
