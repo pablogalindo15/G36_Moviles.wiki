@@ -386,6 +386,8 @@ To create a completely new user:
 
 # 12. Ethics
 
+The Sprint 4 ethics video reflection is available at the following link:
+
 https://www.youtube.com/watch?v=R7DBoYygnpc
 
 ---
