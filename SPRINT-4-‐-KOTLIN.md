@@ -62,7 +62,9 @@ The current Android product collects and processes data that is directly related
 - business-question insight outputs,
 - local drafts, snapshots, cache metadata, and exported expense files needed for the mobile experience.
 
-## 2. Sprint 4 Business Questions
+## 2. Features
+
+## 3. Business Questions
 
 ### Sprint 2 BQs
 - How much can the user safely spend until the next payday?
@@ -86,7 +88,7 @@ The current Android product collects and processes data that is directly related
 - Question: What is the biggest expense in the current cycle and what percentage of the user's budget does it represent?
 - Use in Fluxo: the app makes high-impact spending visible in relation to the current cycle budget.
 ---
-## 3. Strategies
+## 4. Strategies
 
 ### Eventual Connectivity
 - Write-Behind (Local-First): All write operations (create, edit, delete) are applied immediately to the local Room database. The UI updates instantly without waiting for a server response.
@@ -114,7 +116,7 @@ The current Android product collects and processes data that is directly related
 ---
 
 
-## 4. Micro-optimization strategies
+## 5. Micro-optimization strategies
 
 ### Micro-optimization 1 — RecyclerView with ListAdapter and DiffUtil
 
