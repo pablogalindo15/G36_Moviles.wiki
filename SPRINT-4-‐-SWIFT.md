@@ -401,7 +401,6 @@ https://www.youtube.com/watch?v=R7DBoYygnpc
 <img width="800" alt="issue-2" src="https://github.com/user-attachments/assets/f939185c-706a-4719-9717-c73aad03ed08" />
 
 <img width="800" alt="issue-3" src="https://github.com/user-attachments/assets/6ef1e4bd-ed55-49d8-aec8-cf7fb2fb4e4d" />
-Falta el Kanban board — ¿ya lo creaste en Projects? Necesitas esa captura también.
 
 
 
