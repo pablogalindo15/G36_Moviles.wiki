@@ -192,6 +192,7 @@ The current Android product collects and processes data that is directly related
 ## 7. Kanban Board
 
 ### Mauricio Martinez
+<img width="1260" height="521" alt="image" src="https://github.com/user-attachments/assets/09d77234-2d01-43e1-8196-38bde1c04bd9" />
 
 
 ### Julian Ferreira
