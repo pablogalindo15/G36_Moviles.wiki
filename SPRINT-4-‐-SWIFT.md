@@ -103,21 +103,10 @@ dashboardLoadedSuccessfully = await loadSavingsProjection() && dashboardLoadedSu
 ```
 
 ## 2.3 Profiling result before the micro-optimization
-<img width="1568" height="784" alt="BEFORE_IMG" src="https://github.com/user-attachments/assets/92ed3e94-9e35-40bd-a10e-d3c6cb3227a1" />
+
+<img width="1200" alt="BEFORE profiling - sequential dashboard loading" src="https://github.com/user-attachments/assets/92ed3e94-9e35-40bd-a10e-d3c6cb3227a1" />
+
 The dashboard loaded its sections sequentially. The average task duration was 429.83 ms, with an average waiting time of 728.22 ms and average suspended time of 728.65 ms, reflecting that each section blocked the start of the next one before the concurrent loading optimization was applied.
-
-
-
-<img width="1568" height="722" alt="AFTER_IMG" src="https://github.com/user-attachments/assets/ad147f13-1780-4c58-ac9d-815bfc3d8fd1" />
-After replacing VStack with LazyVStack and introducing concurrent loading via async let, the average task duration dropped to 144.36 ms (66% reduction). Average waiting time fell to 177.02 ms (76% less) and average suspended time to 240.26 ms (67% less), confirming that dashboard sections now load in parallel without blocking each other.
-
-| Metric | BEFORE | AFTER | Improvement |
-|---|---|---|---|
-| Avg Task Duration | 429.83 ms | 144.36 ms | 66% reduction |
-| Avg Waiting | 728.22 ms | 177.02 ms | 76% reduction |
-| Avg Suspended | 728.65 ms | 240.26 ms | 67% reduction |
-| Avg Continuation | 1.82 s | 765.49 ms | 58% reduction |
-
 
 ## 2.4 Micro-optimization implementation
 
@@ -191,18 +180,17 @@ This micro-optimization reduces unnecessary eager view construction in a scrolla
 
 ## 2.6 Profiling result after the micro-optimization
 
-> **TODO Juan Pablo - required before submission**
->
-> Add the profiling evidence for the current optimized dashboard.
->
-> 1. Run the current Sprint 4 iOS code that contains `LazyVStack` and `loadDashboardContent(...)`.
-> 2. Use the same device, Instruments template, user data, and scenario used for the BEFORE measurement.
-> 3. Trigger the same dashboard refresh action.
-> 4. Take a clear screenshot where the Instruments timeline and relevant result are readable.
-> 5. Paste the screenshot below.
-> 6. Write 2-4 lines comparing the AFTER result with the BEFORE result using the same observation or metric.
+<img width="1200" alt="AFTER profiling - concurrent dashboard loading" src="https://github.com/user-attachments/assets/ad147f13-1780-4c58-ac9d-815bfc3d8fd1" />
 
-`TODO Juan Pablo: paste AFTER profiling screenshot and the short comparison here.`
+After replacing `VStack` with `LazyVStack` and introducing concurrent loading via `async let`, the average task duration dropped to 144.36 ms (66% reduction). Average waiting time fell to 177.02 ms (76% less) and average suspended time to 240.26 ms (67% less), confirming that dashboard sections now load in parallel without blocking each other.
+
+| Metric | BEFORE | AFTER | Improvement |
+|---|---|---|---|
+| Avg Task Duration | 429.83 ms | 144.36 ms | 66% reduction |
+| Avg Waiting | 728.22 ms | 177.02 ms | 76% reduction |
+| Avg Suspended | 728.65 ms | 240.26 ms | 67% reduction |
+| Avg Continuation | 1.82 s | 765.49 ms | 58% reduction |
+
 
 ---
 
