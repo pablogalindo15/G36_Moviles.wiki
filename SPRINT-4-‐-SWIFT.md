@@ -107,7 +107,8 @@ dashboardLoadedSuccessfully = await loadSavingsProjection() && dashboardLoadedSu
 The dashboard loaded its sections sequentially. The average task duration was 429.83 ms, with an average waiting time of 728.22 ms and average suspended time of 728.65 ms, reflecting that each section blocked the start of the next one before the concurrent loading optimization was applied.
 
 
-![Uploading AFTER_IMG.webp…]()
+
+<img width="1568" height="722" alt="AFTER_IMG" src="https://github.com/user-attachments/assets/ad147f13-1780-4c58-ac9d-815bfc3d8fd1" />
 After replacing VStack with LazyVStack and introducing concurrent loading via async let, the average task duration dropped to 144.36 ms (66% reduction). Average waiting time fell to 177.02 ms (76% less) and average suspended time to 240.26 ms (67% less), confirming that dashboard sections now load in parallel without blocking each other.
 
 | Metric | BEFORE | AFTER | Improvement |
