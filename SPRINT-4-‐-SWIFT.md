@@ -398,7 +398,11 @@ https://www.youtube.com/watch?v=R7DBoYygnpc
 
 <img width="800" alt="issue-1" src="https://github.com/user-attachments/assets/b7dc2a1e-e80a-4abe-abf5-eec729585c84" />
 
+---
+
 <img width="800" alt="issue-2" src="https://github.com/user-attachments/assets/11b682c9-a1b3-4ed6-b2fc-23ac6edb3ba6" />
+
+---
 
 <img width="800" alt="issue-3" src="https://github.com/user-attachments/assets/6ef1e4bd-ed55-49d8-aec8-cf7fb2fb4e4d" />
 
