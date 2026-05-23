@@ -62,8 +62,6 @@ The current Android product collects and processes data that is directly related
 - business-question insight outputs,
 - local drafts, snapshots, cache metadata, and exported expense files needed for the mobile experience.
 
----
-
 ## 2. Features
 ### Sprint 2 features
 
@@ -77,7 +75,6 @@ The current Android product collects and processes data that is directly related
 - Target savings recommendation
 - Contextual plan insight
 
----
 
 ### Sprint 3 features
 
@@ -92,7 +89,6 @@ The current Android product collects and processes data that is directly related
 - Draft recovery for setup plan
 - Draft recovery for expense logging
 
----
 
 ### Sprint 4 features
 #### Feature 1 - Extended expense management
@@ -117,8 +113,6 @@ The current Android product collects and processes data that is directly related
 - Local insight snapshots with TTL-based cache behavior
 
 
----
-
 ## 3. Business Questions
 
 ### Sprint 2 BQs
@@ -126,12 +120,12 @@ The current Android product collects and processes data that is directly related
 - What weekly spending cap should be recommended until the next payday?
 - What target savings should be recommended for the current cycle?
 - What contextual insight can be generated based on the user’s financial situation and timing?
----
+
 ### Sprint 3 BQs
 - How does this user’s weekly spending compare with other users that have a similar income and currency context?
 - Is the user on track to reach the savings goal by the next payday according to the current spending rate?
 - What are the top spending categories across Fluxo users in the recent period?
----
+
 ### Sprint 4 BQs
 #### BQ D - Category cycle comparison
 - Question: How does the user's spending per category in the current cycle compare with the previous cycle?
@@ -142,7 +136,7 @@ The current Android product collects and processes data that is directly related
 #### BQ F - Biggest expense of the cycle
 - Question: What is the biggest expense in the current cycle and what percentage of the user's budget does it represent?
 - Use in Fluxo: the app makes high-impact spending visible in relation to the current cycle budget.
----
+
 ## 4. Strategies
 
 ### Eventual Connectivity
@@ -150,25 +144,25 @@ The current Android product collects and processes data that is directly related
 - Sync Status Flags: Every record has a syncStatus field (e.g., PENDING_INSERT, PENDING_UPDATE, PENDING_DELETE, SYNCED). This tracks the state of the local data relative to the server.
 - Background Reconciliation: The app uses WorkManager to trigger a SyncWorker. It is configured with Network Constraints, ensuring synchronization only occurs when internet is available, thus preserving battery.
 - Conflict Avoidance: During a fetch, the app checks if a local record is PENDING. If so, it skips overwriting it with server data to prevent losing the user's offline changes.
----
+
 ### Local Storage
 - Relational Persistence (Room): Structured data like expenses, financial setups, and generated plans are stored in Room.
 - Insight Caching: Complex analytical results (e.g., LocalSavingsProjectionCache, LocalTopCategoriesCache) are persisted in dedicated Room tables to avoid redundant heavy computations or API calls.
 - Preference Store: Lightweight settings and app states are managed via LocationContextPreferenceStore, likely utilizing Jetpack DataStore.
 - File Management: The system handles receiptLocalUri, indicating that receipt images are stored in the device's internal storage before being uploaded to Supabase Storage.
----
+
 ### Multi-threading
 - Kotlin Coroutines: Used as the primary engine for asynchrony. All DAO and Repository functions are marked as suspend.
 - Thread Isolation:
 	- Dispatchers.IO is explicitly used (especially in SyncWorker) to ensure network and disk operations do not block the Main Thread.
 	- Reactive Streams: Room's Flow support is leveraged to push data updates from the database to the UI automatically.
 - Dependency Injection (Hilt): Ensures that heavy components like the SupabaseClient are managed as Singletons, preventing thread-safety issues and memory leaks.
----
+
 ### Caching Strategy
 - In-Memory Cache: Classes like ComparativeInsightMemoryCache store volatile data for instantaneous access while the app is active.
 - Persistent DB Cache: Analytics and insights are saved in Room tables, allowing screens to display the last known data immediately while fetching updates in the background.
 - Fallback Cache: In SupabaseExpenseAdapter.kt, the getExpensesByUser method attempts a remote fetch but silently falls back to the local Flow if a network error or Airplane Mode is detected.
----
+
 
 
 ## 5. Micro-optimization strategies
