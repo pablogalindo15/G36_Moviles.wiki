@@ -341,17 +341,11 @@ After replacing `VStack` with `LazyVStack` and introducing concurrent loading vi
 
 | | |
 |---|---|
-| <img width="300" alt="screen1" src="<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04" src="https://github.com/user-attachments/assets/d4d09496-eea5-47fc-bb32-558433a222df" />
-" /> | <img width="300" alt="screen2" src="
-<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (3)" src="https://github.com/user-attachments/assets/14dfe32b-41ef-4f3b-9c8c-4246169fc151" />
-" /> |
-| <img width="300" alt="screen3" src="
-<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (2)" src="https://github.com/user-attachments/assets/10c096f0-7f89-4545-b8df-af8c4aecea91" />
-" /> | <img width="300" alt="screen4" src="
-<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (1)" src="https://github.com/user-attachments/assets/4eeb1333-8a1f-46ff-a04f-8f179106998c" />
-" /> |
+| <img width="200" alt="screen1" src="https://github.com/user-attachments/assets/d4d09496-eea5-47fc-bb32-558433a222df" /> | <img width="200" alt="screen2" src="https://github.com/user-attachments/assets/14dfe32b-41ef-4f3b-9c8c-4246169fc151" /> |
+| <img width="200" alt="screen3" src="https://github.com/user-attachments/assets/10c096f0-7f89-4545-b8df-af8c4aecea91" /> | <img width="200" alt="screen4" src="https://github.com/user-attachments/assets/4eeb1333-8a1f-46ff-a04f-8f179106998c" /> |
 
 Tested on iPhone 16 Pro Max, iOS 26.4.2. The following Sprint 4 flows were verified on the device: expense list, expense detail, edit expense, delete expense, log expense with receipt, receipt preview, and advanced insights.
+
 
 
 ---
