@@ -193,7 +193,10 @@ The current Android product collects and processes data that is directly related
 
 ### Mauricio Martinez
 
+
 ### Julian Ferreira
+<img width="1279" height="466" alt="image" src="https://github.com/user-attachments/assets/7962885f-e822-4d52-bbba-771a831e7276" />
+
 
 ### Catalina Velez
 
