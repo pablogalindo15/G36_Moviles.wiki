@@ -387,20 +387,15 @@ https://www.youtube.com/watch?v=R7DBoYygnpc
 
 # 13. Repository Tools Evidence
 
-> **TODO Juan Pablo - required process evidence**
->
-> Add visible evidence that the team used repository tools during Sprint 4.
->
-> 1. Add the Sprint 4 Kanban board screenshot or screenshots.
-> 2. Add evidence of Sprint 4 issues or tasks being created and updated.
-> 3. Add evidence of the milestone used for Sprint 4 if the team created one.
-> 4. Add merge request or pull request evidence showing review/approval workflow when available.
-> 5. Make sure screenshots are readable and correspond to Sprint 4 work.
+<img width="2646" height="1260" alt="Captura de pantalla 2026-05-23 a la(s) 12 56 32 a m" src="https://github.com/user-attachments/assets/2567c5df-e0ab-4b64-9b75-a4aab72fee7a" />
 
-## Kanban Board
+<img width="2484" height="374" alt="Captura de pantalla 2026-05-23 a la(s) 12 54 31 a m" src="https://github.com/user-attachments/assets/b7dc2a1e-e80a-4ade-abf5-eec729585c84" />
 
-`TODO Juan Pablo: paste Sprint 4 Kanban board evidence here.`
+<img width="2476" height="372" alt="Captura de pantalla 2026-05-23 a la(s) 12 54 05 a m" src="https://github.com/user-attachments/assets/f939185c-706a-4719-9717-c73aad03ed08" />
 
-## Issues, Milestones, and Review Workflow
+<img width="2488" height="350" alt="Captura de pantalla 2026-05-23 a la(s) 12 53 42 a m" src="https://github.com/user-attachments/assets/6ef1e4bd-ed55-49d8-aec8-cf7fb2fb4e4d" />
 
-`TODO Juan Pablo: paste Sprint 4 issues, milestone, and merge request/pull request evidence here.`
+
+
+
+
