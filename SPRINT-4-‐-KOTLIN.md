@@ -189,5 +189,6 @@ The current Android product collects and processes data that is directly related
 - Link Invitation: https://appdistribution.firebase.dev/i/839b63edd416e126
 - Release Link: https://appdistribution.firebase.google.com/testerapps/1:260181783414:android:086437d054af8b32050057/releases/0guajna33ggo0?utm_source=firebase-console
 
+## 7. Kanban Board
 
 
