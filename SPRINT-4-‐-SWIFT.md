@@ -396,7 +396,7 @@ https://www.youtube.com/watch?v=R7DBoYygnpc
 
 ### Issues — Closed
 
-<img width="800" alt="issue-1" src="https://github.com/user-attachments/assets/b7dc2a1e-e80a-4abe-abf5-eec729585c84" />
+<img width="800" alt="issue-1" src="https://github.com/user-attachments/assets/d0557762-272d-416d-a7e0-56a8a3dc50ac" />
 
 ---
 
