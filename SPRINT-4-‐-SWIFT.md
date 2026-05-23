@@ -387,13 +387,21 @@ https://www.youtube.com/watch?v=R7DBoYygnpc
 
 # 13. Repository Tools Evidence
 
-<img width="2646" height="1260" alt="Captura de pantalla 2026-05-23 a la(s) 12 56 32 a m" src="https://github.com/user-attachments/assets/2567c5df-e0ab-4b64-9b75-a4aab72fee7a" />
 
-<img width="2484" height="374" alt="Captura de pantalla 2026-05-23 a la(s) 12 54 31 a m" src="https://github.com/user-attachments/assets/b7dc2a1e-e80a-4ade-abf5-eec729585c84" />
+### Milestone — Sprint 4 iOS
 
-<img width="2476" height="372" alt="Captura de pantalla 2026-05-23 a la(s) 12 54 05 a m" src="https://github.com/user-attachments/assets/f939185c-706a-4719-9717-c73aad03ed08" />
+<img width="800" alt="milestone" src="https://github.com/user-attachments/assets/2567c5df-e0ab-4b64-9b75-a4aab72fee7a" />
 
-<img width="2488" height="350" alt="Captura de pantalla 2026-05-23 a la(s) 12 53 42 a m" src="https://github.com/user-attachments/assets/6ef1e4bd-ed55-49d8-aec8-cf7fb2fb4e4d" />
+---
+
+### Issues — Closed
+
+<img width="800" alt="issue-1" src="https://github.com/user-attachments/assets/b7dc2a1e-e80a-4abe-abf5-eec729585c84" />
+
+<img width="800" alt="issue-2" src="https://github.com/user-attachments/assets/f939185c-706a-4719-9717-c73aad03ed08" />
+
+<img width="800" alt="issue-3" src="https://github.com/user-attachments/assets/6ef1e4bd-ed55-49d8-aec8-cf7fb2fb4e4d" />
+Falta el Kanban board — ¿ya lo creaste en Projects? Necesitas esa captura también.
 
 
 
