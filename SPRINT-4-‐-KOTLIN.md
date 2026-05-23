@@ -1,4 +1,4 @@
-# Sprint 4 — Fluxo 
+# Sprint 4
 
 ## 1. Value Proposition
 
