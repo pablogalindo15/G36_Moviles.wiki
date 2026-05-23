@@ -365,6 +365,11 @@ certificate. This is an Apple licensing restriction, not a limitation
 of our app or code. The app compiles and runs correctly on our own 
 devices, as shown in the real device evidence in Section 10.
 
+Additionally, the .ipa file was included directly in the last commit 
+of the repository so that the TAs can access it without requiring 
+Firebase App Distribution. The file can be found in the root of the 
+`main` branch.
+
 **Tester instructions:**  
 To create a completely new user:
 1. Open the app and tap "Create account"
