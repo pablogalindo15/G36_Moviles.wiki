@@ -191,4 +191,9 @@ The current Android product collects and processes data that is directly related
 
 ## 7. Kanban Board
 
+### Mauricio Martinez
+
+### Julian Ferreira
+
+### Catalina Velez
 
