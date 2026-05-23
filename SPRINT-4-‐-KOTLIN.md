@@ -1,88 +1,66 @@
 # Sprint 4 — Fluxo 
 
-## 1. Functionalities and design details delivered in this sprint
+## 1. Value Proposition
 
-### Feature 1: 
+## 1.1 Proposed value proposition
 
-**My Expenses (Catalina Velez)**
+Fluxo helps university students make better day-to-day spending decisions by combining a personal financial plan, low-friction expense tracking, receipt support, and actionable spending insights in a mobile experience that remains useful under variable connectivity.
 
-- **Description:** the app displays a list of the user's registered expenses.
-- **How the user uses it:** the user can open the `Expenses` tab from the bottom navigation and review recent expenses.
-- **Design details:**
-  - Search bar to filter expenses by note or category.
-  - `Current Month` and `All` filter chips.
-  - Category filter chip.
-  - Expense cards with icon, category, and amount.
-  - Clean card-based layout using rounded containers.
-- **Current implementation in Fluxo:** this is shown in the `My Expenses` view.
+> **Fluxo gives students immediate clarity about how much they can spend before the next payday, helps them record real expenses quickly, and transforms their spending history into understandable insights that support better financial habits.**
 
+## 1.2 Justification based on implemented features
 
-### Feature 2: 
-**Expense Detail (Catalina Velez)**
+The value proposition is supported by the features already implemented in the iOS app:
+- account creation, sign in, session restoration, and protected navigation,
+- first financial plan setup with safe-to-spend, weekly cap, target savings, and contextual insight,
+- dashboard with plan status, spending snapshot, and expense export,
+- expense logging with draft recovery,
+- expense list, detail, edit, and delete flows,
+- receipt photos for expenses with upload, preview, caching, and offline-aware behavior,
+- business-question insight cards for comparative spending, savings projection, top categories, category cycle comparison, category streaks, and biggest expense of the cycle,
+- local persistence, caching, concurrency, and eventual connectivity strategies.
 
-- **Description:** the app allows the user to open a specific expense and see its details.
-- **How the user uses it:** the user taps an expense card from `My Expenses` and navigates to the detail screen.
-- **Design details:**
-  - Back button to return to `My Expenses`.
-  - Read-only mode by default.
-  - Edit icon to enable editing.
-  - Delete icon to remove the expense.
-  - Save and cancel buttons shown only in edit mode.
-- **Current implementation in Fluxo:** this is shown in the `Expense Detail` view.
+## 1.3 Justification based on implemented business questions
 
+Fluxo answers business questions that convert raw financial activity into user-facing guidance:
+- Sprint 2 BQs generate the first plan and explain how much the user can safely spend.
+- Sprint 3 BQs compare spending, project savings progress, and summarize spending categories.
+- Sprint 4 BQs add category cycle comparison, category streaks, and biggest-expense impact for the current cycle.
 
-### Feature 3:
+These BQs reinforce the value proposition because the app does not only store expenses: it turns them into explanations and signals that students can use while making spending decisions.
 
-**Edit and Delete Expense (Catalina Velez)**
+## 1.4 Proposed revenue model
 
-- **Description:** the app allows the user to update or delete an existing expense.
-- **How the user uses it:** from the `Expense Detail` view, the user presses the edit icon, modifies the expense, and saves the changes. The user can also delete the expense using the trash icon.
-- **Editable fields:**
-  - Amount.
-  - Category.
-  - Description.
-  - Date.
-- **Validation:**
-  - The amount must be greater than zero.
-  - The category cannot be empty.
-  - The date cannot be in the future.
-- **Current implementation in Fluxo:** this is implemented in the `Expense Detail` flow.
+Fluxo follows a freemium model aligned with the implemented product.
 
+### Free tier
+- Account creation and sign in
+- First financial plan setup
+- Safe-to-spend dashboard
+- Expense logging and expense history
+- Core plan and spending insights
 
-### Feature 4
+### Premium tier
+- Advanced behavior insights and category-level analysis
+- Deeper historical comparisons
+- Enhanced receipt-assisted expense organization
+- Extended exports and reporting
 
-**Spending Insights (Catalina Velez)**
+### Institutional offering
+- Privacy-safe aggregated financial wellbeing insights for universities
+- Partnerships with student wellbeing programs
+- Aggregate and anonymized patterns for institutional analysis
 
-- **Description:** the app displays insight cards based on the user's financial behavior.
-- **How the user uses it:** the user opens the `Insights` tab from the bottom navigation.
-- **Design details:**
-  - Insight card for top spending categories.
-  - Categories ordered from highest to lowest spending.
-  - Horizontal progress bars to show relative spending.
-  - Category icons and total amount per category.
-- **Current implementation in Fluxo:** this is shown in the `Insights` view.
+## 1.5 Collected data that supports the value proposition
 
----
-
-
-### Feature — [Name]
-
-- **Description:** [Add description].
-- **How the user uses it:** [Add explanation].
-- **Design details:** [Add design details].
-- **Current implementation in Fluxo:** [Add screen/card/flow].
-
----
-
-
-### Feature — [Name]
-
-- **Description:** [Add description].
-- **How the user uses it:** [Add explanation].
-- **Design details:** [Add design details].
-- **Current implementation in Fluxo:** [Add screen/card/flow].
-
----
+The current Android product collects and processes data that is directly related to the value delivered:
+- user identity and session information,
+- currency and financial setup values,
+- generated plan values,
+- expense amount, category, note, currency, and occurred date,
+- receipt images attached to expenses,
+- business-question insight outputs,
+- local drafts, snapshots, cache metadata, and exported expense files needed for the mobile experience.
 
 ## 2. Sprint 4 Business Questions
 
