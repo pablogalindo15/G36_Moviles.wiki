@@ -337,20 +337,22 @@ After replacing `VStack` with `LazyVStack` and introducing concurrent loading vi
 
 ---
 
-# 10. Real Device Test
+## 10. Real Device Test
 
-> **TODO Juan Pablo - required for the oral exam**
->
-> Verify the Sprint 4 iOS app on a real iPhone before the oral exam.
->
-> 1. Install and run the current Sprint 4 build on a real iPhone.
-> 2. Record the device model and iOS version used for the test.
-> 3. Test these Sprint 4 flows on the device: open expense list, open expense detail, edit an expense, delete an expense, log an expense with a receipt, reopen the receipt detail, and open advanced insights.
-> 4. Confirm that the app can be presented from that real device during the oral exam.
-> 5. Paste one clear photo or screenshot of the app running on the real iPhone below.
-> 6. Add one sentence with the tested device and a short note confirming the flows that were tested.
+| | |
+|---|---|
+| <img width="300" alt="screen1" src="<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04" src="https://github.com/user-attachments/assets/d4d09496-eea5-47fc-bb32-558433a222df" />
+" /> | <img width="300" alt="screen2" src="
+<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (3)" src="https://github.com/user-attachments/assets/14dfe32b-41ef-4f3b-9c8c-4246169fc151" />
+" /> |
+| <img width="300" alt="screen3" src="
+<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (2)" src="https://github.com/user-attachments/assets/10c096f0-7f89-4545-b8df-af8c4aecea91" />
+" /> | <img width="300" alt="screen4" src="
+<img width="736" height="1600" alt="WhatsApp Image 2026-05-22 at 19 45 04 (1)" src="https://github.com/user-attachments/assets/4eeb1333-8a1f-46ff-a04f-8f179106998c" />
+" /> |
 
-`TODO Juan Pablo: paste real-device evidence and test note here.`
+Tested on iPhone 16 Pro Max, iOS 26.4.2. The following Sprint 4 flows were verified on the device: expense list, expense detail, edit expense, delete expense, log expense with receipt, receipt preview, and advanced insights.
+
 
 ---
 
