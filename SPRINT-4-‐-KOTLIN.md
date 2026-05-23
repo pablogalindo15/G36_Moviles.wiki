@@ -197,3 +197,6 @@ The current Android product collects and processes data that is directly related
 
 ### Catalina Velez
 
+<img width="1256" height="498" alt="image" src="https://github.com/user-attachments/assets/f0eb9383-97cd-490c-9285-97d2f9bf9909" />
+
+
