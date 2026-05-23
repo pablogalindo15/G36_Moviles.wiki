@@ -124,46 +124,31 @@
 
 ## 3. Strategies
 
-### Local storage strategies
-
-
+### Eventual Connectivity
+- Write-Behind (Local-First): All write operations (create, edit, delete) are applied immediately to the local Room database. The UI updates instantly without waiting for a server response.
+- Sync Status Flags: Every record has a syncStatus field (e.g., PENDING_INSERT, PENDING_UPDATE, PENDING_DELETE, SYNCED). This tracks the state of the local data relative to the server.
+- Background Reconciliation: The app uses WorkManager to trigger a SyncWorker. It is configured with Network Constraints, ensuring synchronization only occurs when internet is available, thus preserving battery.
+- Conflict Avoidance: During a fetch, the app checks if a local record is PENDING. If so, it skips overwriting it with server data to prevent losing the user's offline changes.
+---
+### Local Storage
+- Relational Persistence (Room): Structured data like expenses, financial setups, and generated plans are stored in Room.
+- Insight Caching: Complex analytical results (e.g., LocalSavingsProjectionCache, LocalTopCategoriesCache) are persisted in dedicated Room tables to avoid redundant heavy computations or API calls.
+- Preference Store: Lightweight settings and app states are managed via LocationContextPreferenceStore, likely utilizing Jetpack DataStore.
+- File Management: The system handles receiptLocalUri, indicating that receipt images are stored in the device's internal storage before being uploaded to Supabase Storage.
+---
+### Multi-threading
+- Kotlin Coroutines: Used as the primary engine for asynchrony. All DAO and Repository functions are marked as suspend.
+- Thread Isolation:
+	- Dispatchers.IO is explicitly used (especially in SyncWorker) to ensure network and disk operations do not block the Main Thread.
+	- Reactive Streams: Room's Flow support is leveraged to push data updates from the database to the UI automatically.
+- Dependency Injection (Hilt): Ensures that heavy components like the SupabaseClient are managed as Singletons, preventing thread-safety issues and memory leaks.
+---
+### Caching Strategy
+- In-Memory Cache: Classes like ComparativeInsightMemoryCache store volatile data for instantaneous access while the app is active.
+- Persistent DB Cache: Analytics and insights are saved in Room tables, allowing screens to display the last known data immediately while fetching updates in the background.
+- Fallback Cache: In SupabaseExpenseAdapter.kt, the getExpensesByUser method attempts a remote fetch but silently falls back to the local Flow if a network error or Airplane Mode is detected.
 ---
 
-### Multi-threading strategies
-
-- **Kotlin Coroutines:** used to execute network and database operations outside the main UI thread.
-- **How Fluxo uses it:** the app loads expenses, updates expenses, deletes expenses, and consumes Edge Functions asynchronously.
-- **Current implementation in Fluxo:** this is used in `MyExpensesViewModel`, `SpendingInsightsViewModel`, and `ExpenseDetailFragment`.
-- **Justification:** this prevents blocking the UI thread and keeps the app responsive while data is being loaded or processed.
-
-> Space for teammates:  
-> [Add additional multi-threading strategies here.]
-
----
-
-### Caching strategies
-
-- **Strategy:** [Add caching strategy implemented by the team].
-- **How Fluxo uses it:** [Explain what is cached and why].
-- **Current implementation in Fluxo:** [Add files/classes].
-- **Justification:** [Explain performance or user experience benefit].
-
-> Space for teammates:  
-> [Add caching strategy here.]
-
----
-
-### Eventual connectivity strategies
-
-- **Strategy:** [Add eventual connectivity strategy implemented by the team].
-- **How Fluxo uses it:** [Explain what happens when there is no connection].
-- **Current implementation in Fluxo:** [Add files/classes].
-- **Justification:** [Explain how this improves reliability].
-
-> Space for teammates:  
-> [Add eventual connectivity strategy here.]
-
----
 
 ## 4. Micro-optimization strategies
 
