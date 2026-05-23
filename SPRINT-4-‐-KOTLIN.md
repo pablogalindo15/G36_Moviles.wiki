@@ -174,7 +174,7 @@ The current Android product collects and processes data that is directly related
 
 ## 5. Micro-optimization strategies
 
-### Micro-optimization 1 — RecyclerView with ListAdapter and DiffUtil
+### RecyclerView with ListAdapter and DiffUtil
 
 - **Feature:** My Expenses and Spending Insights.
 - **Problem before optimization:** expense and insight lists can grow as the user registers more data. Redrawing the full list every time data changes creates unnecessary UI work.
