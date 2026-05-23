@@ -62,7 +62,62 @@ The current Android product collects and processes data that is directly related
 - business-question insight outputs,
 - local drafts, snapshots, cache metadata, and exported expense files needed for the mobile experience.
 
+---
+
 ## 2. Features
+### Sprint 2 features
+
+- User sign in
+- User account creation
+- Profile photo capture/upload during account creation
+- Session restoration and sign out
+- First financial plan setup
+- Generated financial plan with safe-to-spend until next payday
+- Recommended weekly cap
+- Target savings recommendation
+- Contextual plan insight
+
+---
+
+### Sprint 3 features
+
+- Automatic local context detection with manual fallback
+- Protected dashboard with saved offline data
+- Spending snapshot
+- Expense logging
+- Expense export
+- Comparative spending insight
+- Savings projection insight
+- Top categories insight
+- Draft recovery for setup plan
+- Draft recovery for expense logging
+
+---
+
+### Sprint 4 features
+#### Feature 1 - Extended expense management
+- Expenses list
+- Expense detail
+- Edit expense
+- Delete expense
+- Eventual connectivity messaging for update and delete writes
+
+#### Feature 2 - Expense receipt photos
+- Receipt photo attachment during expense logging
+- Receipt upload to Supabase Storage
+- Receipt preview in expense detail
+- Receipt image memory and disk caching
+- Local preservation of receipt upload state for connectivity recovery
+
+#### Feature 3 - Advanced insights
+- Category cycle comparison
+- Category streaks
+- Biggest expense of the current cycle
+- Concurrent loading of the three Sprint 4 BQs
+- Local insight snapshots with TTL-based cache behavior
+
+
+---
 
 ## 3. Business Questions
 
