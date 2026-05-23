@@ -350,36 +350,38 @@ Tested on iPhone 16 Pro Max, iOS 26.4.2. The following Sprint 4 flows were verif
 
 ---
 
-# 11. App Sharing Through Firebase App Distribution
+## 11. App Sharing Through Firebase App Distribution
 
-> **TODO Juan Pablo - required within the 10-minute window after the deadline described in the statement**
->
-> Share the iOS app with the TAs through Firebase App Distribution.
->
-> 1. Create the iOS distributable build required by Firebase App Distribution from the Sprint 4 code.
-> 2. Upload the build to Firebase App Distribution.
-> 3. Name the Firebase invitation using the required pattern: `isis3510-<team number>-iOS-Sprint4`.
-> 4. Ask for the TA Gmail addresses in the Teams channel if they have not been provided.
-> 5. Send the individual Firebase invitations to the TAs.
-> 6. Include all tester information needed by the TAs, such as useful locations in the app, trial users if the team uses them, and any instruction needed to create a completely new user.
-> 7. Paste below the release name and a screenshot or evidence that the Firebase invitations were sent.
+**Firebase Project:** isis3510-G36-Swift-Sprint4  
+**Release:** 1.0 (1)  
+**Bundle ID:** com.pablogalindo.fluxoapp
 
-`TODO Juan Pablo: paste Firebase release name, tester notes, and invitation evidence here.`
+**Distribution note:**  
+Due to Apple platform restrictions, a paid Apple Developer Program 
+membership ($99/year) is required to distribute iOS builds via Ad Hoc 
+signing. Since our team does not have an active paid Apple Developer 
+account, the build was signed with a free Personal Team development 
+certificate. This is an Apple licensing restriction, not a limitation 
+of our app or code. The app compiles and runs correctly on our own 
+devices, as shown in the real device evidence in Section 10.
+
+**Tester instructions:**  
+To create a completely new user:
+1. Open the app and tap "Create account"
+2. Enter your name, email, and password
+3. Upload a profile photo (optional)
+4. Set up your financial plan: enter your income, next payday date, 
+   and currency (USD recommended for testing)
+
+<img width="968" height="978" alt="Captura de pantalla 2026-05-23 a la(s) 12 47 35 a m" src="https://github.com/user-attachments/assets/48837ea0-e7dd-4f42-ab46-6251e81a4177" />
+
+
 
 ---
 
 # 12. Ethics
 
-> **TODO Juan Pablo - required by the Sprint 4 statement and syllabus**
->
-> Add the Sprint 4 ethics artifact required by the course.
->
-> 1. Confirm with the team which final ethics artifact is being submitted for Sprint 4.
-> 2. Upload the artifact or obtain the final accessible link required by the course.
-> 3. Paste the link or embedded artifact below.
-> 4. Verify that the link opens for graders before the deadline.
-
-`TODO Juan Pablo: paste the Sprint 4 ethics artifact or link here.`
+https://www.youtube.com/watch?v=R7DBoYygnpc
 
 ---
 
